@@ -10,7 +10,7 @@ CO001585,Terminal de Palmira,Valle del Cauca,https://www.laterminal.com.co/,,nie
 CO001587,Terminal de Manizales,Caldas,https://www.terminaldemanizales.com.co/,,geblokkeerd,2026-11-30,robots.txt verbiedt WebFetch; browser nog proberen
 CO001591,Terminal de Cali,Valle del Cauca,https://www.terminalcali.com/,https://terminalcali.com/informacion-al-viajero/,klaar,2026-11-30,"TablePress-tabel: 487 ritregels, 65 bedrijfsnamen (incl. spellingsvarianten); pagina laatst gewijzigd 2024-02-11 (WP-API)"
 CO001693,Terminal de San Gil,Santander,https://terminalsangil.gov.co/,https://terminalsangil.gov.co/,klaar,2026-11-30,13 taquilla's met telefoon en website
-CO001793,Terminal de Valledupar,Cesar,http://www.terminaldetransportesdevalledupar.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
+CO001793,Terminal de Valledupar,Cesar,http://www.terminaldetransportesdevalledupar.gov.co/,,geen_lijst,2026-11-30,Site (MinTIC-sjabloon) noemt geen vervoerders; verkoop via redBus-whitelabel terminaldetransportesdevalledupar.redbus.co; datos abiertos alleen maandtotalen (MOVILIDAD 2025-2026: ~7.500 vertrekken/maand)
 CO001794,Terminal de Buga,Valle del Cauca,https://www.terminaldebuga.com/,,todo,2026-11-30,bedrijven via hover (JS); browser nog proberen
 CO001796,Terminal de Cartagena,Bolívar,https://www.terminaldecartagena.com/,https://www.terminaldecartagena.com/empresas-de-transporte/,klaar,2026-11-30,23 bedrijven
 CO001806,Terminal de Bucaramanga,Santander,https://terminalbucaramanga.com/,https://terminalbucaramanga.com/es/directorio-de-empresas,klaar,2026-11-30,"24 bedrijven, alleen telefoons"
