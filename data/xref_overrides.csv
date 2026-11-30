@@ -1,26 +1,42 @@
-name,redbus_agency,reason
-Cotragua,Superstar,Cotragua verkoopt als Superstar (superstarcootragua.com)
-Libertadores(Autoboy-Sugamuxi-Coflonorte),Autoboy,Libertadores = Autoboy
-LIBERTADOR,Autoboy,Libertadores = Autoboy
-Coonorte,,ander bedrijf dan Coflonorte
-Cootranscaquetá,,niet Cootranscaqueza (Cundinamarca)
-Transportes Armenia,,niet Arimena
-Cootraman,,niet Cootrasan
-cootransar,,onzeker
-Cootranscord,,niet Cootranscol
-Cootransda,,niet Cootransdipaz
-COOTRANSIBO,,onzeker
-Cootranslegar,,waarschijnlijk Cootransmelgar
-cootransmelgar,,niet Cootransgar (Huila)
-cootransvi,,niet Cootransval
-Cootrasal,,niet Cootransval
-Cotransricaurte S.A.,,niet Cotrans
-COTRANSCAT,,niet Cotrans
-Cotransibundoy,,niet Cotrans
-Expreso Belmira,,niet Expreso Palmira
-COOPERATIVA DE OCCIDENTE,,niet Cootransuroccidente
-Sotragur,,onzeker
-TRANS ANDINA,,niet Transsandona
-TRANSUR,,niet Cootransuroccidente
-Transportes La Verde,,niet Líneas Verdes
-Coomotoristas del Cauca,,ander bedrijf dan Coomotor
+name,source,agency,reason
+Cotragua,redbus,Superstar,Cotragua verkoopt als Superstar (superstarcootragua.com)
+Libertadores(Autoboy-Sugamuxi-Coflonorte),redbus,Autoboy,Libertadores = Autoboy
+LIBERTADOR,redbus,Autoboy,Libertadores = Autoboy
+Coonorte,redbus,,ander bedrijf dan Coflonorte
+Cootranscaquetá,redbus,,niet Cootranscaqueza (Cundinamarca)
+Transportes Armenia,redbus,,niet Arimena
+Cootraman,redbus,,niet Cootrasan
+cootransar,redbus,,onzeker
+Cootranscord,redbus,,niet Cootranscol
+Cootransda,redbus,,niet Cootransdipaz
+COOTRANSIBO,redbus,,onzeker
+Cootranslegar,redbus,,waarschijnlijk Cootransmelgar
+cootransmelgar,redbus,,niet Cootransgar (Huila)
+cootransvi,redbus,,niet Cootransval
+Cootrasal,redbus,,niet Cootransval
+Cotransricaurte S.A.,redbus,,niet Cotrans
+COTRANSCAT,redbus,,niet Cotrans
+Cotransibundoy,redbus,,niet Cotrans
+Expreso Belmira,redbus,,niet Expreso Palmira
+COOPERATIVA DE OCCIDENTE,redbus,,niet Cootransuroccidente
+Sotragur,redbus,,onzeker
+TRANS ANDINA,redbus,,niet Transsandona
+TRANSUR,redbus,,niet Cootransuroccidente
+Transportes La Verde,redbus,,niet Líneas Verdes
+Coomotoristas del Cauca,redbus,,ander bedrijf dan Coomotor
+COOMOTORISTAS DEL CAUCA,pinbus,,ander bedrijf dan Coomotor
+Cotransricaurte S.A.,pinbus,,niet Cotrans
+flota-huila,pinbus,,niet Flota Aguila
+Flota-san-vicente,pinbus,,onzeker: Flota San Vicente vs Sotrasanvicente
+Cootransda,pinbus,,niet Coopetransa
+Cootrasal,pinbus,,niet Cootrayal
+COTRANSCAT,pinbus,,niet Cotrans
+Cotransibundoy,pinbus,,niet Cotrans
+Expreso Belmira,pinbus,,niet Expreso Palmira
+COOPERATIVA DE OCCIDENTE,pinbus,,niet Cootransuroccidente
+Sotragur,pinbus,,onzeker
+TRANSUR,pinbus,,niet Cootransuroccidente
+Transportes La Verde,pinbus,,onzeker: niet zeker Taxis Verdes
+cootransar,pinbus,,onzeker
+COOTRANS ORIENTE,pinbus,,onzeker: niet zeker Transoriente
+Transportes Reina,pinbus,Flota Reina,waarschijnlijk zelfde (te controleren)

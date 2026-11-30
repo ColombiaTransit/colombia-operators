@@ -1,0 +1,111 @@
+name,company_ids,sources,trips
+Almirante Padilla S.A.,84,agencies;trips,483
+Arauca,146,agencies;trips,1764
+Arimena,76,landing;operators,0
+AutoBoy,37,agencies;trips,0
+Autoboy,37,landing;operators,0
+Autolegal,901,landing;operators,0
+Berlinas del Fonce,27,agencies;landing;operators;trips,847
+Berlitur,114,agencies;landing;operators;trips,182
+Catatumbo Traindls,136,landing;operators,0
+Cointrasur,94,landing;operators,0
+Combuses,168,agencies;landing;operators;trips,2149
+Concorde,25,agencies;landing;operators;trips,2308
+Continental,170,agencies;trips,280
+Continental Bus,170,landing;operators,0
+Coomotor,7,agencies;landing;operators;trips,69284
+Coonorte,38,agencies;landing;operators;trips,1128
+Coopetransa,906,landing;operators,0
+Cooptmotilon,51,landing;operators,0
+Cootragua,903,landing;operators,0
+Cootransaraucana,48,landing;operators,0
+Cootransfusa,78,agencies;landing;operators;trips,117
+Cootranshuila,133,agencies;landing;operators;trips,3334
+Cootransmagdalena,49,landing;operators,0
+Cootransmayo,52,landing;operators,0
+Cootranstame,74,landing;operators,0
+Cootranstol,102,agencies;landing;operators;trips,364
+Cootransunidos,914,landing;operators,0
+Cootransuroccidente,153,agencies;landing;operators;trips,1738
+Cootrasana,50,landing;operators,0
+Cootrasaravita,182,agencies;landing;operators;trips,392
+Cootrayal,86,agencies;landing;operators;trips,392
+Cooveracruz,93,agencies;landing;operators;trips,520
+Copetran,11,agencies;landing;operators;trips,31271
+Costaline,911,landing;operators,0
+Cotaxi,177,agencies;landing;operators;trips,215
+Cotracegua,193,landing;operators,0
+Cotracegua S.A.S,193,agencies;trips,336
+Cotranal,72,landing;operators,0
+Cotranar,912,landing;operators,0
+Cotrans,54,landing;operators,0
+Cotrasangil,92,landing;operators,0
+Empresa Arauca,146,landing;operators,0
+Expreso Almirante Padilla,84,landing;operators,0
+Expreso Bolivariano,169,agencies;landing;operators;trips,5091
+Expreso Brasilia,1,agencies;landing;operators;trips,148548
+Expreso Cafetero S.A.S,201,agencies;trips,518
+Expreso Cundinamarca,134,agencies;landing;operators;trips,80
+Expreso Del Sol,126,landing;operators,0
+Expreso Gaitana,101,agencies;landing;operators;trips,588
+Expreso Gaviota,108,landing;operators,0
+Expreso Gomez Villa,55,landing;operators,0
+Expreso Palmira,30,agencies;landing;operators;trips,5627
+Expreso Paz Del Rio,82,landing;operators,0
+Expreso Super Star,198,agencies;trips,0
+Expreso del Sol,126,agencies;trips,1610
+Flota Aguila,88,agencies;landing;operators;trips,202
+Flota Alianza,57,landing;operators,0
+Flota La Macarena,36,agencies;landing;operators;trips,2860
+Flota Magdalena,128,agencies;landing;operators;trips,583
+Flota Occidental,17,agencies;landing;operators;trips,1946
+Flota Ospina,40,landing;operators,0
+Flota Reina,59,landing;operators,0
+Libertadores,115,agencies;landing;operators;trips,1450
+Lineas Pereiranas,183,agencies;landing;operators;trips,4
+Lineas del Valle,125,agencies;landing;operators;trips,232
+Lineas la Costeña,194,landing;operators,0
+Omega,29,agencies;landing;operators;trips,1135
+Rápido Duitama,144,agencies;landing;operators;trips,112
+Rápido El Carmen,58,landing;operators,0
+Rápido Ochoa,10,agencies;landing;operators;trips,7745
+Rápido Tolima,77,agencies;landing;operators;trips,203
+Sotracauca,73,agencies;landing;operators;trips,126
+Sotracor,62,landing;operators,0
+Sotracor S.A.,62,agencies;trips,1568
+Sotramagdalena,81,agencies;landing;operators;trips,1829
+Sotrapeñol,61,landing;operators,0
+Sotraretiro,85,landing;operators,0
+Sotraretiro S.C.A.,85,agencies;trips,2033
+Sotrasanvicente,83,agencies;landing;operators;trips,210
+Sotraur,166,agencies;landing;operators;trips,245
+Sotrauraba,26,agencies;landing;operators;trips,1311
+Sugamuxi,45,landing;operators,0
+Tax Central,119,landing;operators,0
+Tax Central S.A.,119,agencies;trips,553
+Tax La Feria,913,landing;operators,0
+Tax Meta,89,landing;operators,0
+Taxis Verdes,145,agencies;landing;operators;trips,3228
+Torcoroma,127,agencies;landing;operators;trips,334
+Transarmenia,908,landing;operators,0
+Transcalima,910,landing;operators,0
+Transegovia,65,agencies;landing;operators;trips,5
+Transipiales,64,agencies;landing;operators;trips,854
+Transoriente,196,agencies;trips,26
+Transportes Autollanos,67,landing;operators,0
+Transportes Gacheta,66,operators,0
+Transportes Gomez Hernandez,91,agencies;landing;operators;trips,2274
+Transportes La Costeña Veloz S.A.S,194,agencies;trips,26
+Transportes La Esperanza,97,landing;operators,0
+Transportes Luz,192,landing;operators,0
+Transportes Luz S.A.S,192,agencies;trips,348
+Transportes Marsol,905,landing;operators,0
+Transportes Morichal,79,agencies;landing;operators;trips,1792
+Transportes Tamesis,100,landing;operators,0
+Transportes Tisquesusa,96,landing;operators,0
+Transpurificacion,130,landing;operators,0
+Transpurificación,130,agencies;trips,735
+Transsander,180,landing;operators,0
+Trejos Premium,135,agencies;landing;operators;trips,385
+Unitransco,13,agencies;landing;operators;trips,48059
+Velotax,190,agencies;landing;operators;trips,2805

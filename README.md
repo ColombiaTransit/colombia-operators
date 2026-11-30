@@ -34,3 +34,10 @@ Status in `terminals.csv`:
 4. Overzicht van vervoerders die in geen van beide voorkomen.
 
 Stand 30-11-2026: de 37 terminals met een website in colombia-stops zijn één keer bekeken.
+
+## Cross-reference (redBus + Pinbus)
+
+- `ref/redbus_operators.csv`: operators.csv uit gtfs-redbus (release data-latest)
+- `ref/pinbus_operators.csv`: namen uit pinbus.db (operators, agencies, trips, landing_route_operators)
+- `data/xref_overrides.csv`: handmatige correcties op naam-matches (lege agency = geen match)
+- `scripts/xref.py`: maakt `data/xref.csv`; kolom `in_neither=1` = niet bij redBus én niet bij Pinbus
