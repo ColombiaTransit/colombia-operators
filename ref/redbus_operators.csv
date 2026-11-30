@@ -1,0 +1,162 @@
+﻿agency,agency_path,operator_ids,koppeling,in_directory,trips,pairs_with_trips,departments,page_routes,page_routes_in_route_pairs,page_routes_searched,page_routes_with_own_trips
+Arauca,/viajes/pasajes-de-bus-arauca,33571,naam,1,2156,51,"Antioquia, Caldas, Chocó, Cundinamarca, Quindío, Risaralda, Valle del Cauca",22,18,18,18
+Auto Faca,/viajes/pasajes-de-bus-auto-faca,23739,naam,1,399,6,Cundinamarca,24,19,19,4
+Autoboy,/viajes/pasajes-de-bus-autoboy,22590,naam,1,2594,29,"Antioquia, Boyacá, Caldas, Cundinamarca, Santander, Tolima",37,28,28,16
+Berlinas del Fonce,/viajes/pasajes-de-bus-berlinas-del-fonce,16730,naam,1,1671,52,"Atlántico, Bolívar, Cesar, Cundinamarca, Magdalena, Norte de Santander, Santander",39,35,35,19
+Berlitur,/viajes/pasajes-de-bus-berlitur,30057,naam,1,294,2,"Atlántico, Bolívar",22,16,16,2
+COTAXI,/viajes/pasajes-de-bus-cotaxi,35093,naam,1,615,16,"Cesar, Santander",29,25,25,5
+COTAXI,/viajes/pasajes-de-bus-cotaxi-cooperativa,35093,naam,1,615,16,"Cesar, Santander",29,25,25,5
+Catatumbo Traindls,/viajes/pasajes-de-bus-catatumbo-traindls,,,1,0,0,,21,16,16,0
+Coflonorte,/viajes/pasajes-de-bus-coflonorte,22536,naam,1,3536,41,"Atlántico, Bolívar, Boyacá, Casanare, Cundinamarca, Santander",40,34,34,20
+Cointrasur,/viajes/pasajes-de-bus-cointrasur,,,1,0,0,,26,22,22,0
+Combuses,/viajes/pasajes-de-bus-combuses,,,1,0,0,,1,0,0,0
+Concorde,/viajes/pasajes-de-bus-concorde,20865,naam,1,1788,103,"Atlántico, Bolívar, Boyacá, Casanare, Cundinamarca, Norte de Santander, Santander",39,34,34,17
+Continental,/viajes/pasajes-de-bus-continental,31705,naam,1,283,10,"Cauca, Cesar, Cundinamarca, Nariño",30,27,27,8
+Coochoferes,/viajes/pasajes-de-bus-coochoferes,,,1,0,0,,22,15,15,0
+Cooflotax,/viajes/pasajes-de-bus-cooflotax,30689,naam,1,1022,2,Boyacá,22,14,14,2
+Coointracur,/viajes/pasajes-de-bus-coointracur,22901,naam,1,623,10,"Cesar, Cundinamarca",21,14,14,1
+Coointransmar,/viajes/pasajes-de-bus-coointransmar,22197,naam,1,151,2,Bolívar,22,17,17,2
+Coointransoceanica,/viajes/pasajes-de-bus-coointransoceanica,24624,naam,1,261,4,Nariño,21,14,14,1
+Coomofu,/viajes/pasajes-de-bus-coomofu,31827,naam,1,82,12,Cundinamarca,27,23,23,7
+Coomotor,/viajes/pasajes-de-bus-coomotor,25090,naam,1,78425,1704,"Antioquia, Caldas, Caquetá, Cauca, Cundinamarca, Huila, Putumayo, Quindío, Risaralda, Tolima, Valle del Cauca",41,37,37,23
+Cooptmotilon,/viajes/pasajes-de-bus-cooptmotilon,,,1,0,0,,26,20,20,0
+Cootracar,/viajes/pasajes-de-bus-cootracar,20677,naam,1,7882,42,"Cundinamarca, Magdalena, Valle del Cauca",24,19,19,4
+Cootraimag,/viajes/pasajes-de-bus-cootraimag,,,1,0,0,,21,13,13,0
+Cootransbet,/viajes/pasajes-de-bus-cootransbet,,,1,0,0,,22,17,17,0
+Cootranscaqueza,/viajes/pasajes-de-bus-cootranscaqueza,,,1,0,0,,22,17,17,0
+Cootranscarlosama,/viajes/pasajes-de-bus-cootranscarlosama,25969,naam,1,112,2,Antioquia,22,18,18,2
+Cootranscol,/viajes/pasajes-de-bus-cootranscol,26846,naam,1,42,3,"Antioquia, Nariño",24,20,20,3
+Cootransdipaz,/viajes/pasajes-de-bus-cootransdipaz,31444,naam,1,448,4,Cesar,23,18,18,3
+Cootransfuente de Oro,/viajes/pasajes-de-bus-cootransfuente-de-oro,26884,naam,1,980,4,Meta,23,20,20,3
+Cootransfusa,/viajes/pasajes-de-bus-cootransfusa,,,1,0,0,,23,20,20,0
+Cootransgualmatan,/viajes/pasajes-de-bus-cootransgualmatan,24201,naam,1,68,4,Nariño,22,17,17,2
+Cootranshuila,/viajes/pasajes-de-bus-cootranshuila,35900,naam,1,4272,77,"Caldas, Caquetá, Cauca, Cundinamarca, Huila, Putumayo, Quindío, Risaralda, Tolima, Valle del Cauca",38,31,31,15
+Cootransmagdalena,/viajes/pasajes-de-bus-cootransmagdalena,35750,naam,1,1189,32,"Antioquia, Bolívar, Cesar, Magdalena, Santander",32,27,27,11
+Cootransmonguisita,/viajes/pasajes-de-bus-cootransmonguisita,,,1,0,0,,22,14,14,0
+Cootransnevada,/viajes/pasajes-de-bus-cootransnevada,22603,naam,1,154,2,Cesar,21,14,14,1
+Cootranspolicarpa,/viajes/pasajes-de-bus-cootranspolicarpa,,,1,0,0,,22,17,17,0
+Cootranstequendama,/viajes/pasajes-de-bus-cootranstequendama,23366,naam,1,2121,10,Cundinamarca,29,24,24,9
+Cootranstimbio,/viajes/pasajes-de-bus-cootranstimbio,25488,naam,1,1351,15,Cauca,23,19,19,3
+Cootranstol,/viajes/pasajes-de-bus-cootranstol,20392,naam,1,156,1,Cundinamarca,21,17,17,1
+Cootransunidos,/viajes/pasajes-de-bus-cootransunidos,,,1,0,0,,25,20,20,0
+Cootransval,/viajes/pasajes-de-bus-cootransval,,,1,0,0,,21,17,17,0
+Cootrasan,/viajes/pasajes-de-bus-cootrasan,25576,naam,1,245,4,"Cesar, La Guajira",24,20,20,4
+Cootrasaravita,/viajes/pasajes-de-bus-cootrasaravita,23150,naam,1,196,5,Santander,21,18,18,1
+Cootrayal,/viajes/pasajes-de-bus-cootrayal,21929,naam,1,210,2,Antioquia,22,16,16,2
+Cooveracruz,/viajes/pasajes-de-bus-cooveracruz,20192,naam,1,312,4,"Cundinamarca, Tolima",28,24,24,4
+Copetran,/viajes/pasajes-de-bus-copetran,15958,naam,1,34601,629,"Antioquia, Arauca, Atlántico, Bolívar, Boyacá, Caldas, Casanare, Cesar, Cundinamarca, Córdoba, La Guajira, Magdalena, Norte de Santander, Risaralda, Santander, Sucre, Tolima, Valle del Cauca",41,36,36,22
+Cotranal,/viajes/pasajes-de-bus-cotranal,,,1,0,0,,34,30,30,0
+Cotrans,/viajes/pasajes-de-bus-cotrans,19419,naam,1,1015,17,"Cundinamarca, Norte de Santander, Santander",31,26,26,11
+Cotranscolor,/viajes/pasajes-de-bus-cotranscolor,23772,naam,1,399,2,"Cundinamarca, Meta",25,16,16,2
+Cotrasangil,/viajes/pasajes-de-bus-cotrasangil,,,1,0,0,,23,15,15,0
+El Rapido Duitama,/viajes/pasajes-de-bus-el-rapido-duitama,31425,naam,1,112,5,"Boyacá, Cundinamarca",30,23,23,5
+Empresa de Transporte Rapido El Carmen S.A.,/viajes/pasajes-de-bus-empresa-de-transporte-rapido-el-carmen-s-a,27528,naam,1,110313,112,"Bolívar, Cauca, Cesar, Norte de Santander",21,17,17,1
+Exalpa,/viajes/pasajes-de-bus-exalpa,21499,naam,1,399,14,"Atlántico, Bolívar, La Guajira, Magdalena",31,27,27,8
+Expreso Bolivariano,/viajes/pasajes-de-bus-expreso-bolivariano,31571,naam,1,7041,144,"Antioquia, Boyacá, Caldas, Caquetá, Cauca, Cundinamarca, Huila, Meta, Nariño, Norte de Santander, Putumayo, Quindío, Risaralda, Santander, Tolima, Valle del Cauca",38,30,30,18
+Expreso Bolivariano,/viajes/pasajes-de-bus-expreso-bolivariano1,31571,naam,1,7041,144,"Antioquia, Boyacá, Caldas, Caquetá, Cauca, Cundinamarca, Huila, Meta, Nariño, Norte de Santander, Putumayo, Quindío, Risaralda, Santander, Tolima, Valle del Cauca",38,30,30,18
+Expreso Brasilia,/viajes/pasajes-de-bus-expreso-brasilia,24090,naam,1,53008,1246,"Antioquia, Atlántico, Bolívar, Boyacá, Caldas, Cesar, Cundinamarca, Córdoba, La Guajira, Magdalena, Norte de Santander, Quindío, Risaralda, Santander, Sucre, Tolima, Valle del Cauca",44,40,40,25
+Expreso Cafetero,/viajes/pasajes-de-bus-expreso-cafetero,29099,naam,1,342,6,"Caldas, Quindío, Risaralda, Tolima",29,25,25,6
+Expreso Cundinamarca,/viajes/pasajes-de-bus-expreso-cundinamarca,16376,naam,1,138,7,"Boyacá, Cundinamarca, Tolima",25,17,17,5
+Expreso Gaviota,/viajes/pasajes-de-bus-expreso-gaviota,20290,naam,1,217,4,"Boyacá, Cundinamarca",23,19,19,3
+Expreso La Gaitana,/viajes/pasajes-de-bus-expreso-la-gaitana,37833,naam,1,581,21,"Caquetá, Cauca, Huila, Valle del Cauca",30,23,23,10
+Expreso Palmira,/viajes/pasajes-de-bus-expreso-palmira,25249,naam,1,5331,67,"Antioquia, Caldas, Cundinamarca, Quindío, Risaralda, Tolima, Valle del Cauca",38,33,33,18
+Expreso Patriotas,/viajes/pasajes-de-bus-expreso-patriotas,36591,naam,1,1225,11,Boyacá,2,2,2,2
+Expreso Paz del Rio,/viajes/pasajes-de-bus-expreso-paz-de-rio,31426,naam,1,226,8,"Boyacá, Cundinamarca",24,19,19,3
+Expreso San Juan de Pasto,/viajes/pasajes-de-bus-expreso-san-juan-de-pasto-colombia,24157,naam,1,280,11,Nariño,2,2,2,2
+Expreso Sideral,/viajes/pasajes-de-bus-expreso-sideral,16416,naam,1,35,2,"Antioquia, Caldas",22,18,18,2
+Expreso Sol,/viajes/pasajes-de-bus-expreso-del-sol,25647,naam,1,1407,22,Cundinamarca,32,26,26,12
+Expreso de Transporte Colectivo del Oriente S.A.,/viajes/pasajes-de-bus-expreso-de-transporte-colectivo-del-oriente-s-a,22077,naam,1,2163,7,Cundinamarca,23,14,14,1
+Flota Aguila,/viajes/pasajes-de-bus-flota-aguila,17381,naam,1,90,7,"Boyacá, Cundinamarca",28,22,22,7
+Flota Cachira,/viajes/pasajes-de-bus-flota-cachira,31232,naam,1,294,16,Santander,22,16,16,2
+Flota Huila,/viajes/pasajes-de-bus-flota-huila,17068,naam,1,2793,39,"Huila, Putumayo, Tolima",35,31,31,14
+Flota La Macarena,/viajes/pasajes-de-bus-flota-la-macarena,16024,naam,1,2595,77,"Boyacá, Casanare, Cundinamarca, Guaviare, Huila, Meta",39,31,31,19
+Flota Magdalena,/viajes/pasajes-de-bus-flota-magdalena,25428,naam,1,731,30,"Antioquia, Caldas, Cundinamarca, Huila, Quindío, Risaralda, Valle del Cauca",41,37,37,21
+Flota Occidental,/viajes/pasajes-de-bus-flota-occidental,34593,naam,1,1680,30,"Antioquia, Caldas, Chocó, Quindío, Risaralda",37,33,33,18
+Flota Ospina,/viajes/pasajes-de-bus-flota-ospina,34107,naam,1,511,8,"Antioquia, Caldas, Risaralda, Valle del Cauca",27,20,20,6
+Flota San Vicente S.A.,/viajes/pasajes-de-bus-flota-san-vicente-s-a,,,1,0,0,,,,,
+Flota Sugamuxi,/viajes/pasajes-de-bus-flota-sugamuxi,,,1,0,0,,25,16,16,0
+Gomez Hernandez,/viajes/pasajes-de-bus-gomez-hernandez,20489,naam,1,2261,51,Antioquia,37,30,30,17
+Gomez Villa   Rionegro,/viajes/pasajes-de-bus-gomez-villa-rionegro,,,1,0,0,,33,28,28,0
+Juanambu,/viajes/pasajes-de-bus-juanambu,25122,naam,1,168,2,Nariño,24,18,18,1
+Las Acacias,/viajes/pasajes-de-bus-las-acacias,18361,naam,1,56,2,Cundinamarca,24,19,19,2
+Lineas Pereiranas,/viajes/pasajes-de-bus-lineas-pereiranas,36494,naam,1,12,2,"Huila, Santander",5,5,5,0
+Lineas del Valle,/viajes/pasajes-de-bus-lineas-del-valle,22464,naam,1,243,3,Valle del Cauca,23,18,18,3
+Líneas Verdes,/viajes/pasajes-de-bus-lineas-verdes,31214,naam,1,3145,44,"Caquetá, Cundinamarca, Huila, Tolima",40,35,35,20
+Morichal,/viajes/pasajes-de-bus-morichal,20367,naam,1,1666,21,"Casanare, Meta",26,20,20,4
+Muiscas,/viajes/pasajes-de-bus-muiscas,20823,naam,1,2093,38,"Boyacá, Cundinamarca",22,17,17,2
+Not Null Packages,/viajes/pasajes-de-bus-not-null-packages,,,1,0,0,,22,17,17,0
+Omega,/viajes/pasajes-de-bus-omega,16837,naam,1,1198,47,"Antioquia, Boyacá, Cesar, Cundinamarca, Magdalena, Norte de Santander, Santander",39,30,30,19
+Peralonso,/viajes/pasajes-de-bus-peralonso,19481,naam,1,56,1,Norte de Santander,22,16,16,2
+Rapido El Carmen,/viajes/pasajes-de-bus-rapido-el-carmen,20981,naam,1,210,1,Cundinamarca,29,25,25,1
+Rapido Tolima,/viajes/pasajes-de-bus-rapido-tolima,16735,naam,1,195,5,"Antioquia, Caldas, Cundinamarca, Tolima",25,21,21,5
+Rápido Ochoa,/viajes/pasajes-de-bus-r-pido-ochoa,33594,naam,1,19233,473,"Antioquia, Atlántico, Bolívar, Cesar, Chocó, Cundinamarca, Córdoba, La Guajira, Magdalena, Santander, Sucre",29,21,21,9
+Rápido Ochoa,/viajes/pasajes-de-bus-rapido-ochoa,33594,naam,1,19233,473,"Antioquia, Atlántico, Bolívar, Cesar, Chocó, Cundinamarca, Córdoba, La Guajira, Magdalena, Santander, Sucre",33,27,27,14
+Rápido los Centauros,/viajes/pasajes-de-bus-rapido-los-centauros,31987,naam,1,2450,25,Meta,27,23,23,6
+Salgar,/viajes/pasajes-de-bus-salgar,,,1,0,0,,2,2,2,0
+Sotracauca,/viajes/pasajes-de-bus-sotracauca,20198,naam,1,126,3,"Cauca, Huila",24,21,21,3
+Sotracor,/viajes/pasajes-de-bus-sotracor,18571,naam,1,1295,18,"Bolívar, Córdoba",29,25,25,6
+Sotramagdalena,/viajes/pasajes-de-bus-sotramagdalena,35690,naam,1,5885,136,"Antioquia, Bolívar, Boyacá, Cesar, Santander",25,22,22,5
+Sotransoda,/viajes/pasajes-de-bus-sotransoda,,,1,0,0,,22,17,17,0
+Sotrapeñol,/viajes/pasajes-de-bus-sotrape-ol,36814,naam,1,762,6,Antioquia,22,19,19,2
+Sotrapeñol,/viajes/pasajes-de-bus-sotrapenol,36814,naam,1,762,6,Antioquia,25,19,19,3
+Sotraretiro,/viajes/pasajes-de-bus-sotraretiro,16097,naam,1,1755,6,Antioquia,22,15,15,2
+Sotrasanvicente,/viajes/pasajes-de-bus-sotrasanvicente,16614,naam,1,418,4,Antioquia,24,20,20,4
+Sotraur,/viajes/pasajes-de-bus-sotraur,34581,naam,1,98,2,Antioquia,22,18,18,2
+Sotrauraba,/viajes/pasajes-de-bus-sotrauraba,33477,naam,1,717,52,Antioquia,34,30,30,9
+Superstar,/viajes/pasajes-de-bus-superstar,19978,naam,1,679,11,"Atlántico, Bolívar, La Guajira, Magdalena",25,21,21,4
+Tax Belalcazar,/viajes/pasajes-de-bus-tax-belalcazar,20312,naam,1,504,10,"Cauca, Quindío, Risaralda, Valle del Cauca",28,23,23,8
+Taxcentral,/viajes/pasajes-de-bus-taxcentral,16349,naam,1,560,6,"Risaralda, Valle del Cauca",25,18,18,5
+Taxmeta,/viajes/pasajes-de-bus-taxmeta,17192,naam,1,434,15,"Cundinamarca, Meta",25,17,17,4
+Torcoroma,/viajes/pasajes-de-bus-torcoroma,23509,naam,1,439,9,"Antioquia, Atlántico, Bolívar, Córdoba, La Guajira, Sucre",28,24,24,8
+Transcalima,/viajes/pasajes-de-bus-transcalima,24530,naam,1,78,2,Valle del Cauca,24,18,18,2
+Transcordillera,/viajes/pasajes-de-bus-transcordillera,29204,naam,1,112,8,Nariño,21,13,13,1
+Transipiales,/viajes/pasajes-de-bus-transipiales,29972,naam,1,744,29,"Cundinamarca, Huila, Nariño, Putumayo, Valle del Cauca",34,29,29,14
+Transportadora el Triunfo,/viajes/pasajes-de-bus-transportadora-el-triunfo,27975,naam,1,1155,6,"Caquetá, Cundinamarca, Putumayo",21,17,17,1
+Transportes Arimena,/viajes/pasajes-de-bus-transportes-arimena,,,1,0,0,,27,21,21,0
+Transportes Gonzalez,/viajes/pasajes-de-bus-transportes-gonzalez,22521,naam,1,245,7,"Atlántico, Bolívar, Córdoba, Sucre",24,19,19,4
+Transportes La Esperanza,/viajes/pasajes-de-bus-transportes-la-esperanza,,,1,0,0,,25,17,17,0
+Transportes Luz,/viajes/pasajes-de-bus-transportes-luz,16904,naam,1,367,6,"Antioquia, Atlántico, Bolívar, Córdoba",25,21,21,5
+Transportes Marsol,/viajes/pasajes-de-bus-transportes-marsol,22025,naam,1,566,14,"Atlántico, Bolívar, La Guajira, Magdalena",28,21,21,8
+Transportes Puerto Tejada,/viajes/pasajes-de-bus-transportes-puerto-tejada,23259,naam,1,364,2,"Cauca, Valle del Cauca",23,19,19,3
+Transportes Purificacion,/viajes/pasajes-de-bus-transportes-purificacion,25487,naam,1,735,18,"Cundinamarca, Tolima",28,23,23,6
+Transportes Tamesis,/viajes/pasajes-de-bus-transportes-tamesis,33592,naam,1,6,2,Antioquia,22,18,18,2
+Transportes Tisquesusa,/viajes/pasajes-de-bus-transportes-tisquesusa,,,1,0,0,,24,14,14,0
+Transsander,/viajes/pasajes-de-bus-transsander,16098,naam,1,3673,46,"Antioquia, Boyacá, Cesar, Santander",31,26,26,11
+Transsandona,/viajes/pasajes-de-bus-transsandona,,,1,0,0,,24,20,20,0
+Unitransco,/viajes/pasajes-de-bus-unitransco,24091,naam,1,13143,183,"Atlántico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena, Sucre",40,35,35,20
+Valle de Tenza,/viajes/pasajes-de-bus-valle-de-tenza,22700,naam,1,143,5,"Boyacá, Cundinamarca",24,18,18,4
+Velotax,/viajes/pasajes-de-bus-velotax,36797,naam,1,1114,23,"Caldas, Cauca, Cundinamarca, Risaralda, Tolima, Valle del Cauca",20,20,20,15
+Palomino,,15984,alleen in ritten,0,14,1,,,,,
+America Express,,16457,alleen in ritten,0,7,1,,,,,
+OL_Colombiatest,,20209,alleen in ritten,0,89,1,Antioquia,,,,
+Cootransgar,,21599,alleen in ritten,0,210,6,Huila,,,,
+Cotracegua,,22338,alleen in ritten,0,308,8,"Atlántico, Cesar, Magdalena",,,,
+Cootranstame,,22356,alleen in ritten,0,280,20,"Arauca, Norte de Santander, Santander",,,,
+Cootranar,,22570,alleen in ritten,0,19,5,"Antioquia, Nariño",,,,
+Flota Granada,,23952,alleen in ritten,0,21,3,Antioquia,,,,
+Transportes Apia,,25445,alleen in ritten,0,515,4,Risaralda,,,,
+Cootransaraucana,,25664,alleen in ritten,0,252,3,Arauca,,,,
+Transporte Elegant Bus,,26387,alleen in ritten,0,28,1,,,,,
+Divino Señor Tours,,26479,alleen in ritten,0,14,1,,,,,
+Cootrachica,,26570,alleen in ritten,0,3738,21,Boyacá,,,,
+Cootaxtambo,,27476,alleen in ritten,0,182,2,Nariño,,,,
+Waybus,,27509,alleen in ritten,0,6,1,,,,,
+Transportes Judith,,31365,alleen in ritten,0,21,1,,,,,
+Cootraur,,31890,alleen in ritten,0,849,12,Antioquia,,,,
+Anita Tours - Continental Pacifico,,32229,alleen in ritten,0,21,1,,,,,
+Cootrasoata,,34323,alleen in ritten,0,56,2,Boyacá,,,,
+La Costeña Veloz,,35174,alleen in ritten,0,175,12,"Atlántico, Bolívar, Cesar, Magdalena",,,,
+Transportes Molina Peru,,35355,alleen in ritten,0,30,1,,,,,
+Cootransmayo,,35860,alleen in ritten,0,6753,146,"Caldas, Caquetá, Cauca, Cundinamarca, Huila, Nariño, Putumayo, Valle del Cauca",,,,
+Transporte Saywa,,35901,alleen in ritten,0,13,1,,,,,
+Expreso Jireh,,35958,alleen in ritten,0,6,1,,,,,
+Turismo Dias,,36011,alleen in ritten,0,28,1,,,,,
+Cootransguamo,,36080,alleen in ritten,0,420,6,"Cundinamarca, Tolima",,,,
+Transportes Punto Original,,36574,alleen in ritten,0,6,1,,,,,
+Via Sac,,36665,alleen in ritten,0,54,3,,,,,
+Transportes Sagitario,,36972,alleen in ritten,0,21,1,,,,,
+Tour Perú Vip Libertadores,,37328,alleen in ritten,0,2,1,,,,,
+Expreso Paulino,,37384,alleen in ritten,0,7,1,,,,,
+Cootransuroccidente,,37702,alleen in ritten,0,3207,63,"Antioquia, Bolívar",,,,
+Molina Union,,38010,alleen in ritten,0,6,1,,,,,
+Colombiatest1,,38231,alleen in ritten,0,35,1,Antioquia,,,,
