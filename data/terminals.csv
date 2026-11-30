@@ -8,7 +8,7 @@ CO001571,Terminal de Pasto,Nariño,https://terminalpasto.gov.co/,https://termina
 CO001578,Terminal de Barranquilla,Atlántico,https://www.ttbaq.com.co/,,geen_lijst,2026-11-30,"site noemt alleen ""meer dan tien bedrijven""; verkoop via Pinbus"
 CO001585,Terminal de Palmira,Valle del Cauca,https://www.laterminal.com.co/,,niet_in_gebruik,2026-11-30,"nieuwe terminal, nog in aanbouw"
 CO001587,Terminal de Manizales,Caldas,https://www.terminaldemanizales.com.co/,,geblokkeerd,2026-11-30,robots.txt verbiedt WebFetch; browser nog proberen
-CO001591,Terminal de Cali,Valle del Cauca,https://www.terminalcali.com/,https://terminalcali.com/informacion-al-viajero/,todo,2026-11-30,grote tabel bestemming x bedrijf; met browser uitlezen
+CO001591,Terminal de Cali,Valle del Cauca,https://www.terminalcali.com/,https://terminalcali.com/informacion-al-viajero/,klaar,2026-11-30,"TablePress-tabel: 487 ritregels, 65 bedrijfsnamen (incl. spellingsvarianten); pagina laatst gewijzigd 2024-02-11 (WP-API)"
 CO001693,Terminal de San Gil,Santander,https://terminalsangil.gov.co/,https://terminalsangil.gov.co/,klaar,2026-11-30,13 taquilla's met telefoon en website
 CO001793,Terminal de Valledupar,Cesar,http://www.terminaldetransportesdevalledupar.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
 CO001794,Terminal de Buga,Valle del Cauca,https://www.terminaldebuga.com/,,todo,2026-11-30,bedrijven via hover (JS); browser nog proberen
