@@ -16,7 +16,7 @@ CO001796,Terminal de Cartagena,Bolívar,https://www.terminaldecartagena.com/,htt
 CO001806,Terminal de Bucaramanga,Santander,https://terminalbucaramanga.com/,https://terminalbucaramanga.com/es/directorio-de-empresas,klaar,2026-11-30,"24 bedrijven, alleen telefoons"
 CO001827,Terminal de Florencia,Caquetá,https://terminalflorencia.com/,https://terminalflorencia.com/#/,klaar,2026-11-30,"8 bedrijven op de homepage, elk met detailpagina (NIT, adres, e-mail, telefoon); verkoop via terminalflorencia.redbus.co"
 CO001832,Terminal de Garzon,Huila,https://www.terminalgarzon.com/,https://www.terminalgarzon.com/,klaar,2026-11-30,12 namen uit logo's
-CO001839,Terminal de Ipiales,Nariño,http://www.terminalipiales.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
+CO001839,Terminal de Ipiales,Nariño,http://www.terminalipiales.gov.co/,,onbereikbaar,2026-11-30,"Site laadt niet (timeout 30-11-2026, http en https)"
 CO001840,Terminal de Popayan,Cauca,https://terminalpopayan.com/,https://terminalpopayan.com/,klaar,2026-11-30,17 namen uit logo's
 CO001841,Terminal de Tulua,Valle del Cauca,https://terminaltulua.com/,,geen_lijst,2026-11-30,"alleen ""22 empresas""; geen namen"
 CO001976,Terminal de Cucuta,Norte de Santander,https://home.terminalcucuta.gov.co/,https://home.terminalcucuta.gov.co/empresas-de-transportes/,klaar,2026-11-30,"26 bedrijven met telefoon, alleen als afbeelding op de pagina (handmatig overgenomen)"
@@ -32,7 +32,7 @@ CO002159,Terminal De Chiquinquira,Boyacá,https://www.terminaldechiquinquira.com
 CO002184,Terminal de Girardot,Cundinamarca,https://www.terminalgirardot.com/,https://www.terminalgirardot.com/,klaar,2026-11-30,"25 logo's met link, geen namen"
 CO002236,Terminal de Monteria,Córdoba,https://www.terminaldemonteria.com/,https://www.terminaldemonteria.com/servicios,klaar,2026-11-30,16 bedrijven; /viajar heeft per bestemming horario/frequentie
 CO002237,Terminal de Sogamoso,Boyacá,https://www.terminalsogamoso.com.co/,,onbereikbaar,2026-11-30,robots.txt niet leesbaar; browser nog proberen
-CO002304,Terminal de Duitama,Boyacá,https://www.terminalduitama.com/,,todo,2026-11-30,Directorio-de-Empresas is een demo-pagina; browser nog proberen
-CO002312,Terminal de Honda,Tolima,https://terminalhonda.com/,,todo,2026-11-30,JS-site; browser nog proberen
+CO002304,Terminal de Duitama,Boyacá,https://www.terminalduitama.com/,,geen_lijst,2026-11-30,terminalduitama.com is een Wayback-Downloader-demo: alleen 4 paginas werken; Directorio-de-Empresas en Horarios leeg. Web.archive.org niet bereikbaar vanuit hier
+CO002312,Terminal de Honda,Tolima,https://terminalhonda.com/,https://terminalhonda.com/,klaar,2026-11-30,"19 logos in carrousel (site zegt ""más de 18 empresas""); verkoop via redBus"
 CO002354,Terminal de Fusagasuga,Cundinamarca,https://eice-terminal-de-transportes-de-fusagasuga.micolombiadigital.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
 CO002387,Terminal de Pitalito,Huila,https://tuterminalpitalito.com/,https://tuterminalpitalito.com/destinos-n/,geen_lijst,2026-11-30,alleen bestemmingen; verkoop via redBus
