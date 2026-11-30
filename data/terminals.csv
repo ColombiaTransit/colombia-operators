@@ -1,0 +1,38 @@
+stop_id,name,department,website,operators_url,status,checked,notes
+CO001421,Terminal de Caucasia,Antioquia,https://www.tetracauca.co/,,onbereikbaar,2026-11-30,robots.txt niet leesbaar via WebFetch; browser nog proberen
+CO001432,Terminal del Sur,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,gedeeltelijk,2026-11-30,lijst voor Norte+Sur samen (raw/MEDELLIN.csv); verdeling per terminal via detailpagina's nog doen
+CO001433,Terminal del Norte,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,gedeeltelijk,2026-11-30,zie CO001432
+CO001490,Terminal de La Ceja,Antioquia,https://www.citlaceja.com.co/,,onbereikbaar,2026-11-30,robots.txt niet leesbaar; browser nog proberen
+CO001554,Terminal de Santa Marta,Magdalena,https://terminaldesantamarta.com/,https://terminaldesantamarta.com/home,klaar,2026-11-30,13 bestemmingen met vertrektijden per vervoerder (raw/departures)
+CO001571,Terminal de Pasto,Nariño,https://terminalpasto.gov.co/,https://terminalpasto.gov.co/servicios/servicios-a-la-ciudadania/directorio-de-empresas/,klaar,2026-11-30,35 bedrijven met bestemmingen
+CO001578,Terminal de Barranquilla,Atlántico,https://www.ttbaq.com.co/,,geen_lijst,2026-11-30,"site noemt alleen ""meer dan tien bedrijven""; verkoop via Pinbus"
+CO001585,Terminal de Palmira,Valle del Cauca,https://www.laterminal.com.co/,,niet_in_gebruik,2026-11-30,"nieuwe terminal, nog in aanbouw"
+CO001587,Terminal de Manizales,Caldas,https://www.terminaldemanizales.com.co/,,geblokkeerd,2026-11-30,robots.txt verbiedt WebFetch; browser nog proberen
+CO001591,Terminal de Cali,Valle del Cauca,https://www.terminalcali.com/,https://terminalcali.com/informacion-al-viajero/,todo,2026-11-30,grote tabel bestemming x bedrijf; met browser uitlezen
+CO001693,Terminal de San Gil,Santander,https://terminalsangil.gov.co/,https://terminalsangil.gov.co/,klaar,2026-11-30,13 taquilla's met telefoon en website
+CO001793,Terminal de Valledupar,Cesar,http://www.terminaldetransportesdevalledupar.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
+CO001794,Terminal de Buga,Valle del Cauca,https://www.terminaldebuga.com/,,todo,2026-11-30,bedrijven via hover (JS); browser nog proberen
+CO001796,Terminal de Cartagena,Bolívar,https://www.terminaldecartagena.com/,https://www.terminaldecartagena.com/empresas-de-transporte/,klaar,2026-11-30,23 bedrijven
+CO001806,Terminal de Bucaramanga,Santander,https://terminalbucaramanga.com/,https://terminalbucaramanga.com/es/directorio-de-empresas,klaar,2026-11-30,"24 bedrijven, alleen telefoons"
+CO001827,Terminal de Florencia,Caquetá,https://terminalflorencia.com/,,todo,2026-11-30,JS-site; browser nog proberen
+CO001832,Terminal de Garzon,Huila,https://www.terminalgarzon.com/,https://www.terminalgarzon.com/,klaar,2026-11-30,12 namen uit logo's
+CO001839,Terminal de Ipiales,Nariño,http://www.terminalipiales.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
+CO001840,Terminal de Popayan,Cauca,https://terminalpopayan.com/,https://terminalpopayan.com/,klaar,2026-11-30,17 namen uit logo's
+CO001841,Terminal de Tulua,Valle del Cauca,https://terminaltulua.com/,,geen_lijst,2026-11-30,"alleen ""22 empresas""; geen namen"
+CO001976,Terminal de Cucuta,Norte de Santander,https://home.terminalcucuta.gov.co/,https://home.terminalcucuta.gov.co/empresas-de-transportes/,todo,2026-11-30,pagina leeg via WebFetch; browser nog proberen
+CO002028,Terminal de Ibague,Tolima,https://terminalibague.com/,https://terminalibague.com/,klaar,2026-11-30,30 namen uit logo's
+CO002033,Terminal del Sur,Bogotá D.C.,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,https://www.terminaldetransporte.gov.co/consulta-de-destinos/,todo,2026-11-30,Looker Studio-rapport (3 terminals)
+CO002034,Terminal Satelite Norte,Bogotá D.C.,https://www.terminaldetransporte.gov.co/terminales/terminal-del-norte,https://www.terminaldetransporte.gov.co/consulta-de-destinos/,todo,2026-11-30,zie CO002033
+CO002035,Terminal Salitre,Bogotá D.C.,https://www.terminaldetransporte.gov.co/terminales/terminal-salitre,https://www.terminaldetransporte.gov.co/consulta-de-destinos/,todo,2026-11-30,zie CO002033
+CO002091,Terminal de Villavicencio,Meta,https://ttvillavo.co/,,onbereikbaar,2026-11-30,client_error; browser nog proberen
+CO002095,Terminal de Melgar,Tolima,https://www.terminalmelgar.com/,https://www.terminalmelgar.com/,klaar,2026-11-30,20 namen uit logo's
+CO002097,Terminal de Neiva,Huila,https://www.elterminalneiva.com/,https://elterminalneiva.com/empresas-afiliadas/,klaar,2026-11-30,"27 bedrijven met telefoon, website, dekking"
+CO002098,Terminal de Pereira,Risaralda,http://www.terminalpereira.com/ttp/,,geblokkeerd,2026-11-30,robots.txt; browser nog proberen
+CO002159,Terminal De Chiquinquira,Boyacá,https://www.terminaldechiquinquira.com/,https://www.terminaldechiquinquira.com/directorio-empresas,klaar,2026-11-30,18 bedrijven; opmaak rommelig
+CO002184,Terminal de Girardot,Cundinamarca,https://www.terminalgirardot.com/,https://www.terminalgirardot.com/,klaar,2026-11-30,"25 logo's met link, geen namen"
+CO002236,Terminal de Monteria,Córdoba,https://www.terminaldemonteria.com/,https://www.terminaldemonteria.com/servicios,klaar,2026-11-30,16 bedrijven; /viajar heeft per bestemming horario/frequentie
+CO002237,Terminal de Sogamoso,Boyacá,https://www.terminalsogamoso.com.co/,,onbereikbaar,2026-11-30,robots.txt niet leesbaar; browser nog proberen
+CO002304,Terminal de Duitama,Boyacá,https://www.terminalduitama.com/,,todo,2026-11-30,Directorio-de-Empresas is een demo-pagina; browser nog proberen
+CO002312,Terminal de Honda,Tolima,https://terminalhonda.com/,,todo,2026-11-30,JS-site; browser nog proberen
+CO002354,Terminal de Fusagasuga,Cundinamarca,https://eice-terminal-de-transportes-de-fusagasuga.micolombiadigital.gov.co/,,todo,2026-11-30,JS-site; browser nog proberen
+CO002387,Terminal de Pitalito,Huila,https://tuterminalpitalito.com/,https://tuterminalpitalito.com/destinos-n/,geen_lijst,2026-11-30,alleen bestemmingen; verkoop via redBus
