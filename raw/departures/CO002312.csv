@@ -1,0 +1,13 @@
+destination,departure,arrival,source_name,frequency,notes
+Bogotá,05:00,07:30,Rapido Tolima,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Bogotá,08:30,11:00,Expreso Bolivariano,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Bogotá,14:00,16:30,Rapido Tolima,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Medellín,06:00,11:45,Expreso Brasilia,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Medellín,15:30,21:15,Rapido Ochoa,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Ibagué,06:30,07:45,Cootranshuila,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Ibagué,10:00,11:15,Expreso Bolivariano,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Ibagué,16:00,17:15,Cootranshuila,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Manizales,07:00,10:00,Expreso Palmira,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+La Dorada,05:30,06:15,Trans La Dorada,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+La Dorada,12:00,12:45,Trans La Dorada,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
+Mariquita,06:00,06:30,Cootranshuila,Diario,"VERDACHT: lijkt voorbeelddata (Honda-Bogotá 2u30, Honda-Ibagué 1u15 onrealistisch); niet gebruiken"
