@@ -1,6 +1,6 @@
 name,aliases,terminals,n_terminals,phone,website,gtfs_slug,gtfs_status,gtfs_feed,gtfs_source
 Arizona,Arizona,Satelite Norte,1,,,,,,
-Autofusa,AUTOFUSA; Autofusa; AutofusaFusa; autofusa,Fusagasuga; Girardot; Ibague; Melgar; Salitre; Sur,6,3004404930,https://www.autofusa.com/,,,,
+Autofusa,AUTOFUSA; Autofusa; AutofusaFusa; autofusa,Fusagasuga; Girardot; Ibague; Melgar; Salitre; Sur,6,3004404930,https://www.autofusa.com/,autofusa,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/autofusa.zip,https://www.autofusa.com/tiquetes1n.php (online ticket search; weekly scraper)
 Autolujo,Autolujo S.A,Manizales,1,MICRO 3136586273 / CAM 3014802485,,,,,
 Autonilo,Autonilo,Melgar,1,,,autos-nilo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/autos-nilo.zip,https://autosnilo.com/rutas.html
 Autopanamericano,Autopanamericano,Pasto,1,602 773 6340 / 602 730 9221 / 310 282 7878,,,,,
