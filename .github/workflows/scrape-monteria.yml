@@ -1,0 +1,28 @@
+name: scrape-monteria
+
+# Reads the Terminal de Montería "Viajar" page (JavaScript dropdown, one destination at a time)
+# with a headless browser and commits raw/departures/CO002236.csv.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - run: python scripts/scrapers/monteria.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw/departures/CO002236.csv
+          git diff --cached --quiet || { git commit -m "Terminal de Montería: destinations and schedules (scraper)"; git push; }
