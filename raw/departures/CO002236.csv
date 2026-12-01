@@ -1,0 +1,154 @@
+destination,source_name,phone,vehicle,horario,via,duration,website
+AGUACHICA,EXPRESO BRASILIA,#502,Bus Lujo,Un (1) horario 5:00 pm,Sincelejo,8 horas,https://www.expresobrasilia.com/
+AGUACHICA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 5:00 pm,Sincelejo,8 horas,https://www.copetran.com/
+APARTADÓ,COOINTUR,3113898660,Microbús - van,Desde las 3:00 am hasta las 6:00 pm Cada 25 minutos,Arboletes,4 horas,http://www.coointur.co/home
+APARTADÓ,GÓMEZ HERNANDEZ,3206893401,Microbús - van,Desde las 7:00 am hasta las 4:00 pm Cada 40 minutos,Arboletes,4 horas,https://www.transportesgomezhernandez.com/
+APARTADÓ,SOTRACOR,6047822413,Van,Desde las 3:00 am hasta las 7:00 pm Cada 25 minutos,Arboletes,4 horas,https://sotracor.gsabc.co/
+ARACHE,TUCURÁ,3126152210,Buseta,Dos (2) horarios 09:00 am 04:00 pm,Ciénaga de Oro,1 hora,
+ARBOLETES,GÓMEZ HERNANDEZ,3206893401,Microbús - van,Desde las 4:00 am hasta las 5:00 pm Cada 25 minutos,Arboletes,1 hora,https://www.transportesgomezhernandez.com/
+ARBOLETES,SOTRACOR,6047822413,Bus,Desde las 6:00 am hasta las 05:00 pm Cada 20 minutos,Arboletes,1 hora,https://sotracor.gsabc.co/
+ARJONA,EXPRESO BRASILIA,#502,---,---,---,---,https://www.expresobrasilia.com/
+ARJONA,SOTRACOR,6047822413,---,---,---,---,https://sotracor.gsabc.co/
+ARJONA,EXPRESO BRASILIA,#502,---,---,---,---,https://www.expresobrasilia.com/
+ARJONA,TORCOROMA,3017658343,---,---,---,---,
+AYAPEL,SOTRACOR,6047822413,Buseta,Cinco (5) horarios 6:30 am 10:20 am 10:30 am 1:30 pm 6:30 pm,Planeta Rica,3 horas y 30 minutos,https://sotracor.gsabc.co/
+AYAPEL,TUCURÁ,3126152210,Buseta,Tres (3) horarios 7:20 am 12:45 pm 4:15 pm,Planeta Rica,3 horas y 30 minutos,
+BAJIRÁ,COOINTUR,3113898660,Microbús,Dos (2) horarios 06:00 am 08:00 am,Apartadó,6 horas,http://www.coointur.co/home
+BARRANCABERMEJA,EXPRESO BRASILIA,#502,Bus Lujo,Un (1) horario 3:00 pm,Bosconia Plato Magdalena,20 horas,https://www.expresobrasilia.com/
+BARRANQUILLA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 5:00 pm,Sincelejo,5 horas,https://www.copetran.com/
+BARRANQUILLA,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 4:00 am hasta las 10:00 pm Cada hora,Sincelejo,6 horas,https://www.expresobrasilia.com/
+BARRANQUILLA,TORCOROMA,3017658343,Bus,Desde las 6:30 am hasta las 4:00 pm Cada media hora,Sincelejo,5 horas,
+BARRANQUILLA,TRANSPORTES GONZALEZ,7856526,Van,Desde las 3:00 am hasta las 5:00 pm Cada hora,Sincelejo,6 horas,https://transgonzalez.com/
+BARRANQUILLA,TRANSPORTES LUZ,3126192067,Microbús - van,Desde las 5:00 am hasta las 6:00 pm Cada hora,Sincelejo,6 horas,https://transportesluz.com/
+BARRANQUILLA,UNITRANSCO,#502,Bus,Dos (2) primeros horarios 3:00 am 5:00 am. Cada media hora hasta las 10:00 pm,Sincelejo,7 horas,https://www.unitransco.com/
+BOGOTÁ,COPETRAN,3202721014,Bus Lujo,Un (1) horario 4:00 pm,"Plato, Magdalena",20 horas,https://www.copetran.com/
+BOGOTÁ,EXPRESO BRASILIA,#502,Bus Lujo,Seis (6) horarios 7:30 am 11:00 am 1:30 pm 2:15 pm 6:00 pm 8:00 pm,"Medellín o Plato, Magdalena",18 horas,https://www.expresobrasilia.com/
+BOGOTÁ,RAPIDO OCHOA,3128431374,Bus Lujo,Un (1) horario 8:00 pm,Medellín,18 horas,https://www.rapidoochoa.com/
+BOSCONIA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 6:00 pm,"Plato, Magdalena",7 horas,https://www.copetran.com/
+BUCARAMANGA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 6:00 pm,"Plato, Magdalena",14 horas,https://www.copetran.com/
+BUCARAMANGA,EXPRESO BRASILIA,#502,Bus Lujo,Dos (2) horarios 1:30 pm 5:00 pm,"Bosconia, Cesar",14 horas,https://www.expresobrasilia.com/
+BUENOS AIRES,SOTRACOR,6047822413,Bus,Dos (2) horarios 8:00 am 4:00 pm,"Kilometro 30, San Jacinto, Chulum, Shangai",1 hora,https://sotracor.gsabc.co/
+CANALETE,SOTRACOR,6047822413,Bus,Dos (2) horarios 9:30 am 2:00 pm,"Canales, Cadillo, Rincón Caliente, Tres Esquinas,",1 hora,https://sotracor.gsabc.co/
+CARAMELO,TUCURÁ,3126152210,Bus,Un (1) horario 10:30 am,"Los Volcanes, El Viviano, Valentina, La Trinchera,",,
+CARTAGENA,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 5:00 am hasta las 5:00 pm Cada hora,Lorica o Sincelejo,6 horas,https://www.expresobrasilia.com/
+CARTAGENA,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 3:00 pm Cada hora,Lorica,5 horas,https://sotracor.gsabc.co/
+CARTAGENA,TORCOROMA,3017658343,Buseta - Van,Desde las 7:00 am hasta las 12:00 pm,Lorica,5 horas,
+CARTAGENA,TRANSPORTES GONZALEZ,7856526,Buseta - Van,Desde las 3:00 am hasta las 7:00 pm Cada hora,Sincelejo,5 horas,https://transgonzalez.com/
+CARTAGENA,TRANSPORTES LUZ,3126192067,Van,Desde las 4:00 am hasta las 7:00 pm Cada hora,Tolú,4 horas,https://transportesluz.com/
+CARTAGENA,UNITRANSCO,#502,Bus,Desde las 5:00 am hasta las 5:00 pm Cada hora,Lorica o Sincelejo,6 horas,https://www.unitransco.com/
+CAUCASIA,SOTRACOR,6047822413,Buseta - Van,Buseta: Cada hora desde las 4:00 am a 5:30 pm Van: Cada hora desde las 6:00 am a 7:00 pm,Planeta Rica,Bus:,https://sotracor.gsabc.co/
+CAUCASIA,TUCURÁ,3126152210,Buseta - Van,Buseta: Cada hora desde las 4:00 am a 5:30 pm Van: Cada hora desde las 6:00 am a 7:00 pm,Planeta Rica,Bus:,
+CERETÉ,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 7:30 pm Cada 7 minutos,Mocarí,30 Minutos,
+CERETÉ,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 7:30 pm Cada 7 minutos,Mocarí,30 Minutos,https://sotracor.gsabc.co/
+CHIGORODÓ,COOINTUR,3113898660,Microbús,Desde las 6:00 am hasta las 03:00 pm Cada 50 minutos,Apartadó,5 horas,http://www.coointur.co/home
+CHIGORODÓ,GÓMEZ HERNANDEZ,3206893401,Buseta - Van,Desde las 7:00 am hasta las 4:00 pm Cada 50 minutos,Apartadó,5 horas,https://www.transportesgomezhernandez.com/
+CHIMÁ,TUCURÁ,3126152210,Buseta,Dos (2) horarios 9:00 am 4:00 pm,Ciénaga de Oro,1 hora y 30 minutos,
+CHINÚ,TORCOROMA,3017658343,Bus,Desde las 6:00 am hasta las 4:00 pm Cada hora,Sahagún,1 hora y 15 minutos,
+CHINÚ,TRANSPORTES GONZALEZ,7856526,Microbús - Van,Desde las 6:00 am hasta las 6:00 pm Cada 20 minutos,Sahagún,1 hora y 15 minutos,https://transgonzalez.com/
+CHINÚ,TRANSPORTES LUZ,3126192067,Automóvil - Van,Desde las 4:00 am hasta las 7:00 pm Cada 20 minutos,Sahagún,1 hora y 15 minutos,https://transportesluz.com/
+COTORRA,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,https://sotracor.gsabc.co/
+COTORRA,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,
+COVEÑAS,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 5:00 am hasta las 5:00 pm Cada hora,Lorica,2 horas,https://www.expresobrasilia.com/
+COVEÑAS,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 5:00 pm Cada hora,Lorica,1 hora y 40 minutos,https://sotracor.gsabc.co/
+COVEÑAS,TORCOROMA,3017658343,Van,Desde las 4:00 am hasta las 6:00 pm Cada hora,Lorica,2 horas,
+COVEÑAS,TRANSPORTES LUZ,3126192067,Microbús,Desde las 4:00 am hasta las 7:00 pm Cada hora,Lorica,1 hora y 40 minutos,https://transportesluz.com/
+COVEÑAS,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 6:00 pm Cada hora,Lorica,1 hora y 40 minutos,
+CUCUTA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 3:00 pm,Ocaña,20 horas,https://www.copetran.com/
+CUCUTA,EXPRESO BRASILIA,#502,Bus Lujo,Dos (2) horarios 11:00 am 1:30 pm,"Ocaña, Bucaramanga",16 horas,https://www.expresobrasilia.com/
+EL CARITO,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,https://sotracor.gsabc.co/
+EL CARITO,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,
+LA APARTADA (AYAPEL),SOTRACOR,6047822413,Buseta,Cinco (5) horarios 6:30 am 10:20 am 10:30 am 1:30 pm 6:30 pm,Planeta Rica,3 horas,https://sotracor.gsabc.co/
+LA APARTADA (AYAPEL),TUCURÁ,3126152210,Buseta,Tres (3) horarios 7:20 am 12:45 pm 4:15 pm,Planeta Rica,3 horas,
+LA MANTA,TUCURÁ,3126152210,Bus,Un (1) horario 11:45 am,"Kilometro 22, El Corozo, Los Limones, La Manta, La",1 hora y 30 minutos,
+LAS FLORES (MOÑITOS),SOTRACOR,6047822413,,,,,https://sotracor.gsabc.co/
+LAS PALOMAS,TUCURÁ,3126152210,Bus,Un (1) horario 12:00 pm,"Las Palomas, Nuevo Horizonte",1 hora y 30 minutos,
+LORICA,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,1 hora y 20 minutos,https://sotracor.gsabc.co/
+LORICA,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,1 hora y 20 minutos,
+LOS CÓRDOBAS,SOTRACOR,6047822413,,,,,https://sotracor.gsabc.co/
+MAGANGUE,TRANSPORTES GONZALEZ,7856526,Buseta,Dos (2) horarios 10:30 am 12:45 pm Domingos y Festivos no viajan directo,Sincelejo,4 horas,https://transgonzalez.com/
+MAICAO,COPETRAN,3202721014,Bus Lujo,Un (1) horario 5:00 pm,Barranquilla,12 horas,https://www.copetran.com/
+MAICAO,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 4:45 am hasta las 10:00 pm Cada hora,Barranquilla,12 horas,https://www.expresobrasilia.com/
+MAICAO,TORCOROMA,3017658343,Bus,Un (1) horario 4:30 pm,Barranquilla,12 horas,
+MARIA LA BAJA,SOTRACOR,6047822413,---,---,---,---,https://sotracor.gsabc.co/
+MARIA LA BAJA,EXPRESO BRASILIA,#502,---,---,---,---,https://www.expresobrasilia.com/
+MARIA LA BAJA,TORCOROMA,3017658343,---,---,---,---,
+MATA DE CAÑA,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,https://sotracor.gsabc.co/
+MATA DE CAÑA,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,
+MEDELLIN,EXPRESO BRASILIA,#502,Bus Lujo,Siete (7) horarios 6:30 am 12:00 pm 4:00 pm 5:00 pm 7:00 pm 9:00 pm,Caucasia,9 horas,https://www.expresobrasilia.com/
+MEDELLIN,RAPIDO OCHOA,3128431374,Bus Lujo,Seis (6) horarios 8:00 am 9:00 am 8:00 pm 9:00 pm 10:00 pm 10:30 pm,Caucasia,9 horas,https://www.rapidoochoa.com/
+MEDELLIN,TRANSPORTES LUZ,3126192067,Van,Desde las 5:00 am hasta las 9:00 pm Cada dos horas,Caucasia,8 horas,https://transportesluz.com/
+MONTELÍBANO,SOTRACOR,6047822413,Buseta Van,Desde las 4:00 am hasta las 6:00 pm Cada hora,Planeta Rica,2 horas,https://sotracor.gsabc.co/
+MONTELÍBANO,TRANSPORTES LUZ,3126192067,Van,Desde las 6:00 am hasta las 4:00 pm Cada hora,Planeta Rica,2 horas,https://transportesluz.com/
+MONTELÍBANO,TRANSPORTES SAN JORGE,,Van,Desde las 8:00 am hasta las 4:00 pm Cada hora,Planeta Rica,2 horas,
+MONTELÍBANO,TUCURÁ,3126152210,Buseta,Cinco (5) horarios 5:45 am 6:15 am 11:45 am 12:15 pm 03:15 pm 05:45 am,Planeta Rica,2 horas,
+MOÑITOS,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,https://sotracor.gsabc.co/
+MOÑITOS,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,
+MORINDÓ,TUCURÁ,3126152210,Bus,Un (1) horario 11:20 am,"Morindó, Santa Cruz, Santana, Central, Santo Domin",1 hora y 30 minutos,
+MULATOS,GÓMEZ HERNANDEZ,3206893401,Buseta,Desde las 7:00 am hasta las 4:00 pm Cada 45 minutos,Arboletes,3 horas,https://www.transportesgomezhernandez.com/
+NECOCLÍ,COOINTUR,3113898660,Microbús,Desde las 4:00 am hasta las 6:00 pm Cada 30 minutos,Arboletes,2 horas y 30 minutos,http://www.coointur.co/home
+NECOCLÍ,GÓMEZ HERNANDEZ,3206893401,Buseta y V,Desde las 6:00 am hasta las 3:00 pm Cada 30 minutos,Arboletes,2 horas y 30 minutos,https://www.transportesgomezhernandez.com/
+NECOCLÍ,SOTRACOR,6047822413,Van,Desde las 3:00 am hasta las 7:00 pm Cada 30 minutos,Arboletes,2 horas y 30 minutos,https://sotracor.gsabc.co/
+NUEVA LUCÍA,SOTRACOR,6047822413,Bus,Dos (2) horarios 11:00 am 4:00 pm,"Manchego, La Poza, Cuatro Puertas, El León",1 hora y 30 minutos,https://sotracor.gsabc.co/
+NUEVA LUCÍA,TUCURÁ,3126152210,Bus,Dos (2) horarios 11:00 am 4:00 pm,"Manchego, La Poza, Cuatro Puertas, El León",1 hora y 30 minutos,
+OCAÑA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 5:00 pm,Barranquilla,15 horas,https://www.copetran.com/
+PALO DE AGUA,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,https://sotracor.gsabc.co/
+PALO DE AGUA,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,45 minutos,
+PLANETA RICA,MONTRA,,Microbús,Desde las 5:00 am hasta las 7:00 pm Cada 15 minutos,Kilometro 15,1 hora,
+PLANETA RICA,RÁPIDO DEL CARMEN,,Microbús,Desde las 5:00 am hasta las 7:00 pm Cada 15 minutos,Kilometro 15,1 hora,http://rapidoelcarmen.com.co/
+PLANETA RICA,SOTRACOR,6047822413,Microbús,Desde las 5:00 am hasta las 7:00 pm Cada 15 minutos,Kilometro 15,1 hora,https://sotracor.gsabc.co/
+PLANETA RICA,TUCURÁ,3126152210,Microbús,Desde las 5:00 am hasta las 7:00 pm Cada 15 minutos,Kilometro 15,1 hora,
+PUERTO ESCONDIDO,SOTRACOR,6047822413,Van,Desde las 5:30 am hasta las 3:00 pm Cada hora,"El Ébano, Canalete, Aguas Vivas, Puerta Florida, L",1 hora,https://sotracor.gsabc.co/
+PUERTO ESCONDIDO,TUCURÁ,3126152210,Van,Desde las 5:30 am hasta las 3:00 pm Cada hora,"El Ébano, Canalete, Aguas Vivas, Puerta Florida, L",1 hora,
+PUERTO LIBERTADOR,SOTRACOR,6047822413,Buseta,Cuatro (4) horarios 4:00 am 9:40 am 11:00 am 2:00 pm,Montelíbano,2 horas,https://sotracor.gsabc.co/
+PUERTO LIBERTADOR,TUCURÁ,3126152210,Buseta,Cuatro (4) horarios 6:30 am 11:00 am 1:30 pm 3:30 pm,Montelíbano,2 horas,
+RIOHACHA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 5:00 pm,Barranquilla,12 horas,https://www.copetran.com/
+SAHAGÚN,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 5:00 am hasta las 8:00 pm Cada media hora,Ciénaga de Oro,1 hora,https://www.expresobrasilia.com/
+SAHAGÚN,SOTRACOR,6047822413,Automóvil,Desde las 8:00 am hasta las 7:00 pm Cada hora,Ciénaga de Oro,1 hora,https://sotracor.gsabc.co/
+SAHAGÚN,TORCOROMA,3017658343,Buseta,Desde las 5:00 am hasta las 4:00 pm Cada hora,Ciénaga de Oro,1 hora,
+SAHAGÚN,TRANSPORTES GONZALEZ,7856526,Automóvil,Desde las 5:00 am hasta las 7:00 pm Cada 20 minutos,Ciénaga de Oro,1 hora,https://transgonzalez.com/
+SAHAGÚN,TRANSPORTES LUZ,3126192067,Automóvil,Desde las 5:00 am hasta las 7:00 pm Cada hora,Ciénaga de Oro,1 hora,https://transportesluz.com/
+SAHAGÚN,TUCURÁ,3126152210,Buseta,Desde las 5:00 am hasta las 4:30 pm Cada hora,Ciénaga de Oro,2 horas,
+SAN ANTERO,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 5:00 pm Cada hora,Lorica,2 horas,https://sotracor.gsabc.co/
+SAN ANTERO,TUCURÁ,3126152210,Buseta,Desde las 4:00 am hasta las 6:00 pm Cada hora,Lorica,2 horas,
+SAN BERNARDO DEL VIENTO,EXPREVIENSA,,Microbús,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,
+SAN BERNARDO DEL VIENTO,SOTRACOR,6047822413,Buseta,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,https://sotracor.gsabc.co/
+SAN BERNARDO DEL VIENTO,TUCURÁ,3126152210,Buseta,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,
+SAN JOSÉ DE URÉ,EXPREVIENSA,,Microbús,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,
+SAN JOSÉ DE URÉ,SOTRACOR,6047822413,Buseta,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,https://sotracor.gsabc.co/
+SAN JOSÉ DE URÉ,TUCURÁ,3126152210,Buseta,Desde las 4:15 am hasta las 5:30 pm Cada hora,Lorica,2 horas y 30 minutos,
+SAN JUAN DE URABÁ,COOINTUR,3113898660,Microbús,Desde las 6:00 am hasta las 5:00 pm Cada hora,Arboletes,2 horas,http://www.coointur.co/home
+SAN JUAN DE URABÁ,GÓMEZ HERNANDEZ,3206893401,Microbús,Desde las 6:00 am hasta las 3:00 pm Cada hora,Arboletes,2 horas,https://www.transportesgomezhernandez.com/
+SAN JUAN DE URABÁ,SOTRACOR,6047822413,Microbús,Desde las 4:00 am hasta las 6:00 pm Cada hora,Arboletes,2 horas,https://sotracor.gsabc.co/
+SAN JUAN DE URABÁ,COOINTUR,3113898660,Van,Desde las 6:00 am hasta las 4:00 pm Cada hora,Valencia,3 horas,http://www.coointur.co/home
+SAN JUAN DE URABÁ,SOTRACOR,6047822413,Camioneta Van,Desde las 6:00 am hasta las 4:00 pm Cada hora,Valencia,3 horas,https://sotracor.gsabc.co/
+SAN MARCOS,SOTRACOR,6047822413,Buseta,Un (1) horario 2:30 pm,Sahagún,2 horas y 30 minutos,https://sotracor.gsabc.co/
+SAN MARCOS,TRANSPORTES LUZ,3126192067,Automóvil,Desde las 7:00 am hasta las 6:00 pm Cada hora,Sahagún,2 horas,https://transportesluz.com/
+SAN ONOFRE,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 3:00 pm Cada hora,Lorica,3 horas,https://sotracor.gsabc.co/
+SAN PEDRO DE URABÁ,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 3:00 pm Cada hora,Lorica,3 horas,https://sotracor.gsabc.co/
+SAN PELAYO,SOTRACOR,6047822413,Buseta,Desde las 4:00 am hasta las 8:30 pm Cada 7 minutos,Cereté,30 minutos,https://sotracor.gsabc.co/
+SANTA MARTA,COPETRAN,3202721014,Bus Lujo,Un (1) horario 4:00 pm,Barranquilla,9 horas,https://www.copetran.com/
+SANTAFE DE RALITO,TUCURÁ,3126152210,Bus,Un (1) horario 10:30 am,Tierralta,2 horas,
+SINCELEJO,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 5:00 am hasta las 10:00 pm Cada hora,Sahagún,2 horas,https://www.expresobrasilia.com/
+SINCELEJO,SOTRACOR,6047822413,Buseta,Desde las 5:00 am hasta las 5:00 pm Cada hora,Sahagún,2 horas y media,https://sotracor.gsabc.co/
+SINCELEJO,TORCOROMA,3017658343,Buseta,Desde las 7:00 am hasta las 4:00 pm Cada hora,Sahagún,2 horas y media,
+SINCELEJO,TRANSPORTES GONZALEZ,7856526,Van,Desde las 5:00 am hasta las 7:00 pm Cada hora,Sahagún,2 horas,https://transgonzalez.com/
+SINCELEJO,TRANSPORTES LUZ,3126192067,Automóvil,Desde las 6:00 am hasta las 7:00 pm Cada hora,Sahagún,2 horas,https://transportesluz.com/
+SINCELEJO,TUCURÁ,3126152210,Buseta,Desde las 5:30 am hasta las 4:30 pm Cada hora,Sahagún,2 horas y media,
+SINCELEJO,UNITRANSCO,#502,Bus Lujo,Desde las 4:00 am hasta las 7:00 pm Cada hora,Sahagún,2 horas,https://www.unitransco.com/
+TIERRALTA,COOTRALSINÚ,3116599933,Van,Desde las 5:00 am hasta las 6:00 pm Cada hora,Km 15,2 horas,https://cootralsinu.com/
+TIERRALTA,SOTRACOR,6047822413,Buseta,Desde las 5:00 am hasta las 6:00 pm Cada 15 minutos,Km 15,2 horas,https://sotracor.gsabc.co/
+TIERRALTA,TUCURÁ,3126152210,Buseta,Desde las 5:00 am hasta las 6:00 pm Cada 15 minutos,Km 15,2 horas,
+TOLÚ,EXPRESO BRASILIA,#502,Bus Lujo,Desde las 5:00 am hasta las 5:00 pm Cada hora,Lorica,2 horas,https://www.expresobrasilia.com/
+TOLÚ,SOTRACOR,6047822413,Buseta,Cuatro (4) horarios 8:00 am 10:00 am 3:00 pm 5:00 pm,Lorica,2 horas,https://sotracor.gsabc.co/
+TOLÚ,TRANSPORTES LUZ,3126192067,Microbús,Desde las 4:00 am hasta las 7:00 pm Cada hora,Lorica,2 horas,https://transportesluz.com/
+TOLÚ,TUCURÁ,3126152210,Buseta,Tres (3) horarios 9:00 am 4:00 pm 6:00 pm,Lorica,2 horas,
+TURBACO,SOTRACOR,6047822413,---,---,---,---,https://sotracor.gsabc.co/
+TURBACO,EXPRESO BRASILIA,#502,---,---,---,---,https://www.expresobrasilia.com/
+TURBACO,TORCOROMA,3017658343,---,---,---,---,
+TURBO,COOINTUR,3113898660,Microbús,Desde las 4:00 am hasta las 6:00 pm Cada media hora,Arboletes,3 horas,http://www.coointur.co/home
+TURBO,GÓMEZ HERNANDEZ,3206893401,Buseta,Desde las 7:00 am hasta las 4:00 pm Cada 45 minutos,Arboletes,3 horas,https://www.transportesgomezhernandez.com/
+URÉ,SOTRACOR,6047822413,Bus,Un (1) horario 1:00 pm,Montelíbano,3 horas,https://sotracor.gsabc.co/
+VALENCIA,SOTRACOR,6047822413,Van,Desde las 4:00 am hasta las 6:00 pm Cada hora,Km 15,1 hora y 30 minutos,https://sotracor.gsabc.co/
+VALLEDUPAR,EXPRESO BRASILIA,#502,Bus Lujo,Cuatro (4) horarios 4:30 am 6:00 am 5:30 pm 8:00 pm,Plato Bosconia,8 horas,https://www.expresobrasilia.com/
+VILLANUEVA,TUCURÁ,3126152210,Bus,Dos (2) horarios 09:00 am 01:00 pm,"Valencia, Guasimal",2 horas,
+ZAPATA,GÓMEZ HERNANDEZ,3206893401,Buseta,Desde las 7:00 am hasta las 4:00 pm Cada 45 minutos,Arboletes,3 horas,https://www.transportesgomezhernandez.com/
