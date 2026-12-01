@@ -97,7 +97,7 @@ Flota El Carmen,Flota El Carmen,Norte,1,604 2994345 / 3173660141,,,,,
 Flota Fredonia,Flota Fredonia,Sur,1,604 3629482 / 3217527358,,,,,
 Flota Guaitara,FLOTA GUAITARA; Flota Guaitará,Cali; Pasto,2,602 730 5881 / 313 708 3992 / 313 650 1061,,,,,
 Flota Nordeste,Flota Nordeste,Norte,1,6044443079 / 3128109675,,,,,
-Flota Rionegro,Flota Rionegro,Norte; Salitre; Satelite Norte; Sur,4,604 6148079 / 3222732490,https://flotarionegro.co/,,,,
+Flota Rionegro,Flota Rionegro,Norte; Salitre; Satelite Norte; Sur,4,604 6148079 / 3222732490,https://flotarionegro.co/,,no-info,,https://flotarionegro.co/
 Flota Santafe,Flota Santafe,Salitre,1,,,,,,
 Flota Zipa,Flota Zipa,Salitre,1,,,,,,
 Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,,,,
@@ -120,8 +120,8 @@ Sensación,SENSACIÓN,Santa Marta,1,,,,,,
 Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
 Sonar,Sonar,Norte; Sur,2,3146048328,,,,,
 Sootransvega,Sootransvega,Neiva,1,310 246 9206 / 317 424 8243,,,,,
-Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,,,,
-Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,,,,
+Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,,no-info,,https://sotragur.com/
+Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,,no-info,,https://www.sotramar.com.co/
 Sotrasabar,Sotrasabar,Medellín (Sur/Norte onbekend),1,324 6738133,https://www.sotrasabar.co/,sotrasabar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotrasabar.zip,https://sotrasabar.co/horarios/
 Sotrayar,Sotrayar,Norte,1,6044286045 / 3128665085,,,,,
 Su Automóvil,SUAUTOMOVIL; Su Automóvil,Manizales; Pereira,2,8787160,,,,,
@@ -147,7 +147,7 @@ Transporte Neira,Transporte Neira,Pasto,1,318 618 5687,,,,,
 Transportes Batero,Transportes Batero,Pereira,1,3102593490,,,,,
 Transportes Cambia,Transportes Cambia LTDA,Manizales,1,+576068786150 / 3113790511,,,,,
 Transportes Ejecutivos (Trejos),Transportes Ejecutivos (Trejos),Medellín (Sur/Norte onbekend),1,604 5906923 / 3132499491,https://trejos.co/,,,,
-Transportes Jericó,Transportes Jericó,Medellín (Sur/Norte onbekend),1,315 649 7414,https://www.transjericopricotarso.com/,,,,
+Transportes Jericó,Transportes Jericó,Medellín (Sur/Norte onbekend),1,315 649 7414,https://www.transjericopricotarso.com/,,no-info,,https://www.transjericopricotarso.com/
 Transportes La Verde,Transportes La Verde,De Chiquinquira,1,(1) 2952945,,,,,
 Transportes Lusitania,LUSITANIA; Transportes Lusitania,Bucaramanga; San Gil,2,(607) 723 6565,,,,,
 Transportes Petrolea,TRANSPORTES PETROLEA S.A.,Cucuta,1,3185479386,,,,,

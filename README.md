@@ -17,7 +17,7 @@ Terminals komen uit [colombia-stops](https://github.com/mvanlaar/colombia-stops)
 | `raw/MEDELLIN.csv` | Terminales Medellín publiceert één lijst voor Norte (`CO001433`) en Sur (`CO001432`) samen |
 | `raw/departures/<stop_id>.csv` | vertrektijden per bestemming en vervoerder, als de terminal die publiceert |
 | `data/operators.csv` | schone lijst van vervoerders die niet op redBus of Pinbus staan (`scripts/operators.py`), met kolommen `gtfs_*` |
-| `data/feeds.csv` | welke vervoerders een feed hebben in [colombia-intercity-gtfs](https://github.com/ColombiaTransit/colombia-intercity-gtfs): `key` (uit `data/xref.csv`), `slug`, `status` (`timetable` = feed gepubliceerd, `routes-only` = alleen routes), bron, datum |
+| `data/feeds.csv` | welke vervoerders een feed hebben in [colombia-intercity-gtfs](https://github.com/ColombiaTransit/colombia-intercity-gtfs): `key` (uit `data/xref.csv`), `slug`, `status` (`timetable` = feed gepubliceerd, `routes-only` = alleen routes, `no-info` = website bekeken, geen dienstregeling), bron, datum |
 
 Status in `terminals.csv`:
 - `klaar`: lijst uitgelezen;
