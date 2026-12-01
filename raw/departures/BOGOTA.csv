@@ -1,4 +1,104 @@
 department,destination,source_name,sede,modulo
+Valle del Cauca,Tulua,Expreso Palmira,SUR,Modulo Taquillas
+Valle del Cauca,Palmira,Velotax,SUR,Modulo Taquillas
+Valle del Cauca,Tulua,Flota Magdalena,SUR,Modulo Taquillas
+Valle del Cauca,Tulua,Continentalbus,SALITRE,1 Amarillo
+Valle del Cauca,Cartago,Flota Magdalena,SALITRE,1 Amarillo
+Valle del Cauca,Buenaventura,Expreso Palmira,SALITRE,1 Amarillo
+Valle del Cauca,Palmira,Continentalbus,SALITRE,1 Amarillo
+Valle del Cauca,Cali,Expreso Palmira,SUR,Modulo Taquillas
+Valle del Cauca,Cali,Velotax,SUR,Modulo Taquillas
+Valle del Cauca,Cali,Expreso Bolivariano,SALITRE,1 Amarillo
+Valle del Cauca,Cali,Expreso Palmira,SALITRE,1 Amarillo
+Valle del Cauca,Sevilla,Flota Magdalena,SALITRE,1 Amarillo
+Valle del Cauca,Buga,Expreso Palmira,SALITRE,1 Amarillo
+Valle del Cauca,Buga,Flota Magdalena,SALITRE,1 Amarillo
+Valle del Cauca,Cali,Velotax,SALITRE,1 Amarillo
+Valle del Cauca,Cali,Expreso Bolivariano,SUR,Modulo Taquillas
+Valle del Cauca,Buenaventura,Flota Magdalena,SALITRE,1 Amarillo
+Valle del Cauca,Sevilla,Flota Magdalena,SUR,Modulo Taquillas
+Valle del Cauca,Palmira,Flota Magdalena,SUR,Modulo Taquillas
+Valle del Cauca,Palmira,Expreso Palmira,SUR,Modulo Taquillas
+Tolima,Alpujarra,Transportes Reina,SALITRE,1 Amarillo
+Tolima,Espinal,Lineas Verdes,SUR,Modulo Taquillas
+Tolima,Cajamarca,Velotax,SALITRE,1 Amarillo
+Tolima,Ibague,Flota San Vicente,SALITRE,2 Azul
+Tolima,Guamo,Autofusa,SALITRE,1 Amarillo
+Tolima,Ibague,Autofusa,SALITRE,1 Amarillo
+Tolima,Alpujarra,Autofusa,SUR,Modulo Taquillas
+Tolima,Ibague,Expreso Palmira,SUR,Modulo Taquillas
+Tolima,Fresno,Flota Aguila,SALITRE,2 Azul
+Tolima,Espinal,Coomotor,SALITRE,1 Amarillo
+Tolima,Espinal,Cointrasur,SALITRE,1 Amarillo
+Tolima,Ibague,Rapido Tolima,SUR,Modulo Taquillas
+Tolima,Ibague,Expreso Bolivariano,SUR,Modulo Taquillas
+Tolima,Espinal,Cootranshuila,SALITRE,1 Amarillo
+Tolima,Chaparral,Cointrasur,SALITRE,1 Amarillo
+Tolima,Carmen de apicala,Autofusa,SALITRE,1 Amarillo
+Tolima,Dolores,Autofusa,SALITRE,1 Amarillo
+Tolima,Cunday,Cootransgirardot,SALITRE,1 Amarillo
+Tolima,Honda,Velotax,SUR,Modulo Taquillas
+Tolima,Honda,Velotax,SALITRE,2 Azul
+Tolima,Dolores,Transpurificacion,SUR,Modulo Taquillas
+Tolima,Carmen de apicala,Autofusa,SUR,Modulo Taquillas
+Tolima,Icononzo,Autofusa,SALITRE,1 Amarillo
+Tolima,Chaparral,Cointrasur,SUR,Modulo Taquillas
+Tolima,Guamo,Cointrasur,SALITRE,1 Amarillo
+Tolima,Espinal,Expreso Bolivariano,SALITRE,1 Amarillo
+Tolima,Ibague,Velotax,SUR,Modulo Taquillas
+Tolima,Ibague,Taxisverdes,SUR,Modulo Taquillas
+Tolima,Ibague,Flota Magdalena,SUR,Modulo Taquillas
+Tolima,Icononzo,Cootransfusa,SUR,Modulo Taquillas
+Tolima,Espinal,Flota Magdalena,SUR,Modulo Taquillas
+Tolima,Ibague,Rapido Tolima,SALITRE,1 Amarillo
+Tolima,Ibague,Velotax,SALITRE,1 Amarillo
+Tolima,Icononzo,Autofusa,SUR,Modulo Taquillas
+Tolima,Coyaima,Cointrasur,SALITRE,1 Amarillo
+Tolima,Ibague,Taxisverdes,SALITRE,1 Amarillo
+Tolima,Coyaima,Cointrasur,SUR,Modulo Taquillas
+Tolima,Cunday,Cootransfusa,SALITRE,1 Amarillo
+Tolima,Herbeo,Cootransnorte,SALITRE,2 Azul
+Tolima,Espinal,Coomotor,SUR,Modulo Taquillas
+Tolima,Espinal,Rapido Tolima,SUR,Modulo Taquillas
+Tolima,Honda,Rapido Ochoa,SALITRE,2 Azul
+Tolima,Guayabal (Armero),Rapido Tolima,SALITRE,2 Azul
+Tolima,Espinal,Cointrasur,SUR,Modulo Taquillas
+Tolima,Castilla,Cointrasur,SUR,Modulo Taquillas
+Tolima,Espinal,Transpurificacion,SALITRE,1 Amarillo
+Tolima,Guamo,Rapido Tolima,SUR,Modulo Taquillas
+Tolima,Espinal,Expreso la Orteguna,SALITRE,1 Amarillo
+Tolima,Espinal,Transpurificacion,SUR,Modulo Taquillas
+Tolima,Guamo,Cootranshuila,SALITRE,1 Amarillo
+Tolima,Guamo,Transpurificacion,SUR,Modulo Taquillas
+Tolima,Guamo,Taxisverdes,SUR,Modulo Taquillas
+Tolima,Ibague,Expreso Bolivariano,SALITRE,1 Amarillo
+Tolima,Cunday,Cootransfusa,SUR,Modulo Taquillas
+Tolima,Guamo,Taxisverdes,SALITRE,1 Amarillo
+Tolima,Guamo,Expreso la Orteguna,SALITRE,1 Amarillo
+Tolima,Honda,Rapido Tolima,SALITRE,2 Azul
+Tolima,Espinal,Cootranshuila,SUR,Modulo Taquillas
+Tolima,Herveo,Cootranshuila,SALITRE,1 Amarillo
+Tolima,Guamo,Flota Magdalena,SUR,Modulo Taquillas
+Tolima,Ataco,Cointrasur,SUR,Modulo Taquillas
+Tolima,Honda,Coonorte,SALITRE,2 Azul
+Tolima,Espinal,Transipiales,SALITRE,1 Amarillo
+Tolima,Honda,Flota Magdalena,SUR,Modulo Taquillas
+Tolima,Honda,Tisquesusa,SALITRE,2 Azul
+Tolima,Dolores,Autofusa,SUR,Modulo Taquillas
+Tolima,Guamo,Lineas Verdes,SALITRE,1 Amarillo
+Tolima,Guamo,Lineas Verdes,SUR,Modulo Taquillas
+Tolima,Espinal,Autofusa,SALITRE,1 Amarillo
+Tolima,Espinal,Autofusa,SUR,Modulo Taquillas
+Tolima,Honda,Tax La Feria,SALITRE,4 Verde
+Tolima,Chicoral,Autofusa,SALITRE,1 Amarillo
+Tolima,Guamo,Cointrasur,SUR,Modulo Taquillas
+Tolima,Guamo,Expreso Bolivariano,SUR,Modulo Taquillas
+Tolima,Espinal,Lineas Verdes,SALITRE,1 Amarillo
+Tolima,Espinal,Expreso la Orteguna,SUR,Modulo Taquillas
+Tolima,Guamo,Coomotor,SUR,Modulo Taquillas
+Tolima,Guamo,Autofusa,SUR,Modulo Taquillas
+Tolima,Castilla,Rapido Tolima,SUR,Modulo Taquillas
+Tolima,Espinal,Taxisverdes,SALITRE,1 Amarillo
 Tolima,Honda,Rapido Tolima,SALITRE,2 Azul
 Tolima,Honda,Rapido Ochoa,SALITRE,2 Azul
 Tolima,Ataco,Cointrasur,SUR,Modulo Taquillas
