@@ -34,3 +34,6 @@ cootransar,cootransar,timetable,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona
 transporcol,,no-info,"https://transporcol.com/ (Valledupar office, Aguachica; only special/corporate/tourism transport, no routes or times; Terminal de Santa Marta lists Transporcol Santa Marta - Ciénaga with 11 departures)",2026-12-01
 cootransrio,cootransrio,routes-only,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times),2026-12-01
 sultanavalle,sultana-del-valle,timetable,https://transultana.com/sultana-del-valle-rutas.html (operating windows) + Terminal de Cali intervals,2026-12-01
+tucura,tucura,timetable,https://tucura.com.co/rutas/ (routes) + Terminal de Montería times,2026-12-01
+montra,montra,timetable,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures),2026-12-01
+cootralsinu,cootralsinu,timetable,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval,2026-12-01
