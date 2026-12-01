@@ -125,7 +125,7 @@ Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,,no-info,,http
 Sotrasabar,Sotrasabar,Medellín (Sur/Norte onbekend),1,324 6738133,https://www.sotrasabar.co/,sotrasabar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotrasabar.zip,https://sotrasabar.co/horarios/
 Sotrayar,Sotrayar,Norte,1,6044286045 / 3128665085,,,,,
 Su Automóvil,SUAUTOMOVIL; Su Automóvil,Manizales; Pereira,2,8787160,,,,,
-Sultana del Valle,SULTANA DEL VALLE; SULTANADEL VALLE,Cali,1,6026535141 | 6535141,,,,,
+Sultana del Valle,SULTANA DEL VALLE; SULTANADEL VALLE,Cali,1,6026535141 | 6535141,,sultana-del-valle,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sultana-del-valle.zip,https://transultana.com/sultana-del-valle-rutas.html (operating windows) + Terminal de Cali intervals
 Super Taxis del Sur,SUPER TAXIS DEL SUR; Super Taxis del Sur; supertaxis,Cali; Pasto; Popayan,3,602 730 9197 / 315 468 4099 / 315 501 8666,,,,,
 Surandina,Surandina,Sur,1,604 3224754 / 3173701724,https://www.surandina.com.co/,surandina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/surandina.zip,https://surandina.com.co/destinos.html
 Taxis Furatena,Taxis Furatena S.A.,De Chiquinquira,1,3176612767 / 3168349719 / (8)7262586,,,,,
