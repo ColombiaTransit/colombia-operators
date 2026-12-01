@@ -62,7 +62,7 @@ Cootranslegar,Cootranslegar,Melgar,1,,,,,,
 Cootransmelgar,cootransmelgar,Girardot,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (site down)
 Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,,,
 Cootransnorte (Coop. transportadores del norte del Tolima),Cootransnorte; Cootransnorte (Coop. transportadores del norte del Tolima),Ibague; Manizales; Salitre,3,8786633 / 3146320680,https://cootransnorte.com/,cootransnorte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransnorte.zip,https://cootransnorte.com/rutas/
-Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,,,,
+Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,cootransrio,routes-only,,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times)
 Cootranstur,cootranstur,Cartagena,1,6056637930 / 3053314450,http://cootranstur.org,,,,
 Cootransurb,Cootransurb,Cartagena,1,6056622484 / 6056624008 Ext. 205,http://www.cootransurb.co,,,,
 Cootransvi,cootransvi,Cartagena,1,3137768591,http://www.cootransvi.com,,,,
