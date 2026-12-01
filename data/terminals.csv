@@ -1,7 +1,7 @@
 stop_id,name,department,website,operators_url,status,checked,notes
 CO001421,Terminal de Caucasia,Antioquia,,,onbereikbaar,2026-12-01,tetracauca.co onbereikbaar; url verwijderd op verzoek gebruiker (colombia-stops PR #3)
-CO001432,Terminal del Sur,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,gedeeltelijk,2026-11-30,lijst voor Norte+Sur samen (raw/MEDELLIN.csv); verdeling per terminal via detailpagina's nog doen
-CO001433,Terminal del Norte,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,gedeeltelijk,2026-11-30,zie CO001432
+CO001432,Terminal del Sur,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,klaar,2026-12-01,"76 detailpagina's gelezen (built-in browser): Sur/Norte per empresa uit ""Ubicación""/taquilla; tel, email, web, bestemmingen uit tarieven. 20 zonder terminalvermelding staan in raw/MEDELLIN.csv"
+CO001433,Terminal del Norte,Antioquia,https://terminalesmedellin.com/,https://terminalesmedellin.com/rutas-de-transportes/,klaar,2026-12-01,"76 detailpagina's gelezen (built-in browser): Sur/Norte per empresa uit ""Ubicación""/taquilla; tel, email, web, bestemmingen uit tarieven. 20 zonder terminalvermelding staan in raw/MEDELLIN.csv"
 CO001490,Terminal de La Ceja,Antioquia,https://www.transunidossa.com/portal/inicio,,gedeeltelijk,2026-12-01,"citlaceja.com.co onbereikbaar; gebruiker gaf site van TransUnidos (vervoerder, Km 1 vía La Ceja-Rionegro). Alleen deze ene vervoerder bekend. colombia-stops PR #3"
 CO001554,Terminal de Santa Marta,Magdalena,https://terminaldesantamarta.com/,https://terminaldesantamarta.com/home,klaar,2026-11-30,13 bestemmingen met vertrektijden per vervoerder (raw/departures)
 CO001571,Terminal de Pasto,Nariño,https://terminalpasto.gov.co/,https://terminalpasto.gov.co/servicios/servicios-a-la-ciudadania/directorio-de-empresas/,klaar,2026-11-30,35 bedrijven met bestemmingen
