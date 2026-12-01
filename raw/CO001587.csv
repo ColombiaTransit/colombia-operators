@@ -1,24 +1,28 @@
 source_name,phone,website,destinations,notes
-Autolujo S.A,MICRO 3136586273 / CAM 3014802485,,Palestina,NIT 8908022061
-COLECTIVOS DEL CAFÉ,3015064886,,Cartago; Chinchiná,NIT 800185297-6; secretaria@colectivosdelcafe.com.co
-COOPUERTOS,3162714173,,Petaqueros,NIT 901152948
-Cootraman,8784934 / 3122600698,https://cootraman.com,Bolivia; Samaná,NIT 890.802.669-8; Administracion@cootraman.com
-Cootranshuila,8786260 / 3153175602,,Aipe; Natagaima; Pereira,NIT 891100299-7
-COOTRANSNORCALDAS,3216415909,https://www.cootransnorcaldas.com,Salamina,NIT 890802337-8; recepcion@cootransnorcaldas.com
+Autolujo S.A,MICRO 3136586273 / CAM 3014802485,,Chinchiná (Autopista del Café); Chinchiná (Siria); Irra; Palestina; Supía,NIT 8908022061
+COLECTIVOS DEL CAFÉ,3015064886,,Cartago; Chinchiná; Pereira; Santa Rosa,NIT 800185297-6; secretaria@colectivosdelcafe.com.co
+COOPUERTOS,3162714173,,Dorada; Fresno; Honda; Mariquita; Padua; Petaqueros,NIT 901152948
+Cootraman,8784934 / 3122600698,https://cootraman.com,Bolivia; Manzanares; Marquetalia; Pensilvania; Samaná,NIT 890.802.669-8; Administracion@cootraman.com
+Cootranshuila,8786260 / 3153175602,,Aipe; Altamira; Armenia; Campoalegre; Castilla; El Guamo; Espinal; Florencia; Garzón; Gigante; Hobo; Ibagué; Natagaima; Neiva; Pereira; Saldaña,NIT 891100299-7
+COOTRANSMARSELLA,,,Marsella,
+COOTRANSNORCALDAS,3216415909,https://www.cootransnorcaldas.com,Aguadas; Aranzazu-Pácora; Neira; Salamina,NIT 890802337-8; recepcion@cootransnorcaldas.com
 Cootransnorte (Coop. transportadores del norte del Tolima),8786633 / 3146320680,https://cootransnorte.com/,Herveo,NIT 890702122; manizalescootransnorte@outlook.es
-COOTRANSRIO,8788009 / 3116333701,,Irra; Supia,NIT 890801261-2; Gerencia@cootransrio.org
-Empresa Arauca,3136490373 / 3223992353 / 8788340,,Bogotá; Bolivia; Cartago; Cerritos; Delgaditas; La Felisa; Llanadas; Manzanares; Medellín; Norcasia; Padua; Pereira; Petaqueros; Salamina; Santa Barbara; Santa Cecilia; Santa Rosa; Tareas,NIT 890800256-0
-Empresa Autolegal,,,Aguadas; Filadelfia; Irra; Medellín; Santa Barbara; Varsovia; la Merced,NIT 890800062-9
-Expreso Bolivariano,8787161 / 3214560000,,Guaduas,NIT 860.005.108-1
-Expreso Cafetero,8786610 / 3113738590,https://expresocafetero.com,Ibagué,NIT 800.215.284-0; sociedadexpresocafeterosas@gmail.com
-Expreso Palmira,3203201111 / 3147909067,,Cali; Cartago; Ibague; Melgar; Pereira; Sevilla,NIT 8903028491
-EXPRESO SIDERAL,8787533 / 3206939820,,Aranzazu; Armenia; Caldas; Neira; Pacora; Salamina,NIT 8908002729
-EXPRESO TREJOS,8786555,,Cartago; Palmira; Tuluá; Zarzal,NIT 890301577-9
-FLOTA OCCIDENTAL,8787721 / 3128341495,,Arauca; Irra; Kilómetro 41; La Felisa; La Manuela; Marmato; Riosucio,NIT 891.400.148.0; informacion.flotaoccidental@gmail.com
-Gran Transportadora Rio Tax S.A,8786156,,Honda; Mariquita,NIT 890.800.657-0
-Rápido Tolima S.A,3153914211,,Delgaditas; Dorada; El Ocho; Florencia; Guaduas; Honda; Líbano; Nevado; San Carlos,NIT 890700476-5; transportesrapido_tolima@hotmail.com
+COOTRANSRIO,8788009 / 3116333701,,Irra; Riosucio; Supía,NIT 890801261-2; Gerencia@cootransrio.org
+COPETRAN,,https://copetran.com/,Valledupar,
+Empresa Arauca,3136490373 / 3223992353 / 8788340,,Aguadas; Animas; Aranzazu; Arma; Bogotá; Bolivia; Cartago; Cerritos; Chinchiná; Delgaditas; Dorada; Fresno; Guaduas; Honda; Irra; La Felisa; La Pintada; La Siria; La Violeta; Letras; Llanadas; Manzanares; Mariquita; Marquetalia; Medellín; Mesones; Neira; Norcasia; Padua; Pensilvania; Pereira; Petaqueros; Pueblo Rico; Pácora; Quibdó; Salamina; Santa Bárbara; Santa Cecilia; Santa Rosa; Tadó; Tareas; Varsovia; Victoria; Villeta,NIT 890800256-0
+Empresa Autolegal,,,Aguadas; Anserma; Aranzazu; Arauca; Armenia; Caldas; Dorada; Filadelfia; Fresno; Honda; Irra; La Felisa; La Merced; La Pintada; Mariquita; Marulanda; Medellín; Neira; Pereira; Pácora; Risaralda; Salamina; Santa Bárbara; Varsovia; Viterbo,NIT 890800062-9
+Expreso Bolivariano,8787161 / 3214560000,https://www.bolivariano.com.co/,Bogotá; Fresno; Guaduas; Honda; Mariquita; Villeta,NIT 860.005.108-1
+Expreso Brasilia S.A,,https://www.expresobrasilia.com/,Cali; Valledupar,
+Expreso Cafetero,8786610 / 3113738590,https://expresocafetero.com,Armenia; Ibagué; Pereira,NIT 800.215.284-0; sociedadexpresocafeterosas@gmail.com
+Expreso Palmira,3203201111 / 3147909067,,Armenia; Bogotá; Buga; Caicedonia; Cali; Cartago; Ibagué; Melgar; Pereira; Sevilla; Tuluá,NIT 8903028491
+EXPRESO SIDERAL,8787533 / 3206939820,,Aguadas; Aranzazu; Armenia; Caldas; Filadelfia; Irra; La Felisa; La Pintada; Medellín; Neira; Pacora; Pereira; Salamina; Varsovia,NIT 8908002729
+EXPRESO TREJOS,8786555,,Buga; Cali; Cartago; Palmira; Pereira; Tuluá; Zarzal,NIT 890301577-9
+FLOTA OCCIDENTAL,8787721 / 3128341495,,Anserma; Arauca; Irra; Kilómetro 41; La Felisa; La Manuela; Marmato; Riosucio; Risaralda; Supía; Tres Puertas,NIT 891.400.148.0; informacion.flotaoccidental@gmail.com
+FLOTA OSPINA,,,Cali; Medellín; Pereira,
+Gran Transportadora Rio Tax S.A,8786156,,Honda; La Dorada; Mariquita,NIT 890.800.657-0
+Rápido Tolima S.A,3153914211,,Bogotá; Delgaditas; Dorada; El Ocho; El Triunfo; Florencia; Fresno; Guaduas; Honda; La Laguna; Líbano; Mariquita; Murillo; Nevado; Norcasia; Petaqueros; Samaná; San Carlos; Santa Teresa; Victoria; Villeta,NIT 890700476-5; transportesrapido_tolima@hotmail.com
 SUAUTOMOVIL,8787160,,Pereira,NIT 8908007135
-TAX LA FERIA,8787001 / 3148893954,,Bogotá; Dorada; Mariquita,NIT 8908001849
-Transportes Armenia,3206890826,https://www.facebook.com/TransportesArmeniaSA/,Pereira,NIT 8900002131
-Transportes Cambia LTDA,+576068786150 / 3113790511,,Anserma; Arauca; Riosucio; Risaralda; Supia,NIT 890.800.745-0
-Transportes Union Anserma,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,Anserma; Cambia; Crucero; La Manuela; Trinidad,NIT 890802546-0; info@transportesunionanserma.com
+TAX LA FERIA,8787001 / 3148893954,,Bogotá; Dorada; Honda; Mariquita; Medellín,NIT 8908001849
+Transportes Armenia,3206890826,https://www.facebook.com/TransportesArmeniaSA/,Armenia; Pereira,NIT 8900002131
+Transportes Cambia LTDA,+576068786150 / 3113790511,,Anserma; Arauca; Riosucio (Anserma); Riosucio (Irra); Risaralda; Supía,NIT 890.800.745-0
+Transportes Union Anserma,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,Anserma; Arauca; Cambia; Crucero; El Palo; La Manuela; Risaralda; Rochela; Tres Puertas; Trinidad,NIT 890802546-0; info@transportesunionanserma.com
