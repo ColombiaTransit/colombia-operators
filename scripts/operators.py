@@ -13,13 +13,18 @@ def clean(n):
 def web(u):
     u=u.strip()
     return ('https://'+u) if u and not u.startswith('http') else u
+FEEDS={r['key']:r for r in csv.DictReader(open('data/feeds.csv',encoding='utf-8'))}
+FEED_URL='https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/{}.zip'
 rows=[]
 for r in csv.DictReader(open('data/xref.csv',encoding='utf-8')):
     if r['in_neither']!='1': continue
     terms=[t.strip() for t in r['terminals'].split(';')]
     rows.append({'name':clean(r['name']),'aliases':r['aliases'],
       'terminals':'; '.join(sorted({T.get(t,t) for t in terms})),'n_terminals':r['n_terminals'],
-      'phone':r['phone'].strip(' |'),'website':web(r['website'])})
+      'phone':r['phone'].strip(' |'),'website':web(r['website']),
+      'gtfs_slug':FEEDS.get(r['key'],{}).get('slug',''),'gtfs_status':FEEDS.get(r['key'],{}).get('status',''),
+      'gtfs_feed':FEED_URL.format(FEEDS[r['key']]['slug']) if FEEDS.get(r['key'],{}).get('status')=='timetable' else '',
+      'gtfs_source':FEEDS.get(r['key'],{}).get('source','')})
 rows.sort(key=lambda x:x['name'].lower())
 w=csv.DictWriter(open('data/operators.csv','w',newline='',encoding='utf-8'),fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-print(len(rows),'operators;',sum(1 for x in rows if x['website']),'met website;',sum(1 for x in rows if x['phone']),'met telefoon')
+print(sum(1 for x in rows if x['gtfs_status']=='timetable'),'with GTFS feed;',len(rows),'operators;',sum(1 for x in rows if x['website']),'met website;',sum(1 for x in rows if x['phone']),'met telefoon')
