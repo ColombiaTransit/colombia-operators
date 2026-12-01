@@ -14,6 +14,9 @@ def load(path,col):
 REF={'redbus':load('ref/redbus_operators.csv','agency'),'pinbus':load('ref/pinbus_operators.csv','name')}
 OV={}
 for r in csv.DictReader(open('data/xref_overrides.csv')): OV[(norm(r['name']),r['source'])]=r['agency']
+MERGE={};DISPLAY={}
+for r in csv.DictReader(open('data/operator_merge.csv',encoding='utf-8')):
+    MERGE[norm(r['name'])]=norm(r['canonical']); DISPLAY[norm(r['canonical'])]=r['canonical']
 def match(n,src):
     ref=REF[src]
     if (n,src) in OV: return OV[(n,src)],('handmatig' if OV[(n,src)] else '')
@@ -27,7 +30,7 @@ ops={}
 for fn in sorted(os.listdir('raw')):
     if not fn.endswith('.csv'): continue
     for r in csv.DictReader(open('raw/'+fn)):
-        nm=r['source_name'].strip(); n=norm(nm)
+        nm=r['source_name'].strip(); n=norm(nm); n=MERGE.get(n,n)
         if not n: continue
         o=ops.setdefault(n,{'names':set(),'terms':set(),'phone':'','web':''})
         o['names'].add(nm); o['terms'].add(fn[:-4])
@@ -35,7 +38,7 @@ for fn in sorted(os.listdir('raw')):
 out=[]
 for n,o in ops.items():
     rb,rbt=match(n,'redbus'); pb,pbt=match(n,'pinbus')
-    out.append({'key':n,'name':sorted(o['names'],key=lambda x:-len(x))[0],'aliases':'; '.join(sorted(o['names'])),
+    out.append({'key':n,'name':DISPLAY.get(n) or sorted(o['names'],key=lambda x:-len(x))[0],'aliases':'; '.join(sorted(o['names'])),
       'n_terminals':len(o['terms']),'terminals':'; '.join(sorted(o['terms'])),'phone':o['phone'],'website':o['web'],
       'redbus':rb,'redbus_match':rbt,'pinbus':pb,'pinbus_match':pbt,'in_neither':int(not rb and not pb)})
 out.sort(key=lambda r:(-r['in_neither'],-r['n_terminals'],r['key']))
