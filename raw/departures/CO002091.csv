@@ -1,0 +1,205 @@
+source_name,destination,fare_cop_2024,vehicle
+Expreso Bolivariano,Bogotá,45000,
+Expreso Bolivariano,Cubarral,23000,
+Expreso Bolivariano,Granada,29000,
+Expreso Bolivariano,Acacías,12000,
+Expreso Bolivariano,Puerto López,29000,
+Transoriente,Choachí,34000,
+Transoriente,Ubaque,32000,
+Transoriente,Empalme,32000,
+Cootransariari,Acacías,12000,
+Cootransariari,Guamal,18000,
+Cootransariari,San Martín,22000,
+Cootransariari,Granada,24000,
+Cootransariari,Puerto Lleras,37000,
+Cootransariari,Vistahermosa,39000,
+Flota Sugamuxi,Yopal,75000,
+Flota Sugamuxi,Monterrey,45000,
+Flota Sugamuxi,Villanueva,35000,
+Flota Sugamuxi,Medina,22000,
+Cootranscaqueza,Cáqueza,20000,
+Cootranscaqueza,Tablón,17000,
+Cootranscaqueza,Puente Quetame,16000,
+Cootranscaqueza,Guayabetal,12000,
+Cootranscaqueza,Limoncitos,14000,
+Cootranscaqueza,Restrepo,8000,
+Cootranscaqueza,Cumaral,10000,
+Cootranscaqueza,Santa Cecilia,18000,
+Cootranscaqueza,Japón,20000,
+Cootranscaqueza,Cruce,22000,
+Cootranscaqueza,Medina,26000,
+Cootranscaqueza,Paratebueno,27000,
+Cootranscaqueza,Maya,30000,
+Cootranscaqueza,Acacías,10000,
+Cootranscaqueza,Guamal,16000,
+Cootranscaqueza,San Martín,20000,
+Cootranscaqueza,Granada,22000,
+Cootranscaqueza,Pompeya,10000,
+Cootranscaqueza,Colsubsidio,12000,
+Cootranscaqueza,Pachaquiaro,18000,
+Cootranscaqueza,La Balsa,20000,
+Cootranscaqueza,Puerto López,22000,
+Transportes Morichal,Yopal,74000,
+Transportes Morichal,Aguazul,61700,
+Transportes Morichal,Venado,46800,
+Transportes Morichal,La Horqueta,45600,
+Transportes Morichal,Monterrey,43100,
+Transportes Morichal,Villa Carola,41900,
+Transportes Morichal,Aguas Claras,39400,
+Transportes Morichal,Villanueva,37000,
+Transportes Morichal,Barranca de Upía,33300,
+Transportes Morichal,Maya,28600,
+Transportes Morichal,Paratebueno,28400,
+Transportes Morichal,Japón - Cruce de Medina,24600,
+Transportes Morichal,Santa Cecilia,22100,
+Transportes Morichal,Cumaral,12300,
+Transportes Morichal,Restrepo,11000,
+Transportes Morichal,Bogotá,40400,
+Transportes Morichal,Acacías,12300,
+Transportes Morichal,Guamal,14700,
+Transportes Morichal,Humadea,17200,
+Transportes Morichal,Cruce de Cubarral,19600,
+Transportes Morichal,San Martín,22100,
+Transportes Morichal,Granada,24600,
+Flota La Macarena,Bogotá,41000,
+Flota La Macarena,Puerto López,22000,
+Flota La Macarena,Cabuyaro,42000,
+Flota La Macarena,Puerto Guadalupe,40000,
+Flota La Macarena,Remolinos,37000,
+Flota La Macarena,Puerto Gaitán,46000,
+Flota La Macarena,Cristalinas,69000,
+Flota La Macarena,Cumaribo,182000,
+Flota La Macarena,Porvenir vía Rubiales,192000,
+Flota La Macarena,Puerto Carreño,284000,
+Flota La Macarena,Acacías,10000,
+Flota La Macarena,San Carlos de Guaroa,25000,
+Flota La Macarena,Granada,25000,
+Flota La Macarena,Mesetas,40000,
+Flota La Macarena,Vista Hermosa,44000,
+Flota La Macarena,San Juan de Arama,32000,
+Flota La Macarena,Lejanías,32000,
+Flota La Macarena,Mapiripán,98000,
+Flota La Macarena,Puerto Rico,50000,
+Flota La Macarena,San José del Guaviare,74000,
+Flota La Macarena,Cumaral,12000,
+Flota La Macarena,Medina,26000,
+Flota La Macarena,Mambita,52000,
+Flota La Macarena,Villanueva,38000,
+Flota La Macarena,Tauramena,45000,
+Flota La Macarena,La Uribe,78000,
+Tax Meta,Acacías,12000,
+Tax Meta,Guamal,18000,
+Tax Meta,Humadea,19000,
+Tax Meta,Cubarral,23000,
+Tax Meta,Dorado,25000,
+Tax Meta,San Isidro,26000,
+Tax Meta,San José,28000,
+Tax Meta,Colegio,28000,
+Tax Meta,Medellín del Ariari,28000,
+Tax Meta,Castillo,31000,
+Tax Meta,La Bodega,32000,
+Tax Meta,Puerto Esperanza,38000,
+Tax Meta,Pompeya,12000,
+Tax Meta,Peralonso,16000,
+Tax Meta,Murujui,17000,
+Tax Meta,Pachaquiaro,20000,
+Tax Meta,Tobasia,21000,
+Tax Meta,La Balsa,22000,
+Tax Meta,Puerto López,24000,
+Tax Meta,Alto Menegua,28000,
+Tax Meta,Diamante,31000,
+Tax Meta,Mata Azul,34000,
+Tax Meta,Brio Bionery,36000,
+Tax Meta,Bonga - Toro,37000,
+Tax Meta,Leonas,38000,
+Tax Meta,Pueblo Nuevo,39000,
+Tax Meta,Facenda,44000,
+Tax Meta,Puerto Gaitán,47000,
+Tax Meta,Cáqueza,32000,
+Tax Meta,Chipaque,35000,
+Tax Meta,Bogotá,41000,
+Tax Meta,Castaño,14000,
+Tax Meta,Arrayanes,15000,
+Tax Meta,Palmarito,16000,
+Tax Meta,Piñuelas,17000,
+Tax Meta,Palmeras,20000,
+Tax Meta,Cruce Surimena,22000,
+Tax Meta,Surimena,25000,
+Tax Meta,Trébol,23000,
+Tax Meta,Giramena,24000,
+Tax Meta,San Carlos de Guaroa,25000,
+Tax Meta,San Martín,20000,
+Tax Meta,Granada,25000,
+Tax Meta,San Juan de Arama,32000,
+Tax Meta,Caño Fisto,16000,
+Tax Meta,Dinamarca,20000,
+Tax Meta,Manuelita,21000,
+Tax Meta,Restrepo,9000,
+Tax Meta,Cumaral,12000,
+Tax Meta,Santa Cecilia,20000,
+Tax Meta,Japón,21000,
+Tax Meta,Paratebueno,28000,
+Tax Meta,Maya,30000,
+Tax Meta,Barranca de Upía,33000,
+Tax Meta,Corcel,38000,
+Tax Meta,Lisboa,38000,
+Tax Meta,Cruce Viso,38000,
+Tax Meta,Cabuyaro,40000,
+Arimena,Restrepo,11000,camioneta
+Arimena,Restrepo,9000,microbus
+Arimena,Cumaral,13500,camioneta
+Arimena,Cumaral,11000,microbus
+Arimena,Veracruz,24500,camioneta
+Arimena,Veracruz,20000,microbus
+Arimena,Acacías,15000,camioneta
+Arimena,Acacías,12000,microbus
+Arimena,Guamal,23000,camioneta
+Arimena,Guamal,19000,microbus
+Arimena,San Martín,28000,camioneta
+Arimena,San Martín,23000,microbus
+Arimena,Granada,30000,camioneta
+Arimena,Granada,24500,microbus
+Arimena,San Carlos,38000,camioneta
+Arimena,San Carlos,31000,microbus
+Arimena,Puerto López,30000,camioneta
+Arimena,Puerto López,24500,microbus
+Arimena,El Toro,51000,camioneta
+Arimena,El Toro,42000,microbus
+Arimena,Pueblo Nuevo,54000,camioneta
+Arimena,Pueblo Nuevo,44000,microbus
+Arimena,Puerto Gaitán,58500,camioneta
+Arimena,Puerto Gaitán,48000,microbus
+Arimena,Cáqueza,39000,camioneta
+Arimena,Cáqueza,32000,microbus
+Autollanos,Bogotá,40000,aerovan
+Autollanos,Bogotá,51000,kia/taxi
+Autollanos,Acacías,12000,aerovan
+Autollanos,Acacías,15500,kia/taxi
+Autollanos,Guamal,19000,aerovan
+Autollanos,Guamal,24000,kia/taxi
+Autollanos,San Martín,23000,aerovan
+Autollanos,San Martín,29000,kia/taxi
+Autollanos,Granada,24000,aerovan
+Autollanos,Granada,31000,kia/taxi
+Autollanos,Restrepo,9000,aerovan
+Autollanos,Restrepo,11500,kia/taxi
+Autollanos,Cumaral,11000,aerovan
+Autollanos,Cumaral,14000,kia/taxi
+Autollanos,Japón,26000,aerovan
+Autollanos,Japón,30000,kia/taxi
+Autollanos,Paratebueno,26400,aerovan
+Autollanos,Paratebueno,32700,kia/taxi
+Autollanos,Maya,28600,aerovan
+Autollanos,Maya,33000,kia/taxi
+Autollanos,Barranca de Upía,33300,aerovan
+Autollanos,Barranca de Upía,41500,kia/taxi
+Autollanos,Villanueva,37000,aerovan
+Autollanos,Villanueva,43700,kia/taxi
+Autollanos,Puerto López,24000,aerovan
+Autollanos,Puerto López,31000,kia/taxi
+Autollanos,La Balsa,22000,aerovan
+Autollanos,La Balsa,26400,kia/taxi
+Autollanos,Pachaquiaro,20000,aerovan
+Autollanos,Pachaquiaro,26000,kia/taxi
+Autollanos,Pompeya,12000,aerovan
+Autollanos,Pompeya,15000,kia/taxi
