@@ -50,16 +50,23 @@ def main():
         options = [(o.get_attribute("value"), o.inner_text().strip()) for o in sel.locator("option").all()]
         options = [(v, t) for v, t in options if v and not t.lower().startswith("seleccione")]
         print(f"{len(options)} destinations")
+        prev = None
         for value, dest in options:
             sel.select_option(value=value)
             try:
                 page.wait_for_function(
-                    "d => [...document.querySelectorAll('h3')].some(h => h.textContent.includes('HASTA ' + d))",
-                    arg=dest, timeout=30000)
+                    """([d, prev]) => {
+                      const n = s => s.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toUpperCase().replace(/\\s+/g, ' ').trim();
+                      const h = [...document.querySelectorAll('h3')].find(h => /HASTA/i.test(h.textContent));
+                      return h && h.textContent !== prev && n(h.textContent).endsWith(n(d));
+                    }""", arg=[dest, prev], timeout=30000)
             except Exception:
-                print(f"  {dest}: no result heading")
+                data = page.evaluate(EXTRACT) or {}
+                print(f"  {dest}: SKIPPED, page shows {data.get('heading')!r}")
+                continue
             page.wait_for_timeout(800)
             data = page.evaluate(EXTRACT) or {"cards": []}
+            prev = data.get("heading")
             for c in data["cards"]:
                 r = {"destination": dest, "source_name": c["name"]}
                 for k, v in c["fields"].items():
