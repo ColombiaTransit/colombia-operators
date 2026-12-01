@@ -1,20 +1,20 @@
 source_name,phone,website,destinations,notes
-Autoboy,+57 3208528320,https://autoboysa.com.co/,,routes as image
-Coflonorte,+57 3107649374,https://coflonorte.com.co/,,routes as image
-Concorde,+57 3202397028,https://concordeoficial.com/,,routes as image
-Cooflotax,+57 3106137314,https://cooflotax.com/,,routes as image
-Cootradelsol,+57 3106137314,https://www.cootradelsol.com/,,routes as image
-Cootrachica,+57 3138740700,https://www.cootrachica.com/,,routes as image
-Cootradatil,+57 3204328632,https://www.instagram.com/cootradatil/,,routes as image
-Cootransval,+57 3102771678,https://www.cootransval.com/,,routes as image
-Copetran,+57 3133334683,https://copetran.com/,,routes as image
-Cootracero,+57 3202397028,https://www.cootracero.com/,,routes as image
-Cotrans Málaga,+57 3142992514,https://cotrans.com.co/,,routes as image
-Cotrasoata,+57 3204328632,https://www.facebook.com/COTRASOATA/,,routes as image
-El Rápido Duitama,+57 3203017560,,,terminal linkt naar redBus-pagina
-Expreso Brasilia,+57 3104579868,https://www.expresobrasilia.com/,,routes as image
-Expreso Paz de Río,+57 3102070110,,,terminal linkt naar redBus-pagina
-Flota Magdalena,+57 3203017560,https://www.flotamagdalena.com/,,routes as image
-Flota Sugamuxi,+57 3173001000,https://flotasugamuxisa.com.co/,,routes as image
-Líneas Pereiranas,+57 3243203358,,,terminal linkt naar actualidadmarketing.com (fout)
-Transgracol,+57 3138740700,https://transgracol.com/,,routes as image
+Autoboy,+57 3208528320,https://autoboysa.com.co/,BOGOTA-SOGAMOSO; BOGOTA-YOPAL; DUITAMA-BELEN; DUITAMA-BOGOTA; DUITAMA-SANTA ROSA; DUITAMA-SOATA; DUITAMA-SOGAMOSO; DUITAMA-TUNJA; PAZ DE ARIPORO-BOGOTA; PAZ DE ARIPORO-TUNJA; SOGAMOSO-VILLANUEVA,routes in rutas JSON
+Coflonorte,+57 3107649374,https://coflonorte.com.co/,AGUAZUL-BOGOTA; BOGOTA-AQUITANIA; BOGOTA-GAMEZA; BOGOTA-GUICAN; BOGOTA-LA NIATA-MANI; BOGOTA-MANI; BOGOTA-MONGUA; BOGOTA-MONGUI; BOGOTA-SAN MATEO; BOGOTA-SANTA ROSA; BOGOTA-SOGAMOSO; BOGOTA-YOPAL; DUITAMA-BOGOTA,routes in rutas JSON
+Concorde,+57 3202397028,https://concordeoficial.com/,BOGOTA-AQUITANIA; BOGOTA-CHISCAS; BOGOTA-CUCUTA; BOGOTA-MALAGA; BUCARAMANGA-SOGAMOSO; DUITAMA-BOGOTA; DUITAMA-CHITA; DUITAMA-FLORESTA; DUITAMA-PALERMO; DUITAMA-SATIVA SUR; DUITAMA-TUNJA; YOPAL-BOGOTA,routes in rutas JSON
+Cooflotax,+57 3106137314,https://cooflotax.com/,DUITAMA-BELEN; DUITAMA-BELENCITO; DUITAMA-PAIPA; DUITAMA-PAZ DE RIO; DUITAMA-SANTA ROSA; DUITAMA-SOATA; DUITAMA-SOGAMOSO; DUITAMA-TUNJA,routes in rutas JSON
+Cootradelsol,+57 3106137314,https://www.cootradelsol.com/,DUITAMA-SOGAMOSO,routes in rutas JSON
+Cootrachica,+57 3138740700,https://www.cootrachica.com/,DUITAMA-BELEN; DUITAMA-BELENCITO; DUITAMA-BETEITIVA; DUITAMA-GAMBITA; DUITAMA-PAIPA; DUITAMA-PAIPA VIA PANTANO DE VARGAS; DUITAMA-PAZ DE RIO; DUITAMA-SATIVA NORTE; DUITAMA-SOATA; DUITAMA-SOCHA; DUITAMA-SOGAMOSO; DUITAMA-TUNJA; DUITAMA-TUTAZA,routes in rutas JSON
+Cootradatil,+57 3204328632,https://www.instagram.com/cootradatil/,DUITAMA-SOATA,routes in rutas JSON
+Cootransval,+57 3102771678,https://www.cootransval.com/,DUITAMA-CHITA; DUITAMA-JERICO; DUITAMA-SOCHA; DUITAMA-SOCOTA,routes in rutas JSON
+Copetran,+57 3133334683,https://copetran.com/,SOGAMOSO-BUCARAMANGA,routes in rutas JSON
+Cootracero,+57 3202397028,https://www.cootracero.com/,DUITAMA-FLORESTA,routes in rutas JSON
+Cotrans Málaga,+57 3142992514,https://cotrans.com.co/,CUCUTA-BOGOTA; MALAGA-BOGOTA,routes in rutas JSON
+Cotrasoata,+57 3204328632,https://www.facebook.com/COTRASOATA/,DUITAMA-SOATA; DUITAMA-SOCHA,routes in rutas JSON
+El Rápido Duitama,+57 3203017560,,BOGOTA-PESCA; BOGOTA-SOGAMOSO; DUITAMA-BOGOTA,terminal linkt naar redBus-pagina
+Expreso Brasilia,+57 3104579868,https://www.expresobrasilia.com/,DUITAMA-BUCARAMANGA,routes in rutas JSON
+Expreso Paz de Río,+57 3102070110,,BOGOTA-CHISCAS; BOGOTA-CHITA; BOGOTA-CORRALES; BOGOTA-GUICAN; BOGOTA-SAN MATEO; BOGOTA-TAME VIA SACAMA; DUITAMA-BOGOTA; SOGAMOSO-BOGOTA,terminal linkt naar redBus-pagina
+Flota Magdalena,+57 3203017560,https://www.flotamagdalena.com/,DUITAMA-BOGOTA; SOGAMOSO-BOGOTA,routes in rutas JSON
+Flota Sugamuxi,+57 3173001000,https://flotasugamuxisa.com.co/,BOGOTA-AGUAZUL; BOGOTA-ARAUCA; BOGOTA-PAZ DE ARIPORO; BOGOTA-SARAVENA; BOGOTA-TAME; DUITAMA-BELENCITO; DUITAMA-SABANA LARGA; DUITAMA-SANTA ROSA; DUITAMA-SOATA; DUITAMA-SOCHA; DUITAMA-SOGAMOSO; SOGAMOSO-VILLA NUEVA; YOPAL-BOGOTA; YOPAL-BUCARAMANGA,routes in rutas JSON
+Líneas Pereiranas,+57 3243203358,,DUITAMA-BUCARAMANGA,terminal linkt naar actualidadmarketing.com (fout)
+Transgracol,+57 3138740700,https://transgracol.com/,DUITAMA-SIACHOQUE VIA EL CRUCE; DUITAMA-TUTA VIA EL CRUCE,routes in rutas JSON
