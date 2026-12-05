@@ -115,7 +115,7 @@ Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:304627463
 Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,,,
 Rutas de Colombia,Rutas de Colombia,Pasto,1,602 742 0993 / 602 720 3219 / 311 365 6330,,,,,
 Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,,,
-Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,https://www.rapidomedellin.com/,,timetable,https://github.com/ColombiaTransit/gtfs-rapido-medellin-rionegro,separate repo ColombiaTransit/gtfs-rapido-medellin-rionegro (rapidomedellin.com/rutas/intermunicipales/21)
+Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,https://www.rapidomedellin.com/,rapido-medellin-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-medellin-rionegro.zip,rapidomedellin.com/rutas/intermunicipales/21 + fares 2026 (migrated from ColombiaTransit/gtfs-rapido-medellin-rionegro on 2026-12-05)
 Sensación,SENSACIÓN,Santa Marta,1,,,,,,
 Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
 Sonar,Sonar,Norte; Sur,2,3146048328,,,,,

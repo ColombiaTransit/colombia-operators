@@ -38,4 +38,4 @@ tucura,tucura,timetable,https://tucura.com.co/rutas/ (routes) + Terminal de Mont
 montra,montra,timetable,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures),2026-12-01,
 cootralsinu,cootralsinu,timetable,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval,2026-12-01,
 cotransricaurte,cotransricaurte,timetable,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images),2026-12-05,
-rapidomedellinrionegro,,timetable,separate repo ColombiaTransit/gtfs-rapido-medellin-rionegro (rapidomedellin.com/rutas/intermunicipales/21),2026-11-01,https://github.com/ColombiaTransit/gtfs-rapido-medellin-rionegro
+rapidomedellinrionegro,rapido-medellin-rionegro,timetable,rapidomedellin.com/rutas/intermunicipales/21 + fares 2026 (migrated from ColombiaTransit/gtfs-rapido-medellin-rionegro on 2026-12-05),2026-11-01,
