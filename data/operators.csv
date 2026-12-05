@@ -14,7 +14,7 @@ Colectivos del Café,COLECTIVOS DEL CAFÉ; Colectivos del Café,Manizales; Perei
 Comultrasim,Comultrasim,De Chiquinquira,1,(1)8555522,https://comultrasim.github.io/Web/,comultrasim,routes-only,,"https://comultrasim.github.io/Web/rutas.html (routes with approximate travel times, no departures)"
 Contransbol,CONTRANSBOL,Santa Marta,1,,,,duplicate,,"same operator as concordecootransbol (Cootransbol / Líneas Concorde, Terminal de Santa Marta); on redBus and Pinbus as Concorde"
 Coodetrans Palmira,COODETRANS PALMIRA; Coodetrans Palmira,Buga; Cali,2,314 877 79 58 | 3969408 cel 3183818213 - 3183818188,https://www.coodetranspalmira.com/,,no-info,,https://www.coodetranspalmira.com/rutas.html (routes/fares as images; Cali terminal has frequencies)
-Coointur,COOINTUR,Monteria,1,3113898660,,,,,
+Coointur,COOINTUR,Monteria,1,3113898660,https://www.coointur.com/,,no-info,,"https://www.coointur.com/ (Urabá, Antioquia, Córdoba; no routes or times on the site)"
 Coomotoristas del Cauca,COOMOTORISTAS DEL CAUCA; Coomotoristas del Cauca; coomotoristas del cauca,Cali; Pasto; Popayan,3,310 634 0495,,coomotoristas-cauca,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomotoristas-cauca.zip,https://coomotoristas.com.co/sitio/?page_id=84
 Coomultransvilla,Coomultransvilla LTDA,De Chiquinquira,1,3208353652 / 3204276153,,,,,
 Coomutran,Coomutran,Sur,1,3128833187,,,,,
