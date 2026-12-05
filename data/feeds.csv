@@ -1,40 +1,41 @@
-key,slug,status,source,added
-yameya,yameya,timetable,https://yameya.co/?page_id=692,2026-12-01
-cootransnorte,cootransnorte,timetable,https://cootransnorte.com/rutas/,2026-12-01
-surandina,surandina,timetable,https://surandina.com.co/destinos.html,2026-12-01
-unidosceja,transunidos,timetable,https://www.transunidossa.com/portal/rutas-y-tarifas/rutas-intermunicipales,2026-12-01
-autonilo,autos-nilo,timetable,https://autosnilo.com/rutas.html,2026-12-01
-coomotoristascauca,coomotoristas-cauca,timetable,https://coomotoristas.com.co/sitio/?page_id=84,2026-12-01
-berlinastur,berlinastur,timetable,https://www.berlinasdelfonce.com/berlinastur/,2026-12-01
-cootracero,cootracero,routes-only,https://www.cootracero.com/,2026-12-01
-transgracol,transgracol,routes-only,https://transgracol.com/,2026-12-01
-chachafruto,chachafruto,routes-only,https://transchachafruto.com/rutas-y-tarifas/transporte-intermunicipal,2026-12-01
-cisnerosentrerrios,cisneros-entrerrios,timetable,https://webcisneros.com/horarioscis.php,2026-12-01
-cootransda,cootransda,timetable,https://cootransda.com/horarios/,2026-12-01
-expresobelmira,expreso-belmira,timetable,https://expresobelmira.com/rutas.html,2026-12-01
-sotrasabar,sotrasabar,timetable,https://sotrasabar.co/horarios/,2026-12-01
-expresotrejos,trejos-premium,timetable,https://trejos.co/ (only Solo en taquilla trips; online trips are on Pinbus),2026-12-01
-flotarionegro,flota-rionegro,timetable,https://flotarionegro.com/,2026-12-01
-jerico,,no-info,https://www.transjericopricotarso.com/,2026-12-01
-sotragur,,no-info,https://sotragur.com/,2026-12-01
-sotramar,,no-info,https://www.sotramar.com.co/,2026-12-01
-ciudadsenora,ciudad-senora,timetable,https://www.cootrancise.com/contactenos-2/#horarios (+ Terminal de Cali),2026-12-01
-coopetranstulua,coopetrans-tulua,timetable,https://coopetranstulua.com/rutas/,2026-12-01
-cootranslaboyana,cootranslaboyana,timetable,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times),2026-12-01
-coodetranspalmira,,no-info,https://www.coodetranspalmira.com/rutas.html (routes/fares as images; Cali terminal has frequencies),2026-12-01
-occidente,,no-info,https://deoccidente.com/,2026-12-01
-quilichao,,no-info,https://transquilichao.jimdofree.com/,2026-12-01
-cootransplatena,,no-info,http://cootransplatena.jimdo.com/ (does not load),2026-12-01
-cootransmelgar,,no-info,https://cootransmelgar.com/ (site down),2026-12-01
-cootranscaqueta,,no-info,http://www.cootranscaqueta.com/ (site down),2026-12-01
-transyari,,no-info,http://www.transyaricolombia.com/ (site down),2026-12-01
-expresoorteguna,,no-info,https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times),2026-12-01
-autofusa,autofusa,timetable,https://www.autofusa.com/tiquetes1n.php (online ticket search; weekly scraper),2026-12-01
-cootransar,cootransar,timetable,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena),2026-12-01
-transporcol,,no-info,"https://transporcol.com/ (Valledupar office, Aguachica; only special/corporate/tourism transport, no routes or times; Terminal de Santa Marta lists Transporcol Santa Marta - Ciénaga with 11 departures)",2026-12-01
-cootransrio,cootransrio,routes-only,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times),2026-12-01
-sultanavalle,sultana-del-valle,timetable,https://transultana.com/sultana-del-valle-rutas.html (operating windows) + Terminal de Cali intervals,2026-12-01
-tucura,tucura,timetable,https://tucura.com.co/rutas/ (routes) + Terminal de Montería times,2026-12-01
-montra,montra,timetable,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures),2026-12-01
-cootralsinu,cootralsinu,timetable,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval,2026-12-01
-cotransricaurte,cotransricaurte,timetable,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images),2026-12-05
+key,slug,status,source,added,feed_url
+yameya,yameya,timetable,https://yameya.co/?page_id=692,2026-12-01,
+cootransnorte,cootransnorte,timetable,https://cootransnorte.com/rutas/,2026-12-01,
+surandina,surandina,timetable,https://surandina.com.co/destinos.html,2026-12-01,
+unidosceja,transunidos,timetable,https://www.transunidossa.com/portal/rutas-y-tarifas/rutas-intermunicipales,2026-12-01,
+autonilo,autos-nilo,timetable,https://autosnilo.com/rutas.html,2026-12-01,
+coomotoristascauca,coomotoristas-cauca,timetable,https://coomotoristas.com.co/sitio/?page_id=84,2026-12-01,
+berlinastur,berlinastur,timetable,https://www.berlinasdelfonce.com/berlinastur/,2026-12-01,
+cootracero,cootracero,routes-only,https://www.cootracero.com/,2026-12-01,
+transgracol,transgracol,routes-only,https://transgracol.com/,2026-12-01,
+chachafruto,chachafruto,routes-only,https://transchachafruto.com/rutas-y-tarifas/transporte-intermunicipal,2026-12-01,
+cisnerosentrerrios,cisneros-entrerrios,timetable,https://webcisneros.com/horarioscis.php,2026-12-01,
+cootransda,cootransda,timetable,https://cootransda.com/horarios/,2026-12-01,
+expresobelmira,expreso-belmira,timetable,https://expresobelmira.com/rutas.html,2026-12-01,
+sotrasabar,sotrasabar,timetable,https://sotrasabar.co/horarios/,2026-12-01,
+expresotrejos,trejos-premium,timetable,https://trejos.co/ (only Solo en taquilla trips; online trips are on Pinbus),2026-12-01,
+flotarionegro,flota-rionegro,timetable,https://flotarionegro.com/,2026-12-01,
+jerico,,no-info,https://www.transjericopricotarso.com/,2026-12-01,
+sotragur,,no-info,https://sotragur.com/,2026-12-01,
+sotramar,,no-info,https://www.sotramar.com.co/,2026-12-01,
+ciudadsenora,ciudad-senora,timetable,https://www.cootrancise.com/contactenos-2/#horarios (+ Terminal de Cali),2026-12-01,
+coopetranstulua,coopetrans-tulua,timetable,https://coopetranstulua.com/rutas/,2026-12-01,
+cootranslaboyana,cootranslaboyana,timetable,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times),2026-12-01,
+coodetranspalmira,,no-info,https://www.coodetranspalmira.com/rutas.html (routes/fares as images; Cali terminal has frequencies),2026-12-01,
+occidente,,no-info,https://deoccidente.com/,2026-12-01,
+quilichao,,no-info,https://transquilichao.jimdofree.com/,2026-12-01,
+cootransplatena,,no-info,http://cootransplatena.jimdo.com/ (does not load),2026-12-01,
+cootransmelgar,,no-info,https://cootransmelgar.com/ (site down),2026-12-01,
+cootranscaqueta,,no-info,http://www.cootranscaqueta.com/ (site down),2026-12-01,
+transyari,,no-info,http://www.transyaricolombia.com/ (site down),2026-12-01,
+expresoorteguna,,no-info,"https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times)",2026-12-01,
+autofusa,autofusa,timetable,https://www.autofusa.com/tiquetes1n.php (online ticket search; weekly scraper),2026-12-01,
+cootransar,cootransar,timetable,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena),2026-12-01,
+transporcol,,no-info,"https://transporcol.com/ (Valledupar office, Aguachica; only special/corporate/tourism transport, no routes or times; Terminal de Santa Marta lists Transporcol Santa Marta - Ciénaga with 11 departures)",2026-12-01,
+cootransrio,cootransrio,routes-only,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times),2026-12-01,
+sultanavalle,sultana-del-valle,timetable,https://transultana.com/sultana-del-valle-rutas.html (operating windows) + Terminal de Cali intervals,2026-12-01,
+tucura,tucura,timetable,https://tucura.com.co/rutas/ (routes) + Terminal de Montería times,2026-12-01,
+montra,montra,timetable,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures),2026-12-01,
+cootralsinu,cootralsinu,timetable,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval,2026-12-01,
+cotransricaurte,cotransricaurte,timetable,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images),2026-12-05,
+rapidomedellinrionegro,,timetable,separate repo ColombiaTransit/gtfs-rapido-medellin-rionegro (rapidomedellin.com/rutas/intermunicipales/21),2026-11-01,https://github.com/ColombiaTransit/gtfs-rapido-medellin-rionegro

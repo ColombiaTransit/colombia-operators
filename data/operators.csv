@@ -83,7 +83,7 @@ Expreso Alcalá,Expreso Alcalá,Pereira,1,6063401743,,,,,
 Expreso Bari,EXPRESO BARI SAS,Cucuta,1,312 316 8152 / 3115298827,,,,,
 Expreso Belmira,Expreso Belmira,Norte,1,604 4083141 / 3108247297,https://expresobelmira.com/,expreso-belmira,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-belmira.zip,https://expresobelmira.com/rutas.html
 Expreso Florida,EXPRESO FLORIDA,Cali,1,6026688820 | 6688820 | 6688820-6688800 | 6669451,,,,,
-Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,,no-info,,https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre
+Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,,no-info,,"https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times)"
 Expreso Las Lajas,Expreso Las Lajas,Pasto,1,602 773 3953 / 314 782 3939,,,,,
 Expreso Los Comuneros,Expreso Los Comuneros; Expreso comuneros,Salitre; Satelite Norte,2,,,,,,
 Expreso Pradera,EXPRESO PRADERA; Expreso Pradera,Buga; Cali,2,237489 - 3182941922,,,,,
@@ -115,7 +115,7 @@ Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:304627463
 Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,,,
 Rutas de Colombia,Rutas de Colombia,Pasto,1,602 742 0993 / 602 720 3219 / 311 365 6330,,,,,
 Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,,,
-Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,,,,,
+Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,https://www.rapidomedellin.com/,,timetable,https://github.com/ColombiaTransit/gtfs-rapido-medellin-rionegro,separate repo ColombiaTransit/gtfs-rapido-medellin-rionegro (rapidomedellin.com/rutas/intermunicipales/21)
 Sensación,SENSACIÓN,Santa Marta,1,,,,,,
 Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
 Sonar,Sonar,Norte; Sur,2,3146048328,,,,,
