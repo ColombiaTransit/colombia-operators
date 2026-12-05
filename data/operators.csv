@@ -118,7 +118,7 @@ Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,,,
 Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,https://www.rapidomedellin.com/,rapido-medellin-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-medellin-rionegro.zip,rapidomedellin.com/rutas/intermunicipales/21 + fares 2026 (migrated from ColombiaTransit/gtfs-rapido-medellin-rionegro on 2026-12-05)
 Sensación,SENSACIÓN,Santa Marta,1,,,,,,
 Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
-Sonar,Sonar,Norte; Sur,2,3146048328,,,,,
+Sonar,Sonar,Norte; Sur,2,3146048328,https://www.facebook.com/expreso.sonar/,sonar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sonar.zip,"Facebook expreso.sonar timetable cards (Sonsón, Argelia, Abejorral)"
 Sootransvega,Sootransvega,Neiva,1,310 246 9206 / 317 424 8243,,,,,
 Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,,no-info,,https://sotragur.com/
 Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,,no-info,,https://www.sotramar.com.co/
