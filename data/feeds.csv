@@ -45,3 +45,4 @@ flotaboyaca,flota-boyaca,routes-only,"https://nuevaflotaboyaca.com.co/nuestras-r
 supertaxissur,,scraper-todo,"https://ventas.coopsupertaxis.co/ventaonline/ventas/online (online ticket sales; scraper to build later)",2026-12-05,
 colectivoscafe,colectivos-del-cafe,timetable,"colectivosdelcafe.com.co trip calculator (frequencies, fares) + home page first/last departures",2026-12-05,
 transandina,,no-info,"https://transandina.com.co/ (no routes or times on the site; Terminal de Cali lists 7 Valle destinations hourly 06:00-19:00)",2026-12-05,
+cootransgigante,,no-info,"https://cootransgigante.com/ (no routes or times on the site; no terminal times found)",2026-12-05,
