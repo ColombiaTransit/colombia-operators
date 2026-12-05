@@ -42,3 +42,4 @@ rapidomedellinrionegro,rapido-medellin-rionegro,timetable,rapidomedellin.com/rut
 coopuertos,,no-info,"https://coopuertos.com/ (no routes or times on the site; Terminal de Manizales lists Petaqueros hourly)",2026-12-05,
 extrarapidomotilones,,no-info,"https://www.extrarapidolosmotilones.com.co/ (cargo company; no passenger routes or times on the site; Terminal de Santa Marta lists Ciénaga departures)",2026-12-05,
 flotaboyaca,flota-boyaca,routes-only,"https://nuevaflotaboyaca.com.co/nuestras-rutas (19 routes, no times; terminal data only destinations)",2026-12-05,
+supertaxissur,,scraper-todo,"https://ventas.coopsupertaxis.co/ventaonline/ventas/online (online ticket sales; scraper to build later)",2026-12-05,
