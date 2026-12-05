@@ -12,7 +12,6 @@ Ciudad Señora (Cootrancise),COOP. CIUDAD SEÑORA; Ciudad Señora (Cootrancise),
 Cochachagüí,Cochachagüí,Pasto,1,321 227 3262 / 322 652 3757 / 314 615 5382,,,no-info,,"no website, routes or times found (user search 2026-12-05)"
 Colectivos del Café,COLECTIVOS DEL CAFÉ; Colectivos del Café,Manizales; Pereira,2,3015064886,https://colectivosdelcafe.com.co/,colectivos-del-cafe,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/colectivos-del-cafe.zip,"colectivosdelcafe.com.co trip calculator (frequencies, fares) + home page first/last departures"
 Comultrasim,Comultrasim,De Chiquinquira,1,(1)8555522,https://comultrasim.github.io/Web/,comultrasim,routes-only,,"https://comultrasim.github.io/Web/rutas.html (routes with approximate travel times, no departures)"
-Contransbol,CONTRANSBOL,Santa Marta,1,,,,,,
 Coodetrans Palmira,COODETRANS PALMIRA; Coodetrans Palmira,Buga; Cali,2,314 877 79 58 | 3969408 cel 3183818213 - 3183818188,https://www.coodetranspalmira.com/,,no-info,,https://www.coodetranspalmira.com/rutas.html (routes/fares as images; Cali terminal has frequencies)
 Coointur,COOINTUR,Monteria,1,3113898660,,,,,
 Coomotoristas del Cauca,COOMOTORISTAS DEL CAUCA; Coomotoristas del Cauca; coomotoristas del cauca,Cali; Pasto; Popayan,3,310 634 0495,,coomotoristas-cauca,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomotoristas-cauca.zip,https://coomotoristas.com.co/sitio/?page_id=84
@@ -23,7 +22,7 @@ Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.c
 Cooperativa de Marsella (Cootransmar),COOTRANSMARSELLA; Cooperativa de Marsella (Cootransmar),Manizales; Pereira,2,3148853051,,cootransmar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransmar.zip,Facebook post Marsella Se Lo Merece 2025-10-21 (Cootransmar horarios Marsella - Manizales / Pereira)
 Cooperativa de Occidente,COOPERATIVA DE OCCIDENTE; Cooperativa de Occidente; De Occidente,Buga; Cali; Pereira,3,6611850-3964163-6618809 | 6026611850-3964163-6618809 cel. 3108309710 | 6618809-6611850-3964163 Cel: 3108309710 | 6618809-3964163,https://deoccidente.com/,,no-info,,https://deoccidente.com/
 Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cali; Pereira,2,6026675640 | 6675640,https://transandina.com.co/,,no-info,,https://transandina.com.co/ (no routes or times on the site; Terminal de Cali lists 7 Valle destinations hourly 06:00-19:00)
-Coopetrans Tulua,COOPETRANS TULUA; Coopetrans Tuluá,Buga; Cali,2,6673409 cel 317-641-37-60 | 6026673409 cel 3176413760,https://coopetranstulua.com/,coopetrans-tulua,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopetrans-tulua.zip,https://coopetranstulua.com/rutas/
+Coopetrans Tuluá,COOPETRANS TULUA; Coopetrans Tuluá,Buga; Cali,2,6673409 cel 317-641-37-60 | 6026673409 cel 3176413760,https://coopetranstulua.com/,coopetrans-tulua,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopetrans-tulua.zip,https://coopetranstulua.com/rutas/
 Coopextan,Coopextan,Pasto,1,322 588 5515,,,,,
 Coopuertos,COOPUERTOS; Coopuertos; Copuertos,Honda; Manizales; Salitre,3,3162714173,https://coopuertos.com/,,no-info,,https://coopuertos.com/ (no routes or times on the site; Terminal de Manizales lists Petaqueros hourly)
 Cootaxlujo,Cootaxlujo,Pasto,1,602 730 9215 / 310 892 0861,https://www.facebook.com/cootaxlujo.ltda/,,,,
@@ -47,7 +46,7 @@ Cootransandina,Cootransandina,Sur,1,604 4444872 / 3206734516,,,,,
 Cootransar,cootransar,Cartagena,1,6056292215 / 3116602725,http://www.cootransar.webnode.com.co,cootransar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransar.zip,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena)
 Cootransariari,Cootransariari,Villavicencio,1,,,,,,
 Cootranscaguán,Cootranscaguán,Neiva,1,319 633 3551,,,,,
-Cootranscaqueta,Cootranscaqueta; Cootranscaquetá,Florencia; Neiva; Sur,3,312 351 1685,http://www.cootranscaqueta.com/,,no-info,,http://www.cootranscaqueta.com/ (site down)
+Cootranscaquetá,Cootranscaqueta; Cootranscaquetá,Florencia; Neiva; Sur,3,312 351 1685,http://www.cootranscaqueta.com/,,no-info,,http://www.cootranscaqueta.com/ (site down)
 Cootranscord,Cootranscord,Pasto,1,602 721 8989 / 318 799 8713,https://cootranscord-ltda.negocio.site/,,,,
 Cootransda,Cootransda,Norte,1,604 3581904 / 3128349798,https://cootransda.com/,cootransda,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransda.zip,https://cootransda.com/horarios/
 Cootransflorencia,Cootransflorencia,Florencia,1,(7)84360333 / 3208463346 / 3208464502 / (+57 8) 436 03 33,,,,,
@@ -95,7 +94,7 @@ Flota Boyacá,Flota Boyaca; Flota Boyacá S.A.,De Chiquinquira; Salitre; Satelit
 Flota Córdoba Rionegro,Flota Córdoba Rionegro,Medellín (Sur/Norte onbekend),1,,,,,,
 Flota El Carmen,Flota El Carmen,Norte,1,604 2994345 / 3173660141,,,,,
 Flota Fredonia,Flota Fredonia,Sur,1,604 3629482 / 3217527358,,,,,
-Flota Guaitara,FLOTA GUAITARA; Flota Guaitará,Cali; Pasto,2,602 730 5881 / 313 708 3992 / 313 650 1061,https://flotaguaitara.co/,flota-guaitara,routes-only,,"https://flotaguaitara.co/inicio/rutas/ (7 routes, no times; Cali terminal has times per vehicle type)"
+Flota Guaitará,FLOTA GUAITARA; Flota Guaitará,Cali; Pasto,2,602 730 5881 / 313 708 3992 / 313 650 1061,https://flotaguaitara.co/,flota-guaitara,routes-only,,"https://flotaguaitara.co/inicio/rutas/ (7 routes, no times; Cali terminal has times per vehicle type)"
 Flota Nordeste,Flota Nordeste,Norte,1,6044443079 / 3128109675,,,,,
 Flota Rionegro,Flota Rionegro,Norte; Salitre; Satelite Norte; Sur,4,604 6148079 / 3222732490,https://flotarionegro.co/,flota-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/flota-rionegro.zip,https://flotarionegro.com/
 Flota Santafe,Flota Santafe,Salitre,1,,,,,,
