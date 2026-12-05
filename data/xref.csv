@@ -53,6 +53,7 @@ cambia,Transportes Cambia LTDA,Transportes Cambia LTDA,1,CO001587,+576068786150 
 cisnerosentrerrios,Cisneros – Entrerríos,Cisneros – Entrerríos,1,CO001433,604 2933131 / 3148942398,https://www.cisnerosentrerrios.com/,,,,,1
 cochachagui,Cochachagüí,Cochachagüí,1,CO001571,321 227 3262 / 322 652 3757 / 314 615 5382,,,,,,1
 comultrasim,Comultrasim,Comultrasim,1,CO002159,(1)8555522,,,,,,1
+contransbol,CONTRANSBOL,CONTRANSBOL,1,CO001554,,,,,,,1
 coointur,COOINTUR,COOINTUR,1,CO002236,3113898660,,,,,,1
 coomultransvilla,Coomultransvilla LTDA,Coomultransvilla LTDA,1,CO002159,3208353652 / 3204276153,,,,,,1
 coomutran,Coomutran,Coomutran,1,CO001432,3128833187,,,,,,1
@@ -279,7 +280,7 @@ autoboylibertadoresflotasugamuxi,Autoboy- Libertadores y Flota Sugamuxi,Autoboy-
 autofaca,autofaca,autofaca,1,CO002184,,https://autofaca.com/,Auto Faca,exact,,,0
 cochoferes,Cooperativa Cochoferes,Cooperativa Cochoferes,1,CO002098,,,Coochoferes,fuzzy,,,0
 coflonorte,Coflonorte,Coflonorte,1,CO002304,+57 3107649374,https://coflonorte.com.co/,Coflonorte,exact,,,0
-concordecootransbol,Concorde-Cootransbol,CONTRANSBOL; Concorde-Cootransbol,2,CO001554; CO001693,320 426 3282,https://www.cootransbol.com/,Concorde,substring,Concorde,substring,0
+concordecootransbol,Concorde-Cootransbol,Concorde-Cootransbol,1,CO001693,320 426 3282,https://www.cootransbol.com/,Concorde,substring,Concorde,substring,0
 continental,continental,continental,1,CO001840,,,Continental,exact,Continental,exact,0
 continetal,continetal,continetal,1,CO002028,,,Continental,fuzzy,Continental,fuzzy,0
 cooflotax,Cooflotax,Cooflotax,1,CO002304,+57 3106137314,https://cooflotax.com/,Cooflotax,exact,,,0
