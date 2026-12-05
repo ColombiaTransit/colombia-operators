@@ -19,7 +19,7 @@ Coomotoristas del Cauca,COOMOTORISTAS DEL CAUCA; Coomotoristas del Cauca; coomot
 Coomultransvilla,Coomultransvilla LTDA,De Chiquinquira,1,3208353652 / 3204276153,,,,,
 Coomutran,Coomutran,Sur,1,3128833187,,,,,
 Cooncor,Cooncor,Sur,1,604 3629407 / 3207278418,,,,,
-Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.com/,,,,
+Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.com/,cootransbel,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransbel.zip,cootransbel.com horarios-2025.jpg (vigentes a partir de 2024)
 Cooperativa de Marsella (Cootransmar),COOTRANSMARSELLA; Cooperativa de Marsella (Cootransmar),Manizales; Pereira,2,3148853051,,cootransmar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransmar.zip,Facebook post Marsella Se Lo Merece 2025-10-21 (Cootransmar horarios Marsella - Manizales / Pereira)
 Cooperativa de Occidente,COOPERATIVA DE OCCIDENTE; Cooperativa de Occidente; De Occidente,Buga; Cali; Pereira,3,6611850-3964163-6618809 | 6026611850-3964163-6618809 cel. 3108309710 | 6618809-6611850-3964163 Cel: 3108309710 | 6618809-3964163,https://deoccidente.com/,,no-info,,https://deoccidente.com/
 Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cali; Pereira,2,6026675640 | 6675640,https://transandina.com.co/,,no-info,,https://transandina.com.co/ (no routes or times on the site; Terminal de Cali lists 7 Valle destinations hourly 06:00-19:00)
@@ -102,7 +102,7 @@ Flota Santafe,Flota Santafe,Salitre,1,,,,,,
 Flota Zipa,Flota Zipa,Salitre,1,,,,,,
 Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,,no-info,,no website found (user search 2026-12-05)
 Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,,,,
-La Belencita,LA BELENCITA,Cucuta,1,3232067299,,,,,
+La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,,no-info,,"https://www.transbelencita.com/ (offices only, no routes or times)"
 Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,,,,
 Los Farallones,Los Farallones,Medellín (Sur/Norte onbekend),1,3106038967,,,,,
 Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,https://www.lineasdelvalle.co/,,scraper-todo,,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)"
