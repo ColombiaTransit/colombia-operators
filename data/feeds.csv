@@ -40,3 +40,4 @@ cootralsinu,cootralsinu,timetable,https://cootralsinu.com/rutas-y-tarifas/ (rout
 cotransricaurte,cotransricaurte,timetable,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images),2026-12-05,
 rapidomedellinrionegro,rapido-medellin-rionegro,timetable,rapidomedellin.com/rutas/intermunicipales/21 + fares 2026 (migrated from ColombiaTransit/gtfs-rapido-medellin-rionegro on 2026-12-05),2026-11-01,
 coopuertos,,no-info,"https://coopuertos.com/ (no routes or times on the site; Terminal de Manizales lists Petaqueros hourly)",2026-12-05,
+extrarapidomotilones,,no-info,"https://www.extrarapidolosmotilones.com.co/ (cargo company; no passenger routes or times on the site; Terminal de Santa Marta lists Ciénaga departures)",2026-12-05,
