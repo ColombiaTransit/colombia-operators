@@ -3,7 +3,7 @@ Arizona,Arizona,Satelite Norte,1,,https://www.transportesarizona.com/,,no-info,,
 Autofusa,AUTOFUSA; Autofusa; AutofusaFusa; autofusa,Fusagasuga; Girardot; Ibague; Melgar; Salitre; Sur,6,3004404930,https://www.autofusa.com/,autofusa,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/autofusa.zip,https://www.autofusa.com/tiquetes1n.php (online ticket search; weekly scraper)
 Autolujo,Autolujo S.A,Manizales,1,MICRO 3136586273 / CAM 3014802485,https://www.autolujo.co/,autolujo,routes-only,,"https://www.autolujo.co/services/ (routes and fares, no times)"
 Autonilo,Autonilo,Melgar,1,,,autos-nilo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/autos-nilo.zip,https://autosnilo.com/rutas.html
-Autopanamericano,Autopanamericano,Pasto,1,602 773 6340 / 602 730 9221 / 310 282 7878,,,,,
+Autopanamericano,Autopanamericano,Pasto,1,602 773 6340 / 602 730 9221 / 310 282 7878,,,no-info,,no website found (user search 2026-12-05)
 Berlinastur,BERLINASTUR S.A,Santa Marta,1,,,berlinastur,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/berlinastur.zip,https://www.berlinasdelfonce.com/berlinastur/
 Bus Express,Bus Express,Cartagena,1,6053690018 / 6053690017 / 6053692020 / 3003940086,http://www.busexpress.co,,,,
 Chachafruto,Chachafruto,Norte; Sur,2,604 4440786 / 3113460608,https://transchachafruto.com/,chachafruto,routes-only,,https://transchachafruto.com/rutas-y-tarifas/transporte-intermunicipal
