@@ -17,7 +17,7 @@ Coodetrans Palmira,COODETRANS PALMIRA; Coodetrans Palmira,Buga; Cali,2,314 877 7
 Coointur,COOINTUR,Monteria,1,3113898660,https://www.coointur.com/,coointur,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coointur.zip,Terminal de Montería /viajar times (site coointur.com has no routes or times; offices from /taquillas)
 Coomotoristas del Cauca,COOMOTORISTAS DEL CAUCA; Coomotoristas del Cauca; coomotoristas del cauca,Cali; Pasto; Popayan,3,310 634 0495,,coomotoristas-cauca,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomotoristas-cauca.zip,https://coomotoristas.com.co/sitio/?page_id=84
 Coomultransvilla,Coomultransvilla LTDA,De Chiquinquira,1,3208353652 / 3204276153,https://www.coomultransvilla.com/,,no-info,,https://www.coomultransvilla.com/ (no routes or times on the site)
-Coomutran,Coomutran,Sur,1,3128833187,,,,,
+Coomutran,Coomutran,Sur,1,3128833187,https://www.facebook.com/Coomutran1/,coomutran,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomutran.zip,"Facebook Coomutran1 timetable cards (Amagá - Medellín, Amagá - Caldas)"
 Cooncor,Cooncor,Sur,1,604 3629407 / 3207278418,,,,,
 Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.com/,cootransbel,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransbel.zip,cootransbel.com horarios-2025.jpg (vigentes a partir de 2024)
 Cooperativa de Marsella (Cootransmar),COOTRANSMARSELLA; Cooperativa de Marsella (Cootransmar),Manizales; Pereira,2,3148853051,,cootransmar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransmar.zip,Facebook post Marsella Se Lo Merece 2025-10-21 (Cootransmar horarios Marsella - Manizales / Pereira)
