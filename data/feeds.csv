@@ -52,3 +52,4 @@ marsella,cootransmar,timetable,"Facebook post Marsella Se Lo Merece 2025-10-21 (
 expresopradera,expreso-pradera,timetable,"expresopradera.com/servicios (first/last departures) + Terminal de Cali interval",2026-12-05,
 granriotax,,no-info,"no website found (user search 2026-12-05)",2026-12-05,
 flotaguaitara,flota-guaitara,routes-only,"https://flotaguaitara.co/inicio/rutas/ (7 routes, no times; Cali terminal has times per vehicle type)",2026-12-05,
+lineasfe,,scraper-todo,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)",2026-12-05,

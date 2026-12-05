@@ -105,7 +105,7 @@ Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,,,,
 La Belencita,LA BELENCITA,Cucuta,1,3232067299,,,,,
 Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,,,,
 Los Farallones,Los Farallones,Medellín (Sur/Norte onbekend),1,3106038967,,,,,
-Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,,,,,
+Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,https://www.lineasdelvalle.co/,,scraper-todo,,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)"
 Media Luna,Media Luna,Cartagena,1,3165171782 / 6056460248,,,,,
 Montebello,Montebello,Sur,1,604 5298969 / 3147676363,,,,,
 Montra,MONTRA,Monteria,1,,,montra,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/montra.zip,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures)
