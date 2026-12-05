@@ -86,7 +86,7 @@ Expreso Florida,EXPRESO FLORIDA,Cali,1,6026688820 | 6688820 | 6688820-6688800 | 
 Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,,no-info,,"https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times)"
 Expreso Las Lajas,Expreso Las Lajas,Pasto,1,602 773 3953 / 314 782 3939,,,,,
 Expreso Los Comuneros,Expreso Los Comuneros; Expreso comuneros,Salitre; Satelite Norte,2,,https://expresoloscomuneros.com/,expreso-comuneros,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-comuneros.zip,expresoloscomuneros.com Conoce nuestras rutas (Villapinzón and Zipaquirá - Sopó with intervals; other routes without intervals)
-Expreso Pradera,EXPRESO PRADERA; Expreso Pradera,Buga; Cali,2,237489 - 3182941922,,,,,
+Expreso Pradera,EXPRESO PRADERA; Expreso Pradera,Buga; Cali,2,237489 - 3182941922,https://expresopradera.com/,expreso-pradera,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-pradera.zip,expresopradera.com/servicios (first/last departures) + Terminal de Cali interval
 Expreso Valle de Atriz,Expreso Valle de Atriz,Pasto,1,602 730 0173 / 317 300 6901,,,,,
 Expreviensa,EXPREVIENSA,Monteria,1,,,,,,
 Extra Rápido Los Motilones,EXTRA RAP MOTILONES; EXTRA RAPIDO MOTILONES; LOS MOTILONES,Bucaramanga; Cucuta; Santa Marta,3,037-6372500 / 037-6372700 / 037-6340044 / 037-6346999,https://www.extrarapidolosmotilones.com.co/,,no-info,,https://www.extrarapidolosmotilones.com.co/ (cargo company; no passenger routes or times on the site; Terminal de Santa Marta lists Ciénaga departures)
