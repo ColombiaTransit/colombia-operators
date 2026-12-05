@@ -55,3 +55,4 @@ flotaguaitara,flota-guaitara,routes-only,"https://flotaguaitara.co/inicio/rutas/
 lineasfe,,scraper-todo,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)",2026-12-05,
 rapidotambo,,no-info,"https://rapidotambo.com.co/intermunicipal/ (no routes or times on the site)",2026-12-05,
 sonar,sonar,timetable,"Facebook expreso.sonar timetable cards (Sonsón, Argelia, Abejorral)",2026-12-05,
+lusitania,lusitania,timetable,"transporteslusitania.com Nuestras Rutas (36 timetable images, 2024-07)",2026-12-05,
