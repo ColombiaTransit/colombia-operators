@@ -45,7 +45,7 @@ Cootrans Oriente,COOTRANS ORIENTE,Cucuta,1,3138048224,,,,,
 Cootransamaria,Cootransamaria,Neiva,1,314 266 2652,https://www.facebook.com/Cootransamaria/,,no-info,,https://www.facebook.com/Cootransamaria/ (no routes or times)
 Cootransandina,Cootransandina,Sur,1,604 4444872 / 3206734516,,cootransandina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransandina.zip,"timetable image (directory gallery, uploaded 2026-10-08)"
 Cootransar,cootransar,Cartagena,1,6056292215 / 3116602725,http://www.cootransar.webnode.com.co,cootransar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransar.zip,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena)
-Cootransariari,Cootransariari,Villavicencio,1,,,,,,
+Cootransariari,Cootransariari,Villavicencio,1,,https://edisons4.wixsite.com/cootransariari,cootransariari,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransariari.zip,edisons4.wixsite.com/cootransariari/servicios (site ©2020) + Villavicencio terminal fares 2024
 Cootranscaguán,Cootranscaguán,Neiva,1,319 633 3551,,,,,
 Cootranscaqueta,Cootranscaqueta; Cootranscaquetá,Florencia; Neiva; Sur,3,312 351 1685,http://www.cootranscaqueta.com/,,no-info,,http://www.cootranscaqueta.com/ (site down)
 Cootranscord,Cootranscord,Pasto,1,602 721 8989 / 318 799 8713,https://cootranscord-ltda.negocio.site/,,,,
