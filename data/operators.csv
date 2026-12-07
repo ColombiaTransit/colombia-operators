@@ -79,7 +79,7 @@ Cotranscat,COTRANSCAT,Cucuta,1,317 6363416 / 317 7171861,,,,,
 Cotransibundoy,Cotransibundoy,Pasto,1,314 758 8128,,,,,
 Cotransricaurte,Cotransricaurte; Cotransricaurte S.A.,De Chiquinquira; San Gil,2,316 473 4955,https://www.cotransricaurte.com/,cotransricaurte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cotransricaurte.zip,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images)
 El Pony Express,Pony Express; el pony express,Garzon; Neiva,2,320 499 6840,,,no-info,,no website found (user search 2026-12-05)
-Expreso Alcalá,Expreso Alcalá,Pereira,1,6063401743,,,,,
+Expreso Alcalá,Expreso Alcalá,Pereira,1,6063401743,,,no-info,,"Atransec member, no website listed"
 Expreso Bari,EXPRESO BARI SAS,Cucuta,1,312 316 8152 / 3115298827,,,,,
 Expreso Belmira,Expreso Belmira,Norte,1,604 4083141 / 3108247297,https://expresobelmira.com/,expreso-belmira,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-belmira.zip,https://expresobelmira.com/rutas.html
 Expreso Florida,EXPRESO FLORIDA,Cali,1,6026688820 | 6688820 | 6688820-6688800 | 6669451,,,,,
@@ -109,7 +109,7 @@ Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,h
 Media Luna,Media Luna,Cartagena,1,3165171782 / 6056460248,,,,,
 Montebello,Montebello,Sur,1,604 5298969 / 3147676363,,,,,
 Montra,MONTRA,Monteria,1,,,montra,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/montra.zip,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures)
-Mosarcoop / Motoristas,Mosarcoop / Motoristas,Pereira,1,,,,,,
+Mosarcoop / Motoristas,Mosarcoop / Motoristas,Pereira,1,,https://atransec.com/mosarcoop,,no-info,,"atransec.com/mosarcoop (despachos and fare PDF, no times)"
 Rapido Aeropuerto,RAPIDO AEROPUERTO,Cali,1,cel 3222727694 / 3222727695,,,,,
 Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:3046274632. | 6610759 Cel 3217878173 | 6610759 CEL: 321-7878173 | 6610759 CEL:321-7878173,https://rapidotambo.com.co/,,no-info,,https://rapidotambo.com.co/intermunicipal/ (no routes or times on the site)
 Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,,,
@@ -142,7 +142,7 @@ Transginebra,Transginebra,Buga,1,315 2307690,,,,,
 Transgracol,Transgracol,Duitama,1,+57 3138740700,https://transgracol.com/,transgracol,routes-only,,https://transgracol.com/
 Transpino,Transpino S.A.,De Chiquinquira,1,,,,,,
 Transporcol,TRANSPORCOL,Santa Marta,1,,,,no-info,,"https://transporcol.com/ (Valledupar office, Aguachica; only special/corporate/tourism transport, no routes or times; Terminal de Santa Marta lists Transporcol Santa Marta - Ciénaga with 11 departures)"
-Transportadores de La Virginia,Transportadores de La Virginia,Pereira,1,3216468938,,,,,
+Transportadores de La Virginia,Transportadores de La Virginia,Pereira,1,3216468938,https://atransec.com/la-virginia,,no-info,,atransec.com/la-virginia (office hours only)
 Transporte Neira,Transporte Neira,Pasto,1,318 618 5687,,,,,
 Transportes Batero,Transportes Batero,Pereira,1,3102593490,https://www.facebook.com/transbatero/,batero,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/batero.zip,Facebook transbatero Horarios card (Quinchía - Pereira / Medellín)
 Transportes Cambia,Transportes Cambia LTDA,Manizales,1,+576068786150 / 3113790511,https://www.facebook.com/people/Transportes-Cambia/100057401960218/,cambia,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cambia.zip,Facebook flyer (Riosucio - Anserma - Risaralda - Manizales 3x; vía Irra jornada continua without times)
@@ -154,12 +154,12 @@ Transportes Petrolea,TRANSPORTES PETROLEA S.A.,Cucuta,1,3185479386,,,,,
 Transportes Quilichao,TRANS QUILICHAO; Transportes Quilichao,Buga; Cali,2,6504603 cel 3183502410,https://transquilichao.jimdofree.com/,,no-info,,https://transquilichao.jimdofree.com/
 Transportes San Jorge,TRANSPORTES SAN JORGE,Monteria,1,,,,,,
 Transportes Sotomayor,Transportes Sotomayor S.A.S.,Pasto,1,602 721 9172 / 312 213 9428,,,,,
-Transportes Tatamá,Transportes Tatamá,Pereira,1,3117200643,,,,,
+Transportes Tatamá,Transportes Tatamá,Pereira,1,3117200643,https://atransec.com/transportes-tatama,tatama,routes-only,,"atransec.com fare table Nov 2026 (routes, travel times, fares; no departures)"
 Transportes Trujillo,COOPETRANS TRUJILLO; TRANSPORTES TRUJILLO; TRANSTRUJILLO,Cali,1,6600275 cel 3173832760,,,,,
 Transportes Unidos La Ceja (TransUnidos),Transportes Unidos La Ceja (TransUnidos); Transunidos,La Ceja; Norte; Sur,3,604 4481204 / 3105005675,https://www.transunidossa.com/,transunidos,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transunidos.zip,https://www.transunidossa.com/portal/rutas-y-tarifas/rutas-intermunicipales
 Transportes Union Anserma,Transportes Union Anserma,Manizales,1,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,,,,
-Transportes Viterbo,Transportes Viterbo,Pereira,1,3117490139,,,,,
-Transportes Zapata,Transportes Zapata,Pereira,1,,,,,,
+Transportes Viterbo,Transportes Viterbo,Pereira,1,3117490139,https://atransec.com/transportadores-de-viterbo,viterbo,routes-only,,"atransec.com fares per stop, no times"
+Transportes Zapata,Transportes Zapata,Pereira,1,,https://atransec.com/transportes-zapata,zapata,routes-only,,"atransec.com fares per stop (same table as Viterbo), no times"
 Transprovidencia,TRANSPROVIDENCIA,Cucuta,1,3107925734,,,,,
 Transur,TRANS SUR; TRANSUR,Cali,1,6603535,,,,,
 Transuran,Transuran,Sur,1,604 4444878 / 3013707013,,,,,
