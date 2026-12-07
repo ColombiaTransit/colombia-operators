@@ -58,7 +58,7 @@ Cootransguachucal,Cootransguachucal,Pasto,1,316 221 0792,https://www.facebook.co
 Cootransibo,COOTRANSIBO,Santa Marta,1,,https://cootransibo.com/,,no-info,,https://cootransibo.com/ (no routes or times)
 Cootransicononzo,Cootransicononzo,Melgar,1,,,cootransicononzo,routes-only,,"2020 COVID reopening notice (Icononzo - Melgar, every 40 min); too old for a timetable"
 Cootranslaboyana,COOTRANS LA BOYANA; COOTRANS LABOYANA; COOTRANSLABOYANA; Cootranslaboyana; cootranslaboyana,Cali; Garzon; Neiva; Popayan,4,6618680 - 3204085002-nuevos-3207072599-3148302881 | 3204085002 6618680 | 6618680-3204085002,http://www.cootranslaboyana.com.co/,cootranslaboyana,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootranslaboyana.zip,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times)
-Cootranslegar,Cootranslegar,Melgar,1,,,,,,
+Cootranslegar,Cootranslegar,Melgar,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (Cootransmelgar; terminal data misspells it as Cootranslegar; no routes or times)
 Cootransmelgar,cootransmelgar,Girardot,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (site down)
 Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,,,
 Cootransnorte (Coop. transportadores del norte del Tolima),Cootransnorte; Cootransnorte (Coop. transportadores del norte del Tolima),Ibague; Manizales; Salitre,3,8786633 / 3146320680,https://cootransnorte.com/,cootransnorte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransnorte.zip,https://cootransnorte.com/rutas/
