@@ -38,7 +38,7 @@ for fn in sorted(os.listdir('raw')):
 out=[]
 for n,o in ops.items():
     rb,rbt=match(n,'redbus'); pb,pbt=match(n,'pinbus')
-    out.append({'key':n,'name':DISPLAY.get(n) or sorted(o['names'],key=lambda x:-len(x))[0],'aliases':'; '.join(sorted(o['names'])),
+    out.append({'key':n,'name':DISPLAY.get(n) or sorted(o['names'],key=lambda x:(-len(x),x.isupper(),x.islower(),x))[0],'aliases':'; '.join(sorted(o['names'])),
       'n_terminals':len(o['terms']),'terminals':'; '.join(sorted(o['terms'])),'phone':o['phone'],'website':o['web'],
       'redbus':rb,'redbus_match':rbt,'pinbus':pb,'pinbus_match':pbt,'in_neither':int(not rb and not pb)})
 out.sort(key=lambda r:(-r['in_neither'],-r['n_terminals'],r['key']))
