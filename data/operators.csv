@@ -42,7 +42,7 @@ Cootramarini,Cootramarini,Medellín (Sur/Norte onbekend),1,,,,no-info,,"https://
 Cootrandes,Cootrandes,Pasto,1,311 736 2304,,,no-info,,no website found (user search 2026-12-07)
 Cootrangel,Cootrangel,Sur,1,3128833187,,cootrangel,routes-only,,"https://terminalesmedellin.com/rutas-de-transportes/cootrangel/ (window 14:00 - 05:30, no interval)"
 Cootrans la Plateña,COOTRANS LA PLATEÑA; Cootransplateña,Cali; Neiva,2,6600110 cel 313-6059937,http://cootransplatena.jimdo.com/,,no-info,,http://cootransplatena.jimdo.com/ (does not load)
-Cootrans Oriente,COOTRANS ORIENTE,Cucuta,1,3138048224,https://www.cooptransoriente.com/,,no-info,,https://www.cooptransoriente.com/ (no routes or times)
+Cootrans Oriente,COOTRANS ORIENTE,Cucuta,1,3138048224,https://www.cooptransoriente.com/,cooptransoriente,routes-only,,https://www.cooptransoriente.com/ (Chinácota and El Zulia; no times)
 Cootransamaria,Cootransamaria,Neiva,1,314 266 2652,https://www.facebook.com/Cootransamaria/,,no-info,,https://www.facebook.com/Cootransamaria/ (no routes or times)
 Cootransandina,Cootransandina,Sur,1,604 4444872 / 3206734516,,cootransandina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransandina.zip,"timetable image (directory gallery, uploaded 2026-10-08)"
 Cootransar,cootransar,Cartagena,1,6056292215 / 3116602725,http://www.cootransar.webnode.com.co,cootransar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransar.zip,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena)
@@ -84,7 +84,7 @@ Expreso Alcalá,Expreso Alcalá,Pereira,1,6063401743,,expreso-alcala,timetable,h
 Expreso Bari,EXPRESO BARI SAS,Cucuta,1,312 316 8152 / 3115298827,,,no-info,,Cúcuta terminal; no website or times found
 Expreso Belmira,Expreso Belmira,Norte,1,604 4083141 / 3108247297,https://expresobelmira.com/,expreso-belmira,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-belmira.zip,https://expresobelmira.com/rutas.html
 Expreso Florida,EXPRESO FLORIDA,Cali,1,6026688820 | 6688820 | 6688820-6688800 | 6669451,,expreso-florida,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-florida.zip,Cali terminal (2024)
-Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,,no-info,,"https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times)"
+Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,expreso-la-orteguna,routes-only,,https://expresolaorteguna.com/rutas.php (routes; no times)
 Expreso Las Lajas,Expreso Las Lajas,Pasto,1,602 773 3953 / 314 782 3939,,,no-info,,Pasto terminal: Las Lajas; no website or times found
 Expreso Los Comuneros,Expreso Los Comuneros; Expreso comuneros,Salitre; Satelite Norte,2,,https://expresoloscomuneros.com/,expreso-comuneros,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-comuneros.zip,expresoloscomuneros.com Conoce nuestras rutas (Villapinzón and Zipaquirá - Sopó with intervals; other routes without intervals)
 Expreso Pradera,EXPRESO PRADERA; Expreso Pradera,Buga; Cali,2,237489 - 3182941922,https://expresopradera.com/,expreso-pradera,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-pradera.zip,expresopradera.com/servicios (first/last departures) + Terminal de Cali interval
@@ -103,7 +103,7 @@ Flota Santafe,Flota Santafe,Salitre,1,,https://flotasantafe.com/,flota-santa-fe,
 Flota Zipa,Flota Zipa,Salitre,1,,,,no-info,,Bogotá terminal: Pacho; no website or times found
 Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,gran-transportadora-rio-tax,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/gran-transportadora-rio-tax.zip,Manizales terminal (2026-12-01)
 Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,juan-b-vasquez,routes-only,,https://terminalesmedellin.com/rutas-de-transportes/juan-b-vasquez/
-La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,,no-info,,"https://www.transbelencita.com/ (offices only, no routes or times)"
+La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,la-belencita,routes-only,,https://www.transbelencita.com/ (towns served; no times)
 Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,los-delfines,routes-only,,Bogotá terminal (destinations; no times)
 Los Farallones,Los Farallones,Medellín (Sur/Norte onbekend),1,3106038967,,los-farallones,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/los-farallones.zip,https://terminalesmedellin.com/rutas-de-transportes/trans-los-farallones/
 Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,https://www.lineasdelvalle.co/,,scraper-todo,,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)"
