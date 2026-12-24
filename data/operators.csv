@@ -22,7 +22,7 @@ Cooncor,Cooncor,Sur,1,604 3629407 / 3207278418,,cooncor,routes-only,,"flyer (Med
 Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.com/,cootransbel,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransbel.zip,cootransbel.com horarios-2025.jpg (vigentes a partir de 2024)
 Cooperativa de Marsella (Cootransmar),COOTRANSMARSELLA; Cooperativa de Marsella (Cootransmar),Manizales; Pereira,2,3148853051,,cootransmar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransmar.zip,Facebook post Marsella Se Lo Merece 2025-10-21 (Cootransmar horarios Marsella - Manizales / Pereira)
 Cooperativa de Occidente,COOPERATIVA DE OCCIDENTE; Cooperativa de Occidente; De Occidente,Buga; Cali; Pereira,3,6611850-3964163-6618809 | 6026611850-3964163-6618809 cel. 3108309710 | 6618809-6611850-3964163 Cel: 3108309710 | 6618809-3964163,https://deoccidente.com/,de-occidente,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/de-occidente.zip,Cali terminal (2024)
-Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cali; Pereira,2,6026675640 | 6675640,https://transandina.com.co/,,no-info,,https://transandina.com.co/ (no routes or times on the site; Terminal de Cali lists 7 Valle destinations hourly 06:00-19:00)
+Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cali; Pereira,2,6026675640 | 6675640,https://transandina.com.co/,trans-andina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/trans-andina.zip,Cali terminal (2024)
 Coopetrans Tulua,COOPETRANS TULUA; Coopetrans Tuluá,Buga; Cali,2,6673409 cel 317-641-37-60 | 6026673409 cel 3176413760,https://coopetranstulua.com/,coopetrans-tulua,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopetrans-tulua.zip,https://coopetranstulua.com/rutas/
 Coopextan,Coopextan,Pasto,1,322 588 5515,,,no-info,,no website found (user search 2026-12-05)
 Coopuertos,COOPUERTOS; Coopuertos; Copuertos,Honda; Manizales; Salitre,3,3162714173,https://coopuertos.com/,,no-info,,https://coopuertos.com/ (no routes or times on the site; Terminal de Manizales lists Petaqueros hourly)
@@ -72,7 +72,7 @@ Cootraprosanta,Cootraprosanta,Cartagena,1,3008494880,,,no-info,,no website or in
 Cootrasal,Cootrasal,Medellín (Sur/Norte onbekend),1,,,,no-info,,"Cootrasal (San Luis, Antioquia); no website or info found (user search 2026-12-07)"
 Cootrascumbal,Cootrascumbal,Pasto,1,314 758 8128,,,no-info,,no website or info found (user search 2026-12-07)
 Coovictoria,COOVICTORIA,Cali,1,6600110 cel :3136059937 | 6600110 cel 313-6059937 | 6600110 CEL: 3136059937 | 6600110 CEL:3136059937 | 6600110 CEL:313-6059937,https://atransec.com/la-victoria-horarios/,coovictoria,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coovictoria.zip,atransec.com/la-victoria-horarios (modified 2025-09-11) + Cali terminal
-Corredor del Pacifico,CORREDOR DEL PACIFICO,Cali,1,3222507511 | 321 701 56 31,https://corredordelpacifico.com/,,scraper-todo,,https://corredordelpacifico.com/ (public site); booking via https://app.movi5.co/ - scraper to build later
+Corredor del Pacifico,CORREDOR DEL PACIFICO,Cali,1,3222507511 | 321 701 56 31,https://corredordelpacifico.com/,corredor-del-pacifico,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/corredor-del-pacifico.zip,https://corredordelpacifico.com/servicios
 Corta Distancia,CORTA DISTANCIA,Cucuta,1,3186664531,https://cortadistancia.com.co/,corta-distancia,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/corta-distancia.zip,https://cortadistancia.com.co/?page_id=674
 Cotracibol,Cotracibol,Sur,1,604 3018666 / 3113545307,,,,,
 Cotranscat,COTRANSCAT,Cucuta,1,317 6363416 / 317 7171861,,,,,
@@ -111,7 +111,7 @@ Montebello,Montebello,Sur,1,604 5298969 / 3147676363,,,,,
 Montra,MONTRA,Monteria,1,,,montra,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/montra.zip,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures)
 Mosarcoop / Motoristas,Mosarcoop / Motoristas,Pereira,1,,https://atransec.com/mosarcoop,,no-info,,"atransec.com/mosarcoop (despachos and fare PDF, no times)"
 Rapido Aeropuerto,RAPIDO AEROPUERTO,Cali,1,cel 3222727694 / 3222727695,,,,,
-Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:3046274632. | 6610759 Cel 3217878173 | 6610759 CEL: 321-7878173 | 6610759 CEL:321-7878173,https://rapidotambo.com.co/,,no-info,,https://rapidotambo.com.co/intermunicipal/ (no routes or times on the site)
+Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:3046274632. | 6610759 Cel 3217878173 | 6610759 CEL: 321-7878173 | 6610759 CEL:321-7878173,https://rapidotambo.com.co/,rapido-tambo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-tambo.zip,Cali terminal (2024); one-way from Cali
 Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,,,
 Rutas de Colombia,Rutas de Colombia,Pasto,1,602 742 0993 / 602 720 3219 / 311 365 6330,,,,,
 Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,,,
