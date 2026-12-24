@@ -6,7 +6,7 @@ Autonilo,Autonilo,Melgar,1,,,autos-nilo,timetable,https://colombiatransit.github
 Autopanamericano,Autopanamericano,Pasto,1,602 773 6340 / 602 730 9221 / 310 282 7878,,,no-info,,no website found (user search 2026-12-05)
 Berlinastur,BERLINASTUR S.A,Santa Marta,1,,,berlinastur,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/berlinastur.zip,https://www.berlinasdelfonce.com/berlinastur/
 Bus Express,Bus Express,Cartagena,1,6053690018 / 6053690017 / 6053692020 / 3003940086,http://www.busexpress.co,,no-info,,"https://busexpress.co/portal/ (mostly special transport; has the route Cartagena - Turbaco, no times)"
-Chachafruto,Chachafruto,Norte; Sur,2,604 4440786 / 3113460608,https://transchachafruto.com/,chachafruto,routes-only,,https://transchachafruto.com/rutas-y-tarifas/transporte-intermunicipal
+Chachafruto,Chachafruto,Norte; Sur,2,604 4440786 / 3113460608,https://transchachafruto.com/,chachafruto,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/chachafruto.zip,https://terminalesmedellin.com/rutas-de-transportes/trans-chachafruto/
 Cisneros – Entrerríos,Cisneros – Entrerríos,Norte,1,604 2933131 / 3148942398,https://www.cisnerosentrerrios.com/,cisneros-entrerrios,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cisneros-entrerrios.zip,https://webcisneros.com/horarioscis.php
 Ciudad Señora (Cootrancise),COOP. CIUDAD SEÑORA; Ciudad Señora (Cootrancise),Buga; Cali,2,6687964 | 602 6687964 | 2370566 - 2370599 - 2370700,https://www.cootrancise.com/,ciudad-senora,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/ciudad-senora.zip,https://www.cootrancise.com/contactenos-2/#horarios (+ Terminal de Cali)
 Cochachagüí,Cochachagüí,Pasto,1,321 227 3262 / 322 652 3757 / 314 615 5382,,,no-info,,"no website, routes or times found (user search 2026-12-05)"
@@ -18,7 +18,7 @@ Coointur,COOINTUR,Monteria,1,3113898660,https://www.coointur.com/,coointur,timet
 Coomotoristas del Cauca,COOMOTORISTAS DEL CAUCA; Coomotoristas del Cauca; coomotoristas del cauca,Cali; Pasto; Popayan,3,310 634 0495,,coomotoristas-cauca,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomotoristas-cauca.zip,https://coomotoristas.com.co/sitio/?page_id=84
 Coomultransvilla,Coomultransvilla LTDA,De Chiquinquira,1,3208353652 / 3204276153,https://www.coomultransvilla.com/,,no-info,,https://www.coomultransvilla.com/ (no routes or times on the site)
 Coomutran,Coomutran,Sur,1,3128833187,https://www.facebook.com/Coomutran1/,coomutran,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coomutran.zip,"Facebook Coomutran1 timetable cards (Amagá - Medellín, Amagá - Caldas)"
-Cooncor,Cooncor,Sur,1,604 3629407 / 3207278418,,cooncor,routes-only,,"flyer (Medellín Terminal del Sur taquilla 40 - Concordia; office hours 05:00-18:00, no departures)"
+Cooncor,Cooncor,Sur,1,604 3629407 / 3207278418,,cooncor,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cooncor.zip,https://terminalesmedellin.com/rutas-de-transportes/cooncor/
 Cooperativa de Belén,Cooperativa de Belén,Pereira,1,,https://www.cootransbel.com/,cootransbel,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransbel.zip,cootransbel.com horarios-2025.jpg (vigentes a partir de 2024)
 Cooperativa de Marsella (Cootransmar),COOTRANSMARSELLA; Cooperativa de Marsella (Cootransmar),Manizales; Pereira,2,3148853051,,cootransmar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransmar.zip,Facebook post Marsella Se Lo Merece 2025-10-21 (Cootransmar horarios Marsella - Manizales / Pereira)
 Cooperativa de Occidente,COOPERATIVA DE OCCIDENTE; Cooperativa de Occidente; De Occidente,Buga; Cali; Pereira,3,6611850-3964163-6618809 | 6026611850-3964163-6618809 cel. 3108309710 | 6618809-6611850-3964163 Cel: 3108309710 | 6618809-3964163,https://deoccidente.com/,de-occidente,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/de-occidente.zip,Cali terminal (2024)
@@ -38,9 +38,9 @@ Cootradelsol,Cootradelsol,Duitama,1,+57 3106137314,https://www.cootradelsol.com/
 Cootralibano,Cootralibano,Ibague,1,,https://www.facebook.com/cootralibano.ltda,cootralibano,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralibano.zip,"Facebook cootralibano.ltda cards (Líbano - Ibagué intervals, card of 18 Aug 2025; Líbano - Villahermosa)"
 Cootralsinú,COOTRALSINÚ,Monteria,1,3116599933,,cootralsinu,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralsinu.zip,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval
 Cootraman,Cootraman,Manizales,1,8784934 / 3122600698,https://cootraman.com,,no-info,,"https://cootraman.com/horarios (pages per day type, still empty on 2026-12-24); check again"
-Cootramarini,Cootramarini,Medellín (Sur/Norte onbekend),1,,,,no-info,,no website found (user search 2026-12-07)
+Cootramarini,Cootramarini,Medellín (Sur/Norte onbekend),1,,,,no-info,,"https://terminalesmedellin.com/rutas-de-transportes/cootramarini/ (Marinilla; times ""por definir"")"
 Cootrandes,Cootrandes,Pasto,1,311 736 2304,,,no-info,,no website found (user search 2026-12-07)
-Cootrangel,Cootrangel,Sur,1,3128833187,,,no-info,,no website found (user search 2026-12-07)
+Cootrangel,Cootrangel,Sur,1,3128833187,,cootrangel,routes-only,,"https://terminalesmedellin.com/rutas-de-transportes/cootrangel/ (window 14:00 - 05:30, no interval)"
 Cootrans la Plateña,COOTRANS LA PLATEÑA; Cootransplateña,Cali; Neiva,2,6600110 cel 313-6059937,http://cootransplatena.jimdo.com/,,no-info,,http://cootransplatena.jimdo.com/ (does not load)
 Cootrans Oriente,COOTRANS ORIENTE,Cucuta,1,3138048224,https://www.cooptransoriente.com/,,no-info,,https://www.cooptransoriente.com/ (no routes or times)
 Cootransamaria,Cootransamaria,Neiva,1,314 266 2652,https://www.facebook.com/Cootransamaria/,,no-info,,https://www.facebook.com/Cootransamaria/ (no routes or times)
@@ -70,7 +70,7 @@ Cootransvi,cootransvi,Cartagena,1,3137768591,http://www.cootransvi.com,,no-info,
 Cootransvilla,Cootransvilla LTDA,De Chiquinquira,1,3107672540 / (1) 8470510,https://cootransvilla.com/,cootransvilla,routes-only,,"https://cootransvilla.com/ (places, one window 04:20-20:00, no departures)"
 Cootranszipa,Cootranszipa,Satelite Norte,1,,https://www.instagram.com/cootranszipa/,cootranszipa,routes-only,,"Instagram cootranszipa route posts (9 intermunicipal routes, no times)"
 Cootraprosanta,Cootraprosanta,Cartagena,1,3008494880,,,no-info,,no website or info found (user search 2026-12-07)
-Cootrasal,Cootrasal,Medellín (Sur/Norte onbekend),1,,,,no-info,,"Cootrasal (San Luis, Antioquia); no website or info found (user search 2026-12-07)"
+Cootrasal,Cootrasal,Medellín (Sur/Norte onbekend),1,,,,no-info,,"https://terminalesmedellin.com/rutas-de-transportes/cootrasal/ (San Luis; times ""por definir"")"
 Cootrascumbal,Cootrascumbal,Pasto,1,314 758 8128,,,no-info,,no website or info found (user search 2026-12-07)
 Coovictoria,COOVICTORIA,Cali,1,6600110 cel :3136059937 | 6600110 cel 313-6059937 | 6600110 CEL: 3136059937 | 6600110 CEL:3136059937 | 6600110 CEL:313-6059937,https://atransec.com/la-victoria-horarios/,coovictoria,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coovictoria.zip,atransec.com/la-victoria-horarios (modified 2025-09-11) + Cali terminal
 Corredor del Pacifico,CORREDOR DEL PACIFICO,Cali,1,3222507511 | 321 701 56 31,https://corredordelpacifico.com/,corredor-del-pacifico,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/corredor-del-pacifico.zip,https://corredordelpacifico.com/servicios
@@ -121,8 +121,8 @@ Sensación,SENSACIÓN,Santa Marta,1,,,,,,
 Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
 Sonar,Sonar,Norte; Sur,2,3146048328,https://www.facebook.com/expreso.sonar/,sonar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sonar.zip,"Facebook expreso.sonar timetable cards (Sonsón, Argelia, Abejorral)"
 Sootransvega,Sootransvega,Neiva,1,310 246 9206 / 317 424 8243,,,,,
-Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,,no-info,,https://sotragur.com/
-Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,,no-info,,https://www.sotramar.com.co/
+Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,sotragur,routes-only,,"https://terminalesmedellin.com/rutas-de-transportes/sotragur-s-a/ (window, no interval)"
+Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,sotramar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotramar.zip,https://terminalesmedellin.com/rutas-de-transportes/sotramar/
 Sotrasabar,Sotrasabar,Medellín (Sur/Norte onbekend),1,324 6738133,https://www.sotrasabar.co/,sotrasabar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotrasabar.zip,https://sotrasabar.co/horarios/
 Sotrayar,Sotrayar,Norte,1,6044286045 / 3128665085,,sotrayar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotrayar.zip,https://terminalesmedellin.com/rutas-de-transportes/sotrayar-s-a/
 Su Automóvil,SUAUTOMOVIL; Su Automóvil,Manizales; Pereira,2,8787160,,,via-redbus,,Facebook: tickets now on redBus (user 2026-12-05); not among the 127 agencies in the gtfs-redbus database (agency list 2026-10-23)
@@ -147,7 +147,7 @@ Transportadores de La Virginia,Transportadores de La Virginia,Pereira,1,32164689
 Transporte Neira,Transporte Neira,Pasto,1,318 618 5687,,,,,
 Transportes Batero,Transportes Batero,Pereira,1,3102593490,https://www.facebook.com/transbatero/,batero,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/batero.zip,Facebook transbatero Horarios card (Quinchía - Pereira / Medellín)
 Transportes Cambia,Transportes Cambia LTDA,Manizales,1,+576068786150 / 3113790511,https://www.facebook.com/people/Transportes-Cambia/100057401960218/,cambia,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cambia.zip,Facebook flyer (Riosucio - Anserma - Risaralda - Manizales 3x; vía Irra jornada continua without times)
-Transportes Jericó,Transportes Jericó,Medellín (Sur/Norte onbekend),1,315 649 7414,https://www.transjericopricotarso.com/,,no-info,,https://www.transjericopricotarso.com/
+Transportes Jericó,Transportes Jericó,Medellín (Sur/Norte onbekend),1,315 649 7414,https://www.transjericopricotarso.com/,transportes-jerico,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-jerico.zip,https://terminalesmedellin.com/rutas-de-transportes/transportes-jerico/
 Transportes La Verde,Transportes La Verde,De Chiquinquira,1,(1) 2952945,,,,,
 Transportes Lusitania,LUSITANIA; Transportes Lusitania,Bucaramanga; San Gil,2,(607) 723 6565,https://transporteslusitania.com/,lusitania,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/lusitania.zip,"transporteslusitania.com Nuestras Rutas (36 timetable images, 2024-07)"
 Transportes Petrolea,TRANSPORTES PETROLEA S.A.,Cucuta,1,3185479386,,,,,
