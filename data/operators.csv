@@ -32,7 +32,7 @@ Cootaxtúquerres,Cootaxtúquerres,Pasto,1,602 730 9209 / 317 048 8776,,,no-info,
 Cootrabe,Cootrabe,Medellín (Sur/Norte onbekend),1,604 4076403 / 3206345910,https://terminalesmedellin.com/rutas-de-transportes/cootrabe/,cootrabe,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootrabe.zip,flyer August 2026 (Abejorral municipal Facebook); Terminal del Sur taquilla 14
 Cootracaime,Cootracaime,Ibague,1,,https://cootracaime.com/,cootracaime,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootracaime.zip,https://cootracaime.com/rutas/ (intervals and departures)
 Cootracero,Cootracero,Duitama,1,+57 3202397028,https://www.cootracero.com/,cootracero,routes-only,,https://www.cootracero.com/
-Cootracosta,COOTRACOSTA,Santa Marta,1,,,,no-info,,no website found (user search 2026-12-05)
+Cootracosta,COOTRACOSTA,Santa Marta,1,,,cootracosta,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootracosta.zip,Terminal de Santa Marta departures (raw/departures/CO001554.csv)
 Cootradatil,Cootradatil,Duitama,1,+57 3204328632,https://www.instagram.com/cootradatil/,,no-info,,"Instagram only; Duitama terminal: Soatá, no times"
 Cootradelsol,Cootradelsol,Duitama,1,+57 3106137314,https://www.cootradelsol.com/,cootradelsol,routes-only,,"https://www.cootradelsol.com/rutas/ (Sogamoso - Aquitania, Tunja, Duitama; no times)"
 Cootralibano,Cootralibano,Ibague,1,,https://www.facebook.com/cootralibano.ltda,cootralibano,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralibano.zip,"Facebook cootralibano.ltda cards (Líbano - Ibagué intervals, card of 18 Aug 2025; Líbano - Villahermosa)"
@@ -56,14 +56,14 @@ Cootransganadera,Cootransganadera,Neiva,1,312 523 9688,https://www.facebook.com/
 Cootransgigante,Cootransgigante; cootransgigante,Garzon; Neiva,2,311 575 7134,https://cootransgigante.com/,,no-info,,https://cootransgigante.com/ (no routes or times on the site; no terminal times found)
 Cootransgirardot,Cootrangirardot; Cootransgirardot; cootransgirardot,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://www.facebook.com/cootransgirardot,cootransgirardot,routes-only,,Bogotá terminal (destinations; no times)
 Cootransguachucal,Cootransguachucal,Pasto,1,316 221 0792,https://www.facebook.com/cootransguachucal.ltda/,,no-info,,"Facebook only; Pasto terminal: Guachucal, no times"
-Cootransibo,COOTRANSIBO,Santa Marta,1,,https://cootransibo.com/,,no-info,,https://cootransibo.com/ (no routes or times)
+Cootransibo,COOTRANSIBO,Santa Marta,1,,https://cootransibo.com/,cootransibo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransibo.zip,Terminal de Santa Marta departures (raw/departures/CO001554.csv)
 Cootransicononzo,Cootransicononzo,Melgar,1,,,cootransicononzo,routes-only,,"2020 COVID reopening notice (Icononzo - Melgar, every 40 min); too old for a timetable"
 Cootranslaboyana,COOTRANS LA BOYANA; COOTRANS LABOYANA; COOTRANSLABOYANA; Cootranslaboyana; cootranslaboyana,Cali; Garzon; Neiva; Popayan,4,6618680 - 3204085002-nuevos-3207072599-3148302881 | 3204085002 6618680 | 6618680-3204085002,http://www.cootranslaboyana.com.co/,cootranslaboyana,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootranslaboyana.zip,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times)
 Cootranslegar,Cootranslegar,Melgar,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (Cootransmelgar; terminal data misspells it as Cootranslegar; no routes or times)
 Cootransmelgar,cootransmelgar,Girardot,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (site down)
 Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,no-info,,https://www.cootransnorcaldas.com (freight; no passenger times); terminal: leaves when full
 Cootransnorte (Coop. transportadores del norte del Tolima),Cootransnorte; Cootransnorte (Coop. transportadores del norte del Tolima),Ibague; Manizales; Salitre,3,8786633 / 3146320680,https://cootransnorte.com/,cootransnorte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransnorte.zip,https://cootransnorte.com/rutas/
-Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,cootransrio,routes-only,,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times)
+Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,cootransrio,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransrio.zip,Terminal de Manizales (Supía every 40 minutes); https://www.cootransrio.co/
 Cootranstur,cootranstur,Cartagena,1,6056637930 / 3053314450,http://cootranstur.org,,no-info,,https://cootranstur.org/ (site gives an error on 2026-12-24)
 Cootransurb,Cootransurb,Cartagena,1,6056622484 / 6056624008 Ext. 205,http://www.cootransurb.co,,no-info,,https://www.cootransurb.co/ (city buses of Cartagena; no routes or times)
 Cootransvi,cootransvi,Cartagena,1,3137768591,http://www.cootransvi.com,,no-info,,http://www.cootransvi.com (not reachable on 2026-12-24)
@@ -76,22 +76,22 @@ Coovictoria,COOVICTORIA,Cali,1,6600110 cel :3136059937 | 6600110 cel 313-6059937
 Corredor del Pacifico,CORREDOR DEL PACIFICO,Cali,1,3222507511 | 321 701 56 31,https://corredordelpacifico.com/,corredor-del-pacifico,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/corredor-del-pacifico.zip,https://corredordelpacifico.com/servicios
 Corta Distancia,CORTA DISTANCIA,Cucuta,1,3186664531,https://cortadistancia.com.co/,corta-distancia,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/corta-distancia.zip,https://cortadistancia.com.co/?page_id=674
 Cotracibol,Cotracibol,Sur,1,604 3018666 / 3113545307,https://www.cotracibol.com/,cotracibol,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cotracibol.zip,https://terminalesmedellin.com/rutas-de-transportes/cotracibol/
-Cotranscat,COTRANSCAT,Cucuta,1,317 6363416 / 317 7171861,,,,,
-Cotransibundoy,Cotransibundoy,Pasto,1,314 758 8128,,,,,
+Cotranscat,COTRANSCAT,Cucuta,1,317 6363416 / 317 7171861,,,no-info,,"no website; redBus information page: Cúcuta - Tibú, no times"
+Cotransibundoy,Cotransibundoy,Pasto,1,314 758 8128,,,no-info,,Pasto terminal: Sibundoy; no website or times found
 Cotransricaurte,Cotransricaurte; Cotransricaurte S.A.,De Chiquinquira; San Gil,2,316 473 4955,https://www.cotransricaurte.com/,cotransricaurte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cotransricaurte.zip,https://cotransricaurte.co/#rutas-horarios (Rutas y horarios images)
 El Pony Express,Pony Express; el pony express,Garzon; Neiva,2,320 499 6840,,,no-info,,no website found (user search 2026-12-05)
 Expreso Alcalá,Expreso Alcalá,Pereira,1,6063401743,,,no-info,,"Atransec member, no website listed"
-Expreso Bari,EXPRESO BARI SAS,Cucuta,1,312 316 8152 / 3115298827,,,,,
+Expreso Bari,EXPRESO BARI SAS,Cucuta,1,312 316 8152 / 3115298827,,,no-info,,Cúcuta terminal; no website or times found
 Expreso Belmira,Expreso Belmira,Norte,1,604 4083141 / 3108247297,https://expresobelmira.com/,expreso-belmira,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-belmira.zip,https://expresobelmira.com/rutas.html
 Expreso Florida,EXPRESO FLORIDA,Cali,1,6026688820 | 6688820 | 6688820-6688800 | 6669451,,expreso-florida,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-florida.zip,Cali terminal (2024)
 Expreso La Orteguna,Expreso la Orteguna; La-orteguna; ORTEGUNA; expresolaorteguna,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://expresolaorteguna.com/,,no-info,,"https://expresolaorteguna.com/rutas.php (routes Ortega - Ibagué / Espinal / Bogotá (Salitre, Sur) / Girardot; no times)"
-Expreso Las Lajas,Expreso Las Lajas,Pasto,1,602 773 3953 / 314 782 3939,,,,,
+Expreso Las Lajas,Expreso Las Lajas,Pasto,1,602 773 3953 / 314 782 3939,,,no-info,,Pasto terminal: Las Lajas; no website or times found
 Expreso Los Comuneros,Expreso Los Comuneros; Expreso comuneros,Salitre; Satelite Norte,2,,https://expresoloscomuneros.com/,expreso-comuneros,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-comuneros.zip,expresoloscomuneros.com Conoce nuestras rutas (Villapinzón and Zipaquirá - Sopó with intervals; other routes without intervals)
 Expreso Pradera,EXPRESO PRADERA; Expreso Pradera,Buga; Cali,2,237489 - 3182941922,https://expresopradera.com/,expreso-pradera,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-pradera.zip,expresopradera.com/servicios (first/last departures) + Terminal de Cali interval
-Expreso Valle de Atriz,Expreso Valle de Atriz,Pasto,1,602 730 0173 / 317 300 6901,,,,,
+Expreso Valle de Atriz,Expreso Valle de Atriz,Pasto,1,602 730 0173 / 317 300 6901,,,no-info,,"no website; redBus information page: Pasto - Ipiales, Túquerres, Linares, Imués, no times"
 Expreviensa,EXPREVIENSA,Monteria,1,,,expreviensa,routes-only,,"Montería terminal (2026-12-01); same hours as Tucurá, probably one shared service"
-Extra Rápido Los Motilones,EXTRA RAP MOTILONES; EXTRA RAPIDO MOTILONES; LOS MOTILONES,Bucaramanga; Cucuta; Santa Marta,3,037-6372500 / 037-6372700 / 037-6340044 / 037-6346999,https://www.extrarapidolosmotilones.com.co/,,no-info,,https://www.extrarapidolosmotilones.com.co/ (cargo company; no passenger routes or times on the site; Terminal de Santa Marta lists Ciénaga departures)
-Flota Ayacucho,Flota Ayacucho,Salitre,1,,,,,,
+Extra Rápido Los Motilones,EXTRA RAP MOTILONES; EXTRA RAPIDO MOTILONES; LOS MOTILONES,Bucaramanga; Cucuta; Santa Marta,3,037-6372500 / 037-6372700 / 037-6340044 / 037-6346999,https://www.extrarapidolosmotilones.com.co/,extra-rapido-los-motilones,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/extra-rapido-los-motilones.zip,Terminal de Santa Marta departures (raw/departures/CO001554.csv)
+Flota Ayacucho,Flota Ayacucho,Salitre,1,,,,no-info,,"Bogotá terminal: Guayabal de Síquima, La Sierra; no website or times found"
 Flota Boyacá,Flota Boyaca; Flota Boyacá S.A.,De Chiquinquira; Salitre; Satelite Norte,3,3115070527 / (8)7262586,https://nuevaflotaboyaca.com.co/,flota-boyaca,routes-only,,"https://nuevaflotaboyaca.com.co/nuestras-rutas (19 routes, no times; terminal data only destinations)"
 Flota Córdoba Rionegro,Flota Córdoba Rionegro,Medellín (Sur/Norte onbekend),1,,,,no-info,,"https://terminalesmedellin.com/rutas-de-transportes/flota-cordova-rionegro-s-a/ (times and fares ""por definir"")"
 Flota El Carmen,Flota El Carmen,Norte,1,604 2994345 / 3173660141,,flota-el-carmen,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/flota-el-carmen.zip,https://terminalesmedellin.com/rutas-de-transportes/flota-el-carmen/
@@ -99,28 +99,28 @@ Flota Fredonia,Flota Fredonia,Sur,1,604 3629482 / 3217527358,,flota-fredonia,tim
 Flota Guaitará,FLOTA GUAITARA; Flota Guaitará,Cali; Pasto,2,602 730 5881 / 313 708 3992 / 313 650 1061,https://flotaguaitara.co/,flota-guaitara,routes-only,,"https://flotaguaitara.co/inicio/rutas/ (7 routes, no times; Cali terminal has times per vehicle type)"
 Flota Nordeste,Flota Nordeste,Norte,1,6044443079 / 3128109675,,flota-nordeste,routes-only,,https://terminalesmedellin.com/rutas-de-transportes/flota-nordeste/
 Flota Rionegro,Flota Rionegro,Norte; Salitre; Satelite Norte; Sur,4,604 6148079 / 3222732490,https://flotarionegro.co/,flota-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/flota-rionegro.zip,https://flotarionegro.com/
-Flota Santafe,Flota Santafe,Salitre,1,,,,,,
-Flota Zipa,Flota Zipa,Salitre,1,,,,,,
+Flota Santafe,Flota Santafe,Salitre,1,,https://flotasantafe.com/,flota-santa-fe,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/flota-santa-fe.zip,https://flotasantafe.com/horariosn.php
+Flota Zipa,Flota Zipa,Salitre,1,,,,no-info,,Bogotá terminal: Pacho; no website or times found
 Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,gran-transportadora-rio-tax,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/gran-transportadora-rio-tax.zip,Manizales terminal (2026-12-01)
 Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,juan-b-vasquez,routes-only,,https://terminalesmedellin.com/rutas-de-transportes/juan-b-vasquez/
 La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,,no-info,,"https://www.transbelencita.com/ (offices only, no routes or times)"
 Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,los-delfines,routes-only,,Bogotá terminal (destinations; no times)
 Los Farallones,Los Farallones,Medellín (Sur/Norte onbekend),1,3106038967,,los-farallones,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/los-farallones.zip,https://terminalesmedellin.com/rutas-de-transportes/trans-los-farallones/
 Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,https://www.lineasdelvalle.co/,,scraper-todo,,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)"
-Media Luna,Media Luna,Cartagena,1,3165171782 / 6056460248,,,,,
+Media Luna,Media Luna,Cartagena,1,3165171782 / 6056460248,,,no-info,,Cartagena terminal; no website or times found
 Montebello,Montebello,Sur,1,604 5298969 / 3147676363,,transportes-montebello,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-montebello.zip,https://terminalesmedellin.com/rutas-de-transportes/montebello/
 Montra,MONTRA,Monteria,1,,,montra,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/montra.zip,https://montrasas.com/index.php/rutas-y-tarifas/ (daily departures)
 Mosarcoop / Motoristas,Mosarcoop / Motoristas,Pereira,1,,https://atransec.com/mosarcoop,,no-info,,"atransec.com/mosarcoop (despachos and fare PDF, no times)"
 Rapido Aeropuerto,RAPIDO AEROPUERTO,Cali,1,cel 3222727694 / 3222727695,,rapido-aeropuerto,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-aeropuerto.zip,Cali terminal (2024)
 Rapido Tambo,RAPIDO TAMBO; rapido tambo,Cali; Popayan,2,6026610759 CEL:3046274632. | 6610759 Cel 3217878173 | 6610759 CEL: 321-7878173 | 6610759 CEL:321-7878173,https://rapidotambo.com.co/,rapido-tambo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-tambo.zip,Cali terminal (2024); one-way from Cali
-Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,,,
-Rutas de Colombia,Rutas de Colombia,Pasto,1,602 742 0993 / 602 720 3219 / 311 365 6330,,,,,
-Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,,,
+Renaciente,Renaciente,Cartagena,1,6056666054 / 6056660233 / 3013632132,,,no-info,,"no website; city operator of Cartagena (Bayunca) on Moovit, no source for times"
+Rutas de Colombia,Rutas de Colombia,Pasto,1,602 742 0993 / 602 720 3219 / 311 365 6330,,,no-info,,Pasto terminal: Buesaco; no website or times found
+Rutas del Sur,Rutas del Sur,Pasto,1,602 730 4734 / 313 731 4428,,,no-info,,Pasto terminal: 16 destinations in Nariño; no website or times found
 Rápido Medellín Rionegro,Rápido Medellín Rionegro,Norte; Sur,2,604 4801640 / 3137852300,https://www.rapidomedellin.com/,rapido-medellin-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/rapido-medellin-rionegro.zip,rapidomedellin.com/rutas/intermunicipales/21 + fares 2026 (migrated from ColombiaTransit/gtfs-rapido-medellin-rionegro on 2026-12-05)
-Sensación,SENSACIÓN,Santa Marta,1,,,,,,
-Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,,,
+Sensación,SENSACIÓN,Santa Marta,1,,,sensacion,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sensacion.zip,Terminal de Santa Marta departures (raw/departures/CO001554.csv)
+Servicios KIA,Servicios KIA,Neiva,1,320 432 8389 / 311 229 3027,,,no-info,,Neiva terminal; no website or times found
 Sonar,Sonar,Norte; Sur,2,3146048328,https://www.facebook.com/expreso.sonar/,sonar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sonar.zip,"Facebook expreso.sonar timetable cards (Sonsón, Argelia, Abejorral)"
-Sootransvega,Sootransvega,Neiva,1,310 246 9206 / 317 424 8243,,,,,
+Sootransvega,Sootransvega,Neiva,1,310 246 9206 / 317 424 8243,,,no-info,,Neiva terminal; no website or times found
 Sotragur,Sotragur,Norte,1,3128960293,https://sotragur.com/,sotragur,routes-only,,"https://terminalesmedellin.com/rutas-de-transportes/sotragur-s-a/ (window, no interval)"
 Sotramar,Sotramar,Norte,1,3041297632,https://www.sotramar.com.co/,sotramar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotramar.zip,https://terminalesmedellin.com/rutas-de-transportes/sotramar/
 Sotrasabar,Sotrasabar,Medellín (Sur/Norte onbekend),1,324 6738133,https://www.sotrasabar.co/,sotrasabar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sotrasabar.zip,https://sotrasabar.co/horarios/
@@ -129,44 +129,44 @@ Su Automóvil,SUAUTOMOVIL; Su Automóvil,Manizales; Pereira,2,8787160,,,via-redb
 Sultana del Valle,SULTANA DEL VALLE; SULTANADEL VALLE,Cali,1,6026535141 | 6535141,,sultana-del-valle,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/sultana-del-valle.zip,https://transultana.com/sultana-del-valle-rutas.html (operating windows) + Terminal de Cali intervals
 Super Taxis del Sur,SUPER TAXIS DEL SUR; Super Taxis del Sur; supertaxis,Cali; Pasto; Popayan,3,602 730 9197 / 315 468 4099 / 315 501 8666,https://ventas.coopsupertaxis.co/ventaonline/ventas/online,,scraper-todo,,"https://ventas.coopsupertaxis.co/ventaonline/ventas/online (Cali, Ipiales, Pasto, Tumaco; departures with vehicle and fare per day, checked 2026-12-24; scraper to build later)"
 Surandina,Surandina,Sur,1,604 3224754 / 3173701724,https://www.surandina.com.co/,surandina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/surandina.zip,https://surandina.com.co/destinos.html
-Taxis Furatena,Taxis Furatena S.A.,De Chiquinquira,1,3176612767 / 3168349719 / (8)7262586,,,,,
-Taxis La Frontera,Taxis La Frontera,Pasto,1,602 773 3840 / 602 773 7363 / 304 205 4611,,,,,
-Taxis La Sabana,Taxis La Sabana,Pasto,1,602 777 8158 / 602 732 5922 / 315 690 2433 / 320 714 7290,,,,,
+Taxis Furatena,Taxis Furatena S.A.,De Chiquinquira,1,3176612767 / 3168349719 / (8)7262586,,,no-info,,Chiquinquirá terminal; no website or times found
+Taxis La Frontera,Taxis La Frontera,Pasto,1,602 773 3840 / 602 773 7363 / 304 205 4611,,,no-info,,Pasto terminal: Puerres; no website or times found
+Taxis La Sabana,Taxis La Sabana,Pasto,1,602 777 8158 / 602 732 5922 / 315 690 2433 / 320 714 7290,,,no-info,,Pasto terminal: Guachucal; no website or times found
 Tierra Grata,TIERRA GRATA; Tierragrata,Fusagasuga; Sur,2,3204496886,,,no-info,,no website found (user search 2026-12-05)
-Trans Florida,TRANS FLORIDA,Cali,1,316 480 2760,,,,,
+Trans Florida,TRANS FLORIDA,Cali,1,316 480 2760,,,no-info,,"Cali terminal (2024): one trip a day to Florida, 07:00"
 Trans Industriales,TRANS INDUSTRIALES,Cali,1,6681182 6611168 cel 310-4581886,,trans-industriales,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/trans-industriales.zip,Cali terminal (2024)
-Trans La Dorada,Trans La Dorada,Honda,1,,,,,,
+Trans La Dorada,Trans La Dorada,Honda,1,,,,no-info,,"only on terminalhonda.com, whose timetable looks like sample data"
 Trans Suroeste,Trans Suroeste,Sur,1,6044444872 / 3004452882,,trans-suroeste,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/trans-suroeste.zip,https://terminalesmedellin.com/rutas-de-transportes/trans-suroeste-antioqueno/
 Trans Yumbo,TRANS YUMBO; TRANSYUMBO,Cali,1,6653848 ext 109 | 6683848 ext 109,,trans-yumbo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/trans-yumbo.zip,Cali terminal (2024)
-Transbuga,Transbuga,Buga,1,316 3943027,,,,,
-Transginebra,Transginebra,Buga,1,315 2307690,,,,,
+Transbuga,Transbuga,Buga,1,316 3943027,,,no-info,,"Buga terminal: Mediacanoa, Yotoco; no website or times found"
+Transginebra,Transginebra,Buga,1,315 2307690,,,no-info,,"Buga terminal: Ginebra, Costa Rica; no website or times found"
 Transgracol,Transgracol,Duitama,1,+57 3138740700,https://transgracol.com/,transgracol,routes-only,,https://transgracol.com/
-Transpino,Transpino S.A.,De Chiquinquira,1,,,,,,
-Transporcol,TRANSPORCOL,Santa Marta,1,,,,no-info,,"https://transporcol.com/ (Valledupar office, Aguachica; only special/corporate/tourism transport, no routes or times; Terminal de Santa Marta lists Transporcol Santa Marta - Ciénaga with 11 departures)"
+Transpino,Transpino S.A.,De Chiquinquira,1,,,,no-info,,Chiquinquirá terminal: Saboyá; no website or times found
+Transporcol,TRANSPORCOL,Santa Marta,1,,,transporcol,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transporcol.zip,Terminal de Santa Marta departures (raw/departures/CO001554.csv)
 Transportadores de La Virginia,Transportadores de La Virginia,Pereira,1,3216468938,https://atransec.com/la-virginia,,no-info,,atransec.com/la-virginia (office hours only)
-Transporte Neira,Transporte Neira,Pasto,1,318 618 5687,,,,,
+Transporte Neira,Transporte Neira,Pasto,1,318 618 5687,,,no-info,,"Pasto terminal: Túquerres, Sapuyes, Imués, Yascual; no website or times found"
 Transportes Batero,Transportes Batero,Pereira,1,3102593490,https://www.facebook.com/transbatero/,batero,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/batero.zip,Facebook transbatero Horarios card (Quinchía - Pereira / Medellín)
 Transportes Cambia,Transportes Cambia LTDA,Manizales,1,+576068786150 / 3113790511,https://www.facebook.com/people/Transportes-Cambia/100057401960218/,cambia,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cambia.zip,Facebook flyer (Riosucio - Anserma - Risaralda - Manizales 3x; vía Irra jornada continua without times)
 Transportes Jericó,Transportes Jericó,Medellín (Sur/Norte onbekend),1,315 649 7414,https://www.transjericopricotarso.com/,transportes-jerico,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-jerico.zip,https://terminalesmedellin.com/rutas-de-transportes/transportes-jerico/
-Transportes La Verde,Transportes La Verde,De Chiquinquira,1,(1) 2952945,,,,,
+Transportes La Verde,Transportes La Verde,De Chiquinquira,1,(1) 2952945,,,no-info,,"Chiquinquirá terminal: Bogotá, Simijaca; no website or times found"
 Transportes Lusitania,LUSITANIA; Transportes Lusitania,Bucaramanga; San Gil,2,(607) 723 6565,https://transporteslusitania.com/,lusitania,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/lusitania.zip,"transporteslusitania.com Nuestras Rutas (36 timetable images, 2024-07)"
-Transportes Petrolea,TRANSPORTES PETROLEA S.A.,Cucuta,1,3185479386,,,,,
+Transportes Petrolea,TRANSPORTES PETROLEA S.A.,Cucuta,1,3185479386,,,no-info,,Cúcuta terminal; no website or times found
 Transportes Quilichao,TRANS QUILICHAO; Transportes Quilichao,Buga; Cali,2,6504603 cel 3183502410,https://transquilichao.jimdofree.com/,transportes-quilichao,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-quilichao.zip,Cali terminal (2024) + https://transquilichao.jimdofree.com/ (fares 2026)
 Transportes San Jorge,TRANSPORTES SAN JORGE,Monteria,1,,,transportes-san-jorge,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-san-jorge.zip,Montería terminal (2026-12-01)
-Transportes Sotomayor,Transportes Sotomayor S.A.S.,Pasto,1,602 721 9172 / 312 213 9428,,,,,
+Transportes Sotomayor,Transportes Sotomayor S.A.S.,Pasto,1,602 721 9172 / 312 213 9428,,,no-info,,Pasto terminal: Sotomayor; no website or times found
 Transportes Tatamá,Transportes Tatamá,Pereira,1,3117200643,https://atransec.com/transportes-tatama,tatama,routes-only,,"atransec.com fare table Nov 2026 (routes, travel times, fares; no departures)"
 Transportes Trujillo,COOPETRANS TRUJILLO; TRANSPORTES TRUJILLO; TRANSTRUJILLO,Cali,1,6600275 cel 3173832760,,transportes-trujillo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-trujillo.zip,Cali terminal (2024)
 Transportes Unidos La Ceja (TransUnidos),Transportes Unidos La Ceja (TransUnidos); Transunidos,La Ceja; Norte; Sur,3,604 4481204 / 3105005675,https://www.transunidossa.com/,transunidos,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transunidos.zip,https://www.transunidossa.com/portal/rutas-y-tarifas/rutas-intermunicipales
 Transportes Union Anserma,Transportes Union Anserma,Manizales,1,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,transportes-union-anserma,routes-only,,Manizales terminal (2026-12-01); https://transportesunionanserma.com/ not reachable
 Transportes Viterbo,Transportes Viterbo,Pereira,1,3117490139,https://atransec.com/transportadores-de-viterbo,viterbo,routes-only,,"atransec.com fares per stop, no times"
 Transportes Zapata,Transportes Zapata,Pereira,1,,https://atransec.com/transportes-zapata,zapata,routes-only,,"atransec.com fares per stop (same table as Viterbo), no times"
-Transprovidencia,TRANSPROVIDENCIA,Cucuta,1,3107925734,,,,,
+Transprovidencia,TRANSPROVIDENCIA,Cucuta,1,3107925734,,,no-info,,Cúcuta terminal; no website or times found
 Transur,TRANS SUR; TRANSUR,Cali,1,6603535,,transur,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transur.zip,Cali terminal (2024)
 Transuran,Transuran,Sur,1,604 4444878 / 3013707013,,transuran,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transuran.zip,https://terminalesmedellin.com/rutas-de-transportes/transuran-s-a/
 Transyari,Transyari,Florencia; Neiva; Salitre; Sur,4,312 351 1685,http://www.transyaricolombia.com/,,no-info,,http://www.transyaricolombia.com/ (site down)
 Tratam (Titiribí-Amagá),Tratam (Titiribí-Amagá),Medellín (Sur/Norte onbekend),1,,https://tratam.co/,tratam,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/tratam.zip,https://terminalesmedellin.com/rutas-de-transportes/transportes-titiribi-amaga-medellin-s-a-s/
 Tucurá,TUCURÁ,Monteria,1,3126152210,,tucura,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/tucura.zip,https://tucura.com.co/rutas/ (routes) + Terminal de Montería times
-Unitransmelgar,unitransmelgar,Melgar,1,,,,,,
+Unitransmelgar,unitransmelgar,Melgar,1,,,,no-info,,Melgar terminal (logo only); no website or times found
 Vallecaucana,VALLECAUCANA,Cali,1,6613848 ext 109 | 6504603 cel 3183502410 vallecaucana y transquilichao son una sola Cia.,,,duplicate,,same company as Transportes Quilichao (Cali terminal)
 Valparaíso Caramanta,Valparaíso Caramanta,Medellín (Sur/Norte onbekend),1,3174325201,,expreso-valparaiso-caramanta,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/expreso-valparaiso-caramanta.zip,https://terminalesmedellin.com/rutas-de-transportes/expreso-valparaiso-caramanta-ltda/
 Veloriente,Veloriente,Medellín (Sur/Norte onbekend),1,,,veloriente,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/veloriente.zip,https://terminalesmedellin.com/rutas-de-transportes/veloriente-s-c-a/
