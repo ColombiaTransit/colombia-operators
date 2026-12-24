@@ -5,7 +5,7 @@ Autolujo,Autolujo S.A,Manizales,1,MICRO 3136586273 / CAM 3014802485,https://www.
 Autonilo,Autonilo,Melgar,1,,,autos-nilo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/autos-nilo.zip,https://autosnilo.com/rutas.html
 Autopanamericano,Autopanamericano,Pasto,1,602 773 6340 / 602 730 9221 / 310 282 7878,,,no-info,,no website found (user search 2026-12-05)
 Berlinastur,BERLINASTUR S.A,Santa Marta,1,,,berlinastur,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/berlinastur.zip,https://www.berlinasdelfonce.com/berlinastur/
-Bus Express,Bus Express,Cartagena,1,6053690018 / 6053690017 / 6053692020 / 3003940086,http://www.busexpress.co,,,,
+Bus Express,Bus Express,Cartagena,1,6053690018 / 6053690017 / 6053692020 / 3003940086,http://www.busexpress.co,,no-info,,"https://busexpress.co/portal/ (mostly special transport; has the route Cartagena - Turbaco, no times)"
 Chachafruto,Chachafruto,Norte; Sur,2,604 4440786 / 3113460608,https://transchachafruto.com/,chachafruto,routes-only,,https://transchachafruto.com/rutas-y-tarifas/transporte-intermunicipal
 Cisneros – Entrerríos,Cisneros – Entrerríos,Norte,1,604 2933131 / 3148942398,https://www.cisnerosentrerrios.com/,cisneros-entrerrios,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cisneros-entrerrios.zip,https://webcisneros.com/horarioscis.php
 Ciudad Señora (Cootrancise),COOP. CIUDAD SEÑORA; Ciudad Señora (Cootrancise),Buga; Cali,2,6687964 | 602 6687964 | 2370566 - 2370599 - 2370700,https://www.cootrancise.com/,ciudad-senora,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/ciudad-senora.zip,https://www.cootrancise.com/contactenos-2/#horarios (+ Terminal de Cali)
@@ -26,17 +26,17 @@ Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cal
 Coopetrans Tulua,COOPETRANS TULUA; Coopetrans Tuluá,Buga; Cali,2,6673409 cel 317-641-37-60 | 6026673409 cel 3176413760,https://coopetranstulua.com/,coopetrans-tulua,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopetrans-tulua.zip,https://coopetranstulua.com/rutas/
 Coopextan,Coopextan,Pasto,1,322 588 5515,,,no-info,,no website found (user search 2026-12-05)
 Coopuertos,COOPUERTOS; Coopuertos; Copuertos,Honda; Manizales; Salitre,3,3162714173,https://coopuertos.com/,coopuertos,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopuertos.zip,Manizales terminal (2026-12-01) + https://coopuertos.com/ (routes)
-Cootaxlujo,Cootaxlujo,Pasto,1,602 730 9215 / 310 892 0861,https://www.facebook.com/cootaxlujo.ltda/,,,,
+Cootaxlujo,Cootaxlujo,Pasto,1,602 730 9215 / 310 892 0861,https://www.facebook.com/cootaxlujo.ltda/,,no-info,,"Facebook only; Pasto terminal: La Unión, San Francisco, Sibundoy, no times"
 Cootaxtúquerres,Cootaxtúquerres,Pasto,1,602 730 9209 / 317 048 8776,,,no-info,,no website found (user search 2026-12-05)
 Cootrabe,Cootrabe,Medellín (Sur/Norte onbekend),1,604 4076403 / 3206345910,https://terminalesmedellin.com/rutas-de-transportes/cootrabe/,cootrabe,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootrabe.zip,flyer August 2026 (Abejorral municipal Facebook); Terminal del Sur taquilla 14
 Cootracaime,Cootracaime,Ibague,1,,https://cootracaime.com/,cootracaime,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootracaime.zip,https://cootracaime.com/rutas/ (intervals and departures)
 Cootracero,Cootracero,Duitama,1,+57 3202397028,https://www.cootracero.com/,cootracero,routes-only,,https://www.cootracero.com/
 Cootracosta,COOTRACOSTA,Santa Marta,1,,,,no-info,,no website found (user search 2026-12-05)
-Cootradatil,Cootradatil,Duitama,1,+57 3204328632,https://www.instagram.com/cootradatil/,,,,
-Cootradelsol,Cootradelsol,Duitama,1,+57 3106137314,https://www.cootradelsol.com/,,,,
+Cootradatil,Cootradatil,Duitama,1,+57 3204328632,https://www.instagram.com/cootradatil/,,no-info,,"Instagram only; Duitama terminal: Soatá, no times"
+Cootradelsol,Cootradelsol,Duitama,1,+57 3106137314,https://www.cootradelsol.com/,cootradelsol,routes-only,,"https://www.cootradelsol.com/rutas/ (Sogamoso - Aquitania, Tunja, Duitama; no times)"
 Cootralibano,Cootralibano,Ibague,1,,https://www.facebook.com/cootralibano.ltda,cootralibano,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralibano.zip,"Facebook cootralibano.ltda cards (Líbano - Ibagué intervals, card of 18 Aug 2025; Líbano - Villahermosa)"
 Cootralsinú,COOTRALSINÚ,Monteria,1,3116599933,,cootralsinu,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralsinu.zip,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval
-Cootraman,Cootraman,Manizales,1,8784934 / 3122600698,https://cootraman.com,,no-info,,https://cootraman.com/rutas and /horarios (being updated on 2026-12-23); check again
+Cootraman,Cootraman,Manizales,1,8784934 / 3122600698,https://cootraman.com,,no-info,,"https://cootraman.com/horarios (pages per day type, still empty on 2026-12-24); check again"
 Cootramarini,Cootramarini,Medellín (Sur/Norte onbekend),1,,,,no-info,,no website found (user search 2026-12-07)
 Cootrandes,Cootrandes,Pasto,1,311 736 2304,,,no-info,,no website found (user search 2026-12-07)
 Cootrangel,Cootrangel,Sur,1,3128833187,,,no-info,,no website found (user search 2026-12-07)
@@ -47,14 +47,14 @@ Cootransandina,Cootransandina,Sur,1,604 4444872 / 3206734516,,cootransandina,tim
 Cootransar,cootransar,Cartagena,1,6056292215 / 3116602725,http://www.cootransar.webnode.com.co,cootransar,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransar.zip,HORARIO_DE_RUTAS.xlsx (supplied; weekdays Arjona - Cartagena)
 Cootransariari,Cootransariari,Villavicencio,1,,https://edisons4.wixsite.com/cootransariari,cootransariari,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransariari.zip,edisons4.wixsite.com/cootransariari/servicios (site ©2020) + Villavicencio terminal fares 2024
 Cootranscaguán,Cootranscaguán,Neiva,1,319 633 3551,https://www.facebook.com/people/Cootranscagu%C3%A1n-Ltda/,cootranscaguan,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootranscaguan.zip,"Facebook Cootranscaguán Ltda cards (Neiva, La Macarena, Puerto Cachicamo)"
-Cootranscaqueta,Cootranscaqueta; Cootranscaquetá,Florencia; Neiva; Sur,3,312 351 1685,http://www.cootranscaqueta.com/,,no-info,,http://www.cootranscaqueta.com/ (site down)
-Cootranscord,Cootranscord,Pasto,1,602 721 8989 / 318 799 8713,https://cootranscord-ltda.negocio.site/,,,,
+Cootranscaqueta,Cootranscaqueta; Cootranscaquetá,Florencia; Neiva; Sur,3,312 351 1685,https://cootranscaqueta.co/,cootranscaqueta,routes-only,,"https://cootranscaqueta.co/rutas (32 routes, no times)"
+Cootranscord,Cootranscord,Pasto,1,602 721 8989 / 318 799 8713,https://cootranscord-ltda.negocio.site/,,no-info,,"website gone (404); Pasto terminal: Córdoba, no times"
 Cootransda,Cootransda,Norte,1,604 3581904 / 3128349798,https://cootransda.com/,cootransda,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransda.zip,https://cootransda.com/horarios/
 Cootransflorencia,Cootransflorencia,Florencia,1,(7)84360333 / 3208463346 / 3208464502 / (+57 8) 436 03 33,https://www.cootransflorencia.com/,,no-info,,https://www.cootransflorencia.com/ (route pages en construcción; times and fares only via WhatsApp 317 430 6060)
 Cootransganadera,Cootransganadera,Neiva,1,312 523 9688,https://www.facebook.com/ganadera.ltda/,,no-info,,https://www.facebook.com/ganadera.ltda/ (no routes or times)
 Cootransgigante,Cootransgigante; cootransgigante,Garzon; Neiva,2,311 575 7134,https://cootransgigante.com/,,no-info,,https://cootransgigante.com/ (no routes or times on the site; no terminal times found)
-Cootransgirardot,Cootrangirardot; Cootransgirardot; cootransgirardot,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://www.facebook.com/cootransgirardot,,,,
-Cootransguachucal,Cootransguachucal,Pasto,1,316 221 0792,https://www.facebook.com/cootransguachucal.ltda/,,,,
+Cootransgirardot,Cootrangirardot; Cootransgirardot; cootransgirardot,Girardot; Ibague; Melgar; Salitre; Sur,5,,https://www.facebook.com/cootransgirardot,cootransgirardot,routes-only,,Bogotá terminal (destinations; no times)
+Cootransguachucal,Cootransguachucal,Pasto,1,316 221 0792,https://www.facebook.com/cootransguachucal.ltda/,,no-info,,"Facebook only; Pasto terminal: Guachucal, no times"
 Cootransibo,COOTRANSIBO,Santa Marta,1,,https://cootransibo.com/,,no-info,,https://cootransibo.com/ (no routes or times)
 Cootransicononzo,Cootransicononzo,Melgar,1,,,cootransicononzo,routes-only,,"2020 COVID reopening notice (Icononzo - Melgar, every 40 min); too old for a timetable"
 Cootranslaboyana,COOTRANS LA BOYANA; COOTRANS LABOYANA; COOTRANSLABOYANA; Cootranslaboyana; cootranslaboyana,Cali; Garzon; Neiva; Popayan,4,6618680 - 3204085002-nuevos-3207072599-3148302881 | 3204085002 6618680 | 6618680-3204085002,http://www.cootranslaboyana.com.co/,cootranslaboyana,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootranslaboyana.zip,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times)
@@ -63,9 +63,9 @@ Cootransmelgar,cootransmelgar,Girardot,1,,https://cootransmelgar.com/,,no-info,,
 Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,no-info,,https://www.cootransnorcaldas.com (freight; no passenger times); terminal: leaves when full
 Cootransnorte (Coop. transportadores del norte del Tolima),Cootransnorte; Cootransnorte (Coop. transportadores del norte del Tolima),Ibague; Manizales; Salitre,3,8786633 / 3146320680,https://cootransnorte.com/,cootransnorte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransnorte.zip,https://cootransnorte.com/rutas/
 Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,cootransrio,routes-only,,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times)
-Cootranstur,cootranstur,Cartagena,1,6056637930 / 3053314450,http://cootranstur.org,,,,
-Cootransurb,Cootransurb,Cartagena,1,6056622484 / 6056624008 Ext. 205,http://www.cootransurb.co,,,,
-Cootransvi,cootransvi,Cartagena,1,3137768591,http://www.cootransvi.com,,,,
+Cootranstur,cootranstur,Cartagena,1,6056637930 / 3053314450,http://cootranstur.org,,no-info,,https://cootranstur.org/ (site gives an error on 2026-12-24)
+Cootransurb,Cootransurb,Cartagena,1,6056622484 / 6056624008 Ext. 205,http://www.cootransurb.co,,no-info,,https://www.cootransurb.co/ (city buses of Cartagena; no routes or times)
+Cootransvi,cootransvi,Cartagena,1,3137768591,http://www.cootransvi.com,,no-info,,http://www.cootransvi.com (not reachable on 2026-12-24)
 Cootransvilla,Cootransvilla LTDA,De Chiquinquira,1,3107672540 / (1) 8470510,https://cootransvilla.com/,cootransvilla,routes-only,,"https://cootransvilla.com/ (places, one window 04:20-20:00, no departures)"
 Cootranszipa,Cootranszipa,Satelite Norte,1,,https://www.instagram.com/cootranszipa/,cootranszipa,routes-only,,"Instagram cootranszipa route posts (9 intermunicipal routes, no times)"
 Cootraprosanta,Cootraprosanta,Cartagena,1,3008494880,,,no-info,,no website or info found (user search 2026-12-07)
@@ -103,7 +103,7 @@ Flota Zipa,Flota Zipa,Salitre,1,,,,,,
 Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,gran-transportadora-rio-tax,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/gran-transportadora-rio-tax.zip,Manizales terminal (2026-12-01)
 Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,,,,
 La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,,no-info,,"https://www.transbelencita.com/ (offices only, no routes or times)"
-Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,,,,
+Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,los-delfines,routes-only,,Bogotá terminal (destinations; no times)
 Los Farallones,Los Farallones,Medellín (Sur/Norte onbekend),1,3106038967,,,,,
 Líneas de la Fe,LINEAS LA FE; Líneas de la Fe,Buga; Cali,2,cali: 318 3644107,https://www.lineasdelvalle.co/,,scraper-todo,,"https://www.lineasdelvalle.co/rutas (Líneas del Valle: Cali, Buga, aeropuerto de Cali; booking site; assumed to be Líneas de la Fe; scraper to build later)"
 Media Luna,Media Luna,Cartagena,1,3165171782 / 6056460248,,,,,
