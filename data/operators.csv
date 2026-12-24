@@ -25,7 +25,7 @@ Cooperativa de Occidente,COOPERATIVA DE OCCIDENTE; Cooperativa de Occidente; De 
 Cooperativa Trans Andina,Cooperativa Trans Andina; TRANS ANDINA; TRANSANDINA,Cali; Pereira,2,6026675640 | 6675640,https://transandina.com.co/,trans-andina,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/trans-andina.zip,Cali terminal (2024)
 Coopetrans Tulua,COOPETRANS TULUA; Coopetrans Tuluá,Buga; Cali,2,6673409 cel 317-641-37-60 | 6026673409 cel 3176413760,https://coopetranstulua.com/,coopetrans-tulua,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopetrans-tulua.zip,https://coopetranstulua.com/rutas/
 Coopextan,Coopextan,Pasto,1,322 588 5515,,,no-info,,no website found (user search 2026-12-05)
-Coopuertos,COOPUERTOS; Coopuertos; Copuertos,Honda; Manizales; Salitre,3,3162714173,https://coopuertos.com/,,no-info,,https://coopuertos.com/ (no routes or times on the site; Terminal de Manizales lists Petaqueros hourly)
+Coopuertos,COOPUERTOS; Coopuertos; Copuertos,Honda; Manizales; Salitre,3,3162714173,https://coopuertos.com/,coopuertos,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/coopuertos.zip,Manizales terminal (2026-12-01) + https://coopuertos.com/ (routes)
 Cootaxlujo,Cootaxlujo,Pasto,1,602 730 9215 / 310 892 0861,https://www.facebook.com/cootaxlujo.ltda/,,,,
 Cootaxtúquerres,Cootaxtúquerres,Pasto,1,602 730 9209 / 317 048 8776,,,no-info,,no website found (user search 2026-12-05)
 Cootrabe,Cootrabe,Medellín (Sur/Norte onbekend),1,604 4076403 / 3206345910,https://terminalesmedellin.com/rutas-de-transportes/cootrabe/,cootrabe,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootrabe.zip,flyer August 2026 (Abejorral municipal Facebook); Terminal del Sur taquilla 14
@@ -36,7 +36,7 @@ Cootradatil,Cootradatil,Duitama,1,+57 3204328632,https://www.instagram.com/cootr
 Cootradelsol,Cootradelsol,Duitama,1,+57 3106137314,https://www.cootradelsol.com/,,,,
 Cootralibano,Cootralibano,Ibague,1,,https://www.facebook.com/cootralibano.ltda,cootralibano,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralibano.zip,"Facebook cootralibano.ltda cards (Líbano - Ibagué intervals, card of 18 Aug 2025; Líbano - Villahermosa)"
 Cootralsinú,COOTRALSINÚ,Monteria,1,3116599933,,cootralsinu,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootralsinu.zip,https://cootralsinu.com/rutas-y-tarifas/ (route + office hours) + Terminal de Montería interval
-Cootraman,Cootraman,Manizales,1,8784934 / 3122600698,https://cootraman.com,,,,
+Cootraman,Cootraman,Manizales,1,8784934 / 3122600698,https://cootraman.com,,no-info,,https://cootraman.com/rutas and /horarios (being updated on 2026-12-23); check again
 Cootramarini,Cootramarini,Medellín (Sur/Norte onbekend),1,,,,no-info,,no website found (user search 2026-12-07)
 Cootrandes,Cootrandes,Pasto,1,311 736 2304,,,no-info,,no website found (user search 2026-12-07)
 Cootrangel,Cootrangel,Sur,1,3128833187,,,no-info,,no website found (user search 2026-12-07)
@@ -60,7 +60,7 @@ Cootransicononzo,Cootransicononzo,Melgar,1,,,cootransicononzo,routes-only,,"2020
 Cootranslaboyana,COOTRANS LA BOYANA; COOTRANS LABOYANA; COOTRANSLABOYANA; Cootranslaboyana; cootranslaboyana,Cali; Garzon; Neiva; Popayan,4,6618680 - 3204085002-nuevos-3207072599-3148302881 | 3204085002 6618680 | 6618680-3204085002,http://www.cootranslaboyana.com.co/,cootranslaboyana,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootranslaboyana.zip,https://www.cootranslaboyana.com.co/rutas/rutas.html (fares) + Terminal de Cali (times)
 Cootranslegar,Cootranslegar,Melgar,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (Cootransmelgar; terminal data misspells it as Cootranslegar; no routes or times)
 Cootransmelgar,cootransmelgar,Girardot,1,,https://cootransmelgar.com/,,no-info,,https://cootransmelgar.com/ (site down)
-Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,,,
+Cootransnorcaldas,COOTRANSNORCALDAS,Manizales,1,3216415909,https://www.cootransnorcaldas.com,,no-info,,https://www.cootransnorcaldas.com (freight; no passenger times); terminal: leaves when full
 Cootransnorte (Coop. transportadores del norte del Tolima),Cootransnorte; Cootransnorte (Coop. transportadores del norte del Tolima),Ibague; Manizales; Salitre,3,8786633 / 3146320680,https://cootransnorte.com/,cootransnorte,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/cootransnorte.zip,https://cootransnorte.com/rutas/
 Cootransrio,COOTRANSRIO; Cootransrio,Ibague; Manizales,2,8788009 / 3116333701,,cootransrio,routes-only,,https://www.cootransrio.co/precio-por-ruta/ (fares and durations from Riosucio; no times)
 Cootranstur,cootranstur,Cartagena,1,6056637930 / 3053314450,http://cootranstur.org,,,,
@@ -100,7 +100,7 @@ Flota Nordeste,Flota Nordeste,Norte,1,6044443079 / 3128109675,,,,,
 Flota Rionegro,Flota Rionegro,Norte; Salitre; Satelite Norte; Sur,4,604 6148079 / 3222732490,https://flotarionegro.co/,flota-rionegro,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/flota-rionegro.zip,https://flotarionegro.com/
 Flota Santafe,Flota Santafe,Salitre,1,,,,,,
 Flota Zipa,Flota Zipa,Salitre,1,,,,,,
-Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,,no-info,,no website found (user search 2026-12-05)
+Gran Transportadora Rio Tax,Gran Transportadora Rio Tax; Gran Transportadora Rio Tax S.A,Manizales; Salitre,2,8786156,,gran-transportadora-rio-tax,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/gran-transportadora-rio-tax.zip,Manizales terminal (2026-12-01)
 Juan B. Vásquez,Juan B. Vásquez,Norte,1,604 2933131 / 3113341996,,,,,
 La Belencita,LA BELENCITA,Cucuta,1,3232067299,https://www.transbelencita.com/,,no-info,,"https://www.transbelencita.com/ (offices only, no routes or times)"
 Los Delfines,Los Delfines; Los Delfines O.C.,De Chiquinquira; Salitre; Satelite Norte,3,(8) 7405005,https://www.facebook.com/losdelfines.co,,,,
@@ -157,7 +157,7 @@ Transportes Sotomayor,Transportes Sotomayor S.A.S.,Pasto,1,602 721 9172 / 312 21
 Transportes Tatamá,Transportes Tatamá,Pereira,1,3117200643,https://atransec.com/transportes-tatama,tatama,routes-only,,"atransec.com fare table Nov 2026 (routes, travel times, fares; no departures)"
 Transportes Trujillo,COOPETRANS TRUJILLO; TRANSPORTES TRUJILLO; TRANSTRUJILLO,Cali,1,6600275 cel 3173832760,,transportes-trujillo,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transportes-trujillo.zip,Cali terminal (2024)
 Transportes Unidos La Ceja (TransUnidos),Transportes Unidos La Ceja (TransUnidos); Transunidos,La Ceja; Norte; Sur,3,604 4481204 / 3105005675,https://www.transunidossa.com/,transunidos,timetable,https://colombiatransit.github.io/colombia-intercity-gtfs/feeds/transunidos.zip,https://www.transunidossa.com/portal/rutas-y-tarifas/rutas-intermunicipales
-Transportes Union Anserma,Transportes Union Anserma,Manizales,1,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,,,,
+Transportes Union Anserma,Transportes Union Anserma,Manizales,1,Ans: (096) 8532200 / Man: (036) 878 6505 / 3205640839,,transportes-union-anserma,routes-only,,Manizales terminal (2026-12-01); https://transportesunionanserma.com/ not reachable
 Transportes Viterbo,Transportes Viterbo,Pereira,1,3117490139,https://atransec.com/transportadores-de-viterbo,viterbo,routes-only,,"atransec.com fares per stop, no times"
 Transportes Zapata,Transportes Zapata,Pereira,1,,https://atransec.com/transportes-zapata,zapata,routes-only,,"atransec.com fares per stop (same table as Viterbo), no times"
 Transprovidencia,TRANSPROVIDENCIA,Cucuta,1,3107925734,,,,,
