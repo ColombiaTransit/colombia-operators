@@ -1,0 +1,22 @@
+destination,source_name,fare,vehicle,horario,source,read
+ALCALA,Expreso Alcalá,"10,200",Micro,5:00 AM CADA 15 MINUTOS HASTA LAS 7:30 PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+CARTAGO,Expreso Alcalá,"6,200",Buseta,DESDE LAS 5:00AM CADA 15 MINUTOS HASTA LAS 4:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+FILANDIA,Expreso Alcalá,"12,400",Micro,6 AM CADA HORA HASTA LAS 7:30 PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+QUIMBAYA,Expreso Alcalá,"12,400",Micro,5 AM CADA 20 MINUTOS HASTA LAS 7:30 PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+SALENTO,Expreso Alcalá,"14,000",Micro,6:30AM HASTA LAS 6:30PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+SANTA ROSA,Expreso Alcalá,"3,800",Buseta,5:00AM CADA 5 MINUTOS HASTA LAS 10:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+SANTA ROSA,Mosarcoop / Motoristas,"3,800",Micros,5:15AM CADA 4 MINUTOS HASTA LAS 10:45PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+BALBOA,Transportadores de La Virginia,"$13,000",Micro. conexión en La Virginia,8:20AM HASTA LAS 6:20 CADA DOS HORAS,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+BELALCAZAR,Transportadores de La Virginia,"12,000",Micro. conexión en La Virginia,7:50AM CADA HORA HASTA LAS 7:30PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+LA CELIA,Transportadores de La Virginia,"$18,000",Micro,7:45AM - CADA HORA HASTA LAS 7:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+LA VIRGINIA,Transportadores de La Virginia,4.000,Micro,7:50AM CADA MEDIA HORA HASTA LAS 7:30PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+ACAPULCO,Transportes Zapata,7.000,Micro,6:00AM CADA 1/2 HORA HASTA LAS 9:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+LA VIRGINIA,Transportes Zapata,"4,000",Micro,6:00 AM CADA 30 MINUTOS HASTA LAS 9:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+VITERBO,Transportes Zapata,"17,000",Micro,6:00 AM CADA 30 MIN HASTA LAS 9:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+ACAPULCO,Transportes Viterbo,"11,000",Micro,6:00AM A 8.45PM CADA 30 MINUTOS,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+LA VIRGINIA,Transportes Viterbo,"4,000",Micro,6:00 CADA MEDIA HORA HASTA LAS 8:45 PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+VITERBO,Transportes Viterbo,"17,000",Micro,6:00AM CADA 30 MINUTOS HASTA LAS 8:45PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+PUEBLO RICO,Transportes Tatamá,"28,000",Micro,4:20PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+SANTA CECILIA,Transportes Tatamá,"41,000",Micro Taxi,2:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+SANTUARIO,Transportes Tatamá,"$18,000",Micros,DESDE LAS 6:25 AM DEPENDE DE LA DEMANDA HASTA LAS 8:00PM,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
+MANIZALES,Su Automóvil,"20,500",Camioneta Vans,5:30AM HASTA LAS 9:00PM SEGÚN EL CUPO,https://www.terminalpereira.com/ttp/c_destino.php?letra=%25,2026-12-24
